@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>Réseau Linkedin 5 - nouvelle DA</title>
+<title>Réseau Linkedin 6 - YAC</title>
 <style>
 @font-face { font-family: "Albert Sans"; src: url("file:///Users/damientamazout/worktrees/omega-3-site-v2/assets/fonts/albertsans.woff2") format("woff2"); font-weight: 100 900; font-style: normal; }
 @font-face { font-family: "IBM Plex Mono"; src: url("file:///Users/damientamazout/worktrees/omega-3-site-v2/assets/fonts/ibmplexmono-300.woff2") format("woff2"); font-weight: 300; font-style: normal; }
@@ -100,6 +100,31 @@ b, strong { font-weight: 600; }
 .ext footer { display: flex; justify-content: space-between; margin-top: 5mm; padding-top: 3.2mm; border-top: 1px solid var(--line); font-size: 6.2pt; color: var(--ink-soft); }
 .ext footer a { color: var(--teal-ink); text-decoration: none; }
 .arr { flex: none; }
+
+/* ---------- Page 2 : devenir partenaire (demande d'Yves, 29/11) ---------- */
+.part { background: var(--navy); color: var(--white); padding: 14mm 14mm 11mm; display: flex; flex-direction: column;
+  background-image: radial-gradient(90mm 90mm at 88% 8%, rgba(77, 168, 181, .22), rgba(77, 168, 181, 0) 70%), radial-gradient(80mm 80mm at 0% 100%, rgba(77, 168, 181, .12), rgba(77, 168, 181, 0) 70%); }
+.part > .mono { font-size: 6.8pt; color: var(--glacier); }
+.part h2 { font-weight: 300; font-size: 36pt; line-height: 1.02; letter-spacing: -.02em; margin-top: 4.5mm; max-width: 160mm; }
+.part h2 em { font-style: normal; color: var(--glacier-2); }
+.part .lead { font-weight: 300; font-size: 12pt; line-height: 1.5; color: rgba(255,255,255,.82); margin-top: 5mm; max-width: 150mm; }
+.part .photo { margin-top: 7mm; height: 70mm; border-radius: var(--r); overflow: hidden; }
+.part .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; }
+.piliers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 6mm; }
+.pilier { background: rgba(255,255,255,.06); border: 1px solid var(--line-dark); border-radius: var(--r); padding: 5mm 4.6mm; }
+.pilier.fort { background: var(--teal); border-color: var(--teal); color: var(--navy); }
+.pilier .n { font-family: "IBM Plex Mono", monospace; font-weight: 300; font-size: 7pt; letter-spacing: .08em; opacity: .75; }
+.pilier h3 { font-weight: 400; font-size: 14.5pt; line-height: 1.15; letter-spacing: -.01em; margin-top: 2.4mm; }
+.pilier p { font-size: 9.2pt; line-height: 1.45; margin-top: 2.2mm; opacity: .82; }
+.coches { display: flex; flex-wrap: wrap; gap: 2mm; margin-top: 6mm; }
+.coches span { font-size: 9pt; padding: 1.6mm 3.6mm; border: 1px solid rgba(129, 207, 216, .45); border-radius: 999px; }
+.part .contact2 { margin-top: auto; background: var(--white); color: var(--ink); border-radius: var(--r); padding: 5mm 5.4mm; display: grid; grid-template-columns: 1fr 30mm; gap: 5mm; align-items: center; }
+.contact2 .mono { font-size: 6.4pt; color: var(--teal-ink); }
+.contact2 .q { font-size: 15pt; font-weight: 300; line-height: 1.25; margin-top: 2mm; }
+.contact2 .q strong { font-weight: 500; }
+.contact2 .tel { font-size: 10.4pt; margin-top: 2.6mm; color: var(--ink-soft); }
+.contact2 .qr { padding: 0; }
+.part .sign { margin-top: 4mm; padding-top: 3mm; border-top: 1px solid var(--line-dark); display: flex; justify-content: space-between; font-size: 7pt; color: rgba(255,255,255,.6); }
 </style>
 </head>
 <body>
@@ -166,6 +191,29 @@ b, strong { font-weight: 600; }
 
     <p class="bye">À très <em>bientôt&nbsp;!</em></p>
   </div>
+</section>
+
+<!-- ============ PAGE 2 : DEVENIR PARTENAIRE ============ -->
+<section class="page part">
+  <div class="mono">Devenir partenaire Eqology</div>
+  <h2>Recommandez les <span style="white-space:nowrap">oméga-3,</span> <em>on vous accompagne.</em></h2>
+  <p class="lead">Vous parlez déjà d’oméga-3 autour de vous, à vos proches ou à vos patients&nbsp;? En devenant partenaire, ils commandent chez Eqology avec votre lien. Eqology encaisse et livre.</p>
+  <div class="photo"><img src="file:///Users/damientamazout/worktrees/omega-3-site-v2/assets/v2/echange.webp" alt=""></div>
+  <div class="piliers">
+    <div class="pilier fort"><div class="n">01</div><h3>Une rétribution de suivi</h3><p>Sur chaque commande passée avec votre lien, y compris quand vos clients renouvellent leur cure.</p></div>
+    <div class="pilier"><div class="n">02</div><h3>Un parrain tout le long de votre parcours</h3><p>Il vous aide à démarrer, répond à vos questions et reste à vos côtés ensuite.</p></div>
+    <div class="pilier"><div class="n">03</div><h3>Des tutoriels et des supports</h3><p>Pour présenter le test et les produits simplement, à votre rythme.</p></div>
+  </div>
+  <div class="coches"><span>Sans stock ni livraison</span><span>Kit de bienvenue de 99&nbsp;€ remboursé</span><span>Sans engagement</span></div>
+  <div class="contact2">
+    <div>
+      <div class="mono">Contact</div>
+      <p class="q"><strong>Envie d’en savoir plus&nbsp;?</strong> Scannez le QR code ou appelez-moi.</p>
+      <p class="tel">Yves Coignard · 06 75 24 26 26</p>
+    </div>
+    <div class="qr"><img src="img/qr-partenaire.png" alt="QR code de contact"></div>
+  </div>
+  <div class="sign"><span>YAC · Yves Coignard, distributeur indépendant Eqology</span><span>Aucun revenu n’est garanti</span></div>
 </section>
 
 <!-- ============ PAGES 2-6 ============ -->
