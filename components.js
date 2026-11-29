@@ -142,10 +142,10 @@
     return `<div class="wrap py-10 grid gap-6 text-sm text-white/65">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-5">
         <img src="assets/v2/eqology-logo-blanc.png" alt="Eqology" class="w-[150px] h-auto" loading="lazy" width="1300" height="205">
-        <p class="max-w-[70ch] md:text-right">Distributeur indépendant Eqology. Les revenus d'un partenaire dépendent de son activité&nbsp;: aucun revenu n'est garanti. Le plan de rémunération officiel d'Eqology est présenté avant tout engagement.</p>
+        <p class="max-w-[70ch] md:text-right">Distributeur indépendant Eqology. Les revenus d'un partenaire dépendent de son activité&nbsp;: aucun revenu n'est garanti. Le plan officiel d'Eqology est présenté avant tout engagement.</p>
       </div>
       <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between gap-3">
-        <p>© 2026 ZENCO SAS · SIREN 504 495 946</p>
+        <p>© 2026 YAC · SIREN 840 255 889</p>
         <div class="flex gap-5"><a href="mentions-legales.html" class="hover:text-white">Mentions légales</a><a href="confidentialite.html" class="hover:text-white">Confidentialité</a></div>
       </div>
     </div>`;
@@ -169,7 +169,7 @@
         <p class="text-sm text-white/60 max-w-[62ch] md:text-right">Les compléments alimentaires ne se substituent pas à une alimentation variée et équilibrée ni à un mode de vie sain. Tenir hors de portée des enfants. Ne pas dépasser la dose journalière recommandée.</p>
       </div>
       <div class="border-t border-white/10 py-6 flex flex-col md:flex-row justify-between gap-3 text-sm text-white/60">
-        <p>© 2026 ZENCO SAS · SIREN 504 495 946 · Yves Coignard, distributeur indépendant Eqology</p>
+        <p>© 2026 YAC · SIREN 840 255 889 · Yves Coignard, distributeur indépendant Eqology</p>
         <p>Commandes, paiement et livraison assurés par Eqology · <a href="mentions-legales.html" class="underline underline-offset-4 hover:text-white">Mentions légales</a></p>
       </div>
     </div>`;
