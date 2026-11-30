@@ -11,9 +11,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/images/eqology-eq.png">
   <link rel="preload" href="assets/fonts/albertsans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/v2/site-tw.css?v=202611291200">
-  <script src="site-config.js?v=202611291200"></script>
-  <script src="catalogue.js?v=202611291200"></script>
+  <link rel="stylesheet" href="assets/v2/site-tw.css?v=202611301200">
+  <script src="site-config.js?v=202611301200"></script>
+  <script src="catalogue.js?v=202611301200"></script>
 </head>
 <body class="clair" data-entete="boutique">
   <nav id="entete" class="fixed top-0 inset-x-0 z-50"></nav>
@@ -97,7 +97,7 @@
   </main>
 
   <footer></footer>
-  <script src="components.js?v=202611291200"></script>
+  <script src="components.js?v=202611301200"></script>
   <script>
   (function () {
     const P = window.PRODUITS, C = window.CATEGORIES;
@@ -112,7 +112,7 @@
     document.getElementById('nom').textContent = p.nom;
     document.getElementById('detail').textContent = p.detail;
     document.getElementById('prix').textContent = window.prixTexte(p);
-    document.getElementById('prix-note').textContent = p.prix ? 'Prix TTC Eqology, achat unique' : (p.parMois ? 'Programme sur abonnement Eqology' : 'Prix indiqué sur la page de commande Eqology');
+    document.getElementById('prix-note').textContent = p.prix ? 'Prix TTC Eqology, achat unique' : (p.parMois ? 'Par mois, abonnement Eqology de 6 mois' + (p.premier ? ' · premier envoi : ' + p.premier + ' €' : '') : 'Prix indiqué sur la page de commande Eqology');
     document.getElementById('texte').textContent = p.texte;
     document.getElementById('points').innerHTML = p.points.map((x) => `<li class="flex gap-3"><svg class="w-5 h-5 text-glacier-300 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></svg>${x}</li>`).join('');
     document.getElementById('usage').textContent = p.usage;

@@ -50,26 +50,26 @@ window.PRODUITS = [
     usage: 'Idéal avant de commencer une supplémentation, puis quelques mois après.' },
 
   // --- Programmes (abonnement Eqology) ---
-  { slug: 'pure-nordic-health', cat: 'programmes', nom: 'Programme Pure Nordic Health', detail: 'Huile + K2 + D3 + Booster + test', parMois: 41,
+  { slug: 'pure-nordic-health', cat: 'programmes', nom: 'Programme Pure Nordic Health', detail: 'Huile + K2 + D3 + Booster + test', parMois: 101, premier: 178,
     texte: 'Le programme le plus complet : Pure Arctic Oil, vitamines K2 + D3, Nordic Energy Booster et un test pour suivre vos résultats.',
     points: ['Une huile Pure Arctic Oil au choix', 'Vitamines K2 + D3', 'Nordic Energy Booster', 'Test inclus'],
-    usage: "Programme sur abonnement Eqology : lisez la durée d'engagement sur la page de commande." },
-  { slug: 'pure-k2d3-valuepack', cat: 'programmes', nom: 'Programme Pure K2 + D3', detail: 'Huile + K2 + D3 + test', parMois: 41,
+    usage: "Abonnement Eqology de 6 mois : un premier envoi plus complet, puis une livraison chaque mois. Lisez les conditions sur la page de commande." },
+  { slug: 'pure-k2d3-valuepack', cat: 'programmes', nom: 'Programme Pure K2 + D3', detail: 'Huile + K2 + D3 + test', parMois: 65, premier: 140,
     texte: "Pure Arctic Oil et les vitamines K2 + D3, réunies dans un pack plus avantageux, avec un test pour mesurer.",
     points: ['Pure Arctic Oil', 'Vitamines K2 + D3', 'Test inclus'],
-    usage: "Programme sur abonnement Eqology : lisez la durée d'engagement sur la page de commande." },
-  { slug: 'pure-energy-booster', cat: 'programmes', nom: 'Programme Pure Energy Booster', detail: 'Huile + Booster + test', parMois: 41,
+    usage: "Abonnement Eqology de 6 mois : un premier envoi plus complet, puis une livraison chaque mois. Lisez les conditions sur la page de commande." },
+  { slug: 'pure-energy-booster', cat: 'programmes', nom: 'Programme Pure Energy Booster', detail: 'Huile + Booster + test', parMois: 77, premier: 150,
     texte: 'Une huile Pure Arctic Oil au choix et le Nordic Energy Booster, pour compléter une alimentation équilibrée.',
     points: ['Une huile Pure Arctic Oil au choix', 'Nordic Energy Booster', 'Test inclus'],
-    usage: "Programme sur abonnement Eqology : lisez la durée d'engagement sur la page de commande." },
-  { slug: 'pure-marine-collagen', cat: 'programmes', nom: 'Programme Pure Marine Collagen', detail: 'Huile + collagène marin + test', parMois: 41,
+    usage: "Abonnement Eqology de 6 mois : un premier envoi plus complet, puis une livraison chaque mois. Lisez les conditions sur la page de commande." },
+  { slug: 'pure-marine-collagen', cat: 'programmes', nom: 'Programme Pure Marine Collagen', detail: 'Huile + collagène marin + test', parMois: 93, premier: 167,
     texte: 'Pure Arctic Oil associée au collagène marin Premium+, avec un test oméga-3.',
     points: ['Pure Arctic Oil', 'Marine Collagen Premium+', 'Test inclus'],
-    usage: "Programme sur abonnement Eqology : lisez la durée d'engagement sur la page de commande." },
-  { slug: 'family-pack', cat: 'programmes', nom: 'Family Pack', detail: 'Adultes + enfants',
-    texte: 'Un flacon de Pure Arctic Oil et un flacon de Pure Arctic Oil For Kids, pour toute la famille.',
-    points: ['Pure Arctic Oil (300 ml)', 'Pure Arctic Oil For Kids (150 ml)'],
-    usage: 'Le prix et les conditions sont indiqués sur la page de commande Eqology.' },
+    usage: "Abonnement Eqology de 6 mois : un premier envoi plus complet, puis une livraison chaque mois. Lisez les conditions sur la page de commande." },
+  { slug: 'family-pack', cat: 'programmes', nom: 'Family Pack', detail: 'Adultes + enfants', parMois: 115, premier: 173,
+    texte: 'Deux flacons de Pure Arctic Oil et deux flacons de Pure Arctic Oil For Kids chaque mois, pour toute la famille.',
+    points: ['Premier mois : 4 × Pure Arctic Oil (300 ml) et 2 × For Kids (150 ml)', 'Ensuite, chaque mois : 2 × Pure Arctic Oil et 2 × For Kids', 'Test oméga-3 en option'],
+    usage: "Abonnement Eqology de 6 mois : lisez les conditions sur la page de commande." },
 
   // --- Vitamines et forme ---
   { slug: 'vitamin-k2-d3', cat: 'vitamines', nom: 'Vitamines K2 + D3', detail: 'Gélules', prix: 38, top: 6,
@@ -124,7 +124,7 @@ window.PRODUITS = [
 
 // Utilitaires communs
 window.produit = (slug) => window.PRODUITS.find((p) => p.slug === slug);
-window.prixTexte = (p) => p.prix ? p.prix.toLocaleString('fr-FR') + ' €' : (p.parMois ? 'dès ' + p.parMois + ' € / mois' : 'Prix chez Eqology');
+window.prixTexte = (p) => p.prix ? p.prix.toLocaleString('fr-FR') + ' €' : (p.parMois ? p.parMois + ' € / mois' : 'Prix chez Eqology');
 window.lienEqology = (p) => window.lienCommande('https://eqology.com/fr/eqology-' + p.slug);
 
 window.carteProduit = (p) => `
@@ -138,7 +138,7 @@ window.carteProduit = (p) => `
       <h3 class="text-[16px] sm:text-xl font-light leading-snug">${p.nom}</h3>
       <p class="text-xs sm:text-sm text-nuit/60 mt-1">${p.detail}</p>
       <div class="mt-auto pt-4 flex items-center justify-between gap-2">
-        <span class="text-base sm:text-lg leading-tight">${p.prix ? window.prixTexte(p) : (p.parMois ? 'dès ' + p.parMois + '&nbsp;€<span class="block text-xs text-nuit/60">par mois</span>' : '<span class="text-sm">Prix chez Eqology</span>')}</span>
+        <span class="text-base sm:text-lg leading-tight">${p.prix ? window.prixTexte(p) : (p.parMois ? p.parMois + '&nbsp;€<span class="block text-xs text-nuit/60">par mois</span>' : '<span class="text-sm">Prix chez Eqology</span>')}</span>
         <button type="button" data-ajouter="${p.slug}" class="relative z-20 shrink-0 inline-flex items-center gap-1.5 h-10 sm:h-9 px-3 rounded-full bg-nuit text-white text-[13px] hover:bg-glacier-600 transition-colors" aria-label="Ajouter ${p.nom} au panier"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linejoin="round" d="M5 8h14l-1 12H6L5 8Z"/><path stroke-linecap="round" d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="hidden sm:inline">Ajouter</span></button>
       </div>
     </div>
