@@ -8,7 +8,7 @@ window.CATEGORIES = [
   { id: 'tests', nom: 'Tests à domicile', image: 'assets/v2/testkit-detail.webp', accroche: 'Mesurer avant de compléter' },
   { id: 'programmes', nom: 'Programmes', image: 'assets/v2/cat-programmes.webp', accroche: 'Huile, complément et test réunis' },
   { id: 'vitamines', nom: 'Vitamines et forme', image: 'assets/v2/cat-vitamines.webp', accroche: 'K2 + D3, Nordic Energy Booster' },
-  { id: 'beaute', nom: 'Beauté', image: 'assets/v2/produits/ocean-miracle-plumping-serum.webp', produitImg: true, accroche: 'La ligne Ocean Miracle' },
+  { id: 'beaute', nom: 'Beauté', image: 'assets/v2/produits/ocean-miracle-plumping-serum.webp', produitImg: true, accroche: 'Collagène et soins Ocean Miracle' },
   { id: 'coffrets', nom: 'Coffrets de Noël', image: 'assets/v2/produits/christmas-pack-large.webp', produitImg: true, accroche: 'Des cadeaux prêts à offrir' },
 ];
 
@@ -94,6 +94,18 @@ window.PRODUITS = [
     usage: 'À mélanger avec une boisson, selon la notice.' },
 
   // --- Beauté ---
+  { slug: 'marine-collagen-premium', cat: 'beaute', nom: 'Marine Collagen Premium+', detail: 'Collagène marin · saveur citron', prix: 55, abo: true,
+    texte: "Du collagène marin hydrolysé, issu de cabillaud sauvage pêché en Arctique, avec de la vitamine C, de la glycine et de la L-arginine. Saveur citron.",
+    points: ['Collagène marin hydrolysé de cabillaud', 'Pêche durable et traçable en Arctique', 'Vitamine C, qui contribue à la formation normale du collagène', 'Saveur citron'],
+    usage: "Une dose par jour, selon les indications de l'emballage." },
+  { slug: 'collagen-booster', cat: 'beaute', nom: 'Collagen Booster', detail: '10 flacons de 50 ml · baies arctiques', prix: 51, abo: true,
+    texte: "Un collagène liquide prêt à boire, en cure de 10 jours : collagène marin certifié MSC, acide hyaluronique et astaxanthine, au goût de baies arctiques.",
+    points: ['5 g de collagène marin hydrolysé MSC par flacon', 'Acide hyaluronique et astaxanthine', 'Vitamine C, qui contribue à la formation normale du collagène', 'Un flacon par jour pendant 10 jours'],
+    usage: 'Un flacon de 50 ml par jour, pendant 10 jours.' },
+  { slug: 'anti-age-collagen', cat: 'beaute', nom: 'Anti Age Collagen Premium', detail: '30 sachets · un mois', prix: 40, abo: true,
+    texte: "Des peptides de collagène marin, des acides aminés et des vitamines, avec du thé vert matcha et de l'argousier.",
+    points: ['Collagène marin', 'Thé vert matcha et argousier', 'Vitamine C et vitamine B3', '30 sachets, de quoi tenir un mois'],
+    usage: 'Un sachet par jour.' },
   { slug: 'ocean-miracle-plumping-serum', cat: 'beaute', nom: 'Ocean Miracle, sérum repulpant', detail: '30 ml', prix: 92, badge: 'Primé',
     texte: "Un sérum léger, sans huile, qui pénètre vite. La pièce maîtresse de la ligne de soins Ocean Miracle d'Eqology.",
     points: ['Texture légère, sans huile', 'Pénètre rapidement', 'Flacon de 30 ml'],
