@@ -99,9 +99,8 @@ Il complète le `CLAUDE.md` (règles courtes) et la fiche client du CRM (`cervea
 ## Ce qui reste
 
 - [ ] **T-141 · carte bancaire** : vérifier qu'Yves l'a ajoutée au compte 1115842077938719 (texte court pour Claude dans Chrome donné le 01/12).
-- [ ] **T-180 / T-181 · bannière LinkedIn** : changer le slogan pour « Mesuré et accompagné par un conseiller… » (phrase à finir avec Yves).
-- [ ] **T-182 · présentation LinkedIn** : « Un parrain disponible tout le long de votre parcours et vous accompagne dans votre réussite.
-      (Après votre formation) ». Contredit la phrase exacte du 01/12 : demander à Damien si elle la remplace, et dans quel support.
+- [x] T-180 / T-181 · bannière LinkedIn : « Les oméga-3, mesurés et accompagnés par un conseiller. » (02/12)
+- [x] T-182 · PDF LinkedIn et bannière : « un parrain disponible tout au long de votre parcours, qui vous accompagne dans votre réussite » (02/12). Le site garde la phrase du 01/12.
 - [ ] **T-183 · prix sur Instagram** : sans doute la boutique vue depuis Instagram, corrigée par T-179 ; à confirmer avec Yves.
 - [ ] PDF LinkedIn : la pastille « Sans engagement » voisine « un abonnement » ; la retirer ? (question posée à Damien le 01/12).
 - [ ] Meta : passer l'annonceur et le payeur de ZENCO SAS à YAC.

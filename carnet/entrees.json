@@ -38,5 +38,39 @@
     "https://eqology-france.vercel.app/produit.html?p=pure-arctic-oil"
    ]
   ]
+ },
+ {
+  "id": "linkedin-slogan-parrain",
+  "e": "💼",
+  "court": "Slogan et parrain",
+  "date": "02/12/2026",
+  "titre": "Bannière et PDF LinkedIn avec les mots d'Yves",
+  "demande": "Pour la bannière il faut changer le slogan · Mesuré et accompagné par un conseiller… etc · Dans ma présentation LinkedIn il faut changer : Un parrain disponible tout le long de votre parcours et vous accompagne dans votre réussite. (Après votre formation)",
+  "clients": [
+   "Yves Coignard"
+  ],
+  "onglets": [
+   "LinkedIn"
+  ],
+  "change": [
+   "Bannière : « Les oméga-3, mesurés et accompagnés par un conseiller. »",
+   "Bannière : « un parrain disponible tout au long de votre parcours, qui vous accompagne dans votre réussite »",
+   "PDF LinkedIn, page 1 et page Devenir partenaire : la même phrase, avec « après votre formation »"
+  ],
+  "statut": "valider",
+  "commit": "3d4aad7",
+  "commits": [
+   "3d4aad7"
+  ],
+  "liens": [
+   [
+    "Bannière (Téléchargements)",
+    "Bannière LinkedIn Yves.png"
+   ],
+   [
+    "PDF (Téléchargements)",
+    "Réseau Linkedin 6 - YAC.pdf"
+   ]
+  ]
  }
 ]
