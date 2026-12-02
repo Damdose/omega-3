@@ -78,8 +78,8 @@
   "e": "🤝",
   "court": "Parrain et gras",
   "date": "02/12/2026",
-  "titre": "Plus de « premières semaines » sur la page partenaire ; « ne cite aucun produit » sans gras dans le PDF",
-  "demande": "Ça n'a été changé Damien / Sur la page d'accueil il faudrait retirer le caractère gras de « ne cite aucun produit » merci Damien",
+  "titre": "Parrain « tout au long de votre parcours » sur tout le site, plus de « commission » ; « ne cite aucun produit » sans gras dans le PDF",
+  "demande": "Ça n'a été changé Damien / Sur la page d'accueil il faudrait retirer le caractère gras de « ne cite aucun produit » merci Damien / TU AS BIEN MODIFI2 PARTOUT",
   "clients": [
    "Eqology"
   ],
@@ -88,12 +88,18 @@
    "Carte « Un parrain disponible » : « Un parrain qui vous accompagne tout au long de votre parcours et répond à vos questions par téléphone. »",
    "Étape 4 « Comment démarrer » : « …et un parrain qui vous accompagne tout au long de votre parcours. »",
    "PDF LinkedIn, page 1 : « ne cite aucun produit » en texte normal, PDF refait dans les Téléchargements",
-   "En ligne et vérifié sur eqology-france.vercel.app (390 et 1440 px)"
+   "En ligne et vérifié sur eqology-france.vercel.app (390 et 1440 px)",
+   "Page partenaire : carte « Un parrain disponible », étape 4, « Accompagné par un parrain », pastille pro « Un parrain tout au long de votre parcours »",
+   "Conditions (les deux sites) : « rétribution de suivi » au lieu de « commission »",
+   "À propos : « distributeur indépendant Eqology » au lieu de « Distributeur officiel » ; webinaire : parrain et rétribution de suivi",
+   "PDF LinkedIn, page 1 : « ne cite aucun produit » en texte normal",
+   "En ligne et vérifié : eqology-france et eqology-omega3, QR code toujours redirigé"
   ],
   "statut": "en_ligne",
-  "commit": "ef2021f",
+  "commit": "7bbc87b",
   "commits": [
-   "ef2021f"
+   "ef2021f",
+   "7bbc87b"
   ],
   "liens": []
  }
