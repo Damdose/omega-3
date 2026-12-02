@@ -1,4 +1,4 @@
-# Omega-3 — sites Eqology d'Yves Coignard (fiche client « FENA · Eqology »)
+# Omega-3 — sites Eqology d'Yves Coignard (fiche client « Eqology »)
 
 ## Ce que c'est
 Sites statiques (HTML + fonctions `api/` sur Vercel) pour Yves Coignard, distributeur Eqology

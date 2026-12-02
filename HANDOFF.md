@@ -1,7 +1,7 @@
 # HANDOFF · sites Eqology d'Yves Coignard (12/11 → 02/12/2026)
 
 Ce fichier est la passation complète du projet. À lire en entier avant de reprendre le travail.
-Il complète le `CLAUDE.md` (règles courtes) et la fiche client du CRM (`cerveau_sujet.py fiche fena-eqology`).
+Il complète le `CLAUDE.md` (règles courtes) et la fiche client du CRM (`cerveau_sujet.py fiche eqology`).
 
 ## Le client
 
@@ -9,7 +9,7 @@ Il complète le `CLAUDE.md` (règles courtes) et la fiche client du CRM (`cervea
   on lui envoie des guides pas à pas, des PDF et des messages WhatsApp courts, au vouvoiement.
 - **Sa société : YAC SAS**, SIREN 840 255 889, TVA FR64840255889, 25 rue Cino del Duca, 75017 Paris, président Yves Coignard.
   Avant le 27/11, c'était ZENCO SAS (SIREN 504 495 946). Partout sur le site et dans les documents : YAC.
-- Fiche client dans le CRM : sujet `fena-eqology` (nom historique, on ne parle plus de la FENA) ; tickets du CRM sous le projet
+- Fiche client dans le CRM : sujet `eqology` (renommé le 02/12 : le client s'appelle « Eqology », plus de FENA) ; tickets du CRM sous le projet
   `zenco-eqology`.
 - Il envoie ses retours sur WhatsApp et par mail. Chaque retour devient un ticket T-n (skill `retours-client`).
 
