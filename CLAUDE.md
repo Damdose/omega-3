@@ -10,6 +10,7 @@ Sites statiques (HTML + fonctions `api/` sur Vercel) pour Yves Coignard, distrib
 L'ancien domaine `fena-eqology.vercel.app` ne sert plus qu'à rediriger (QR code imprimé), via `vercel.json`.
 
 ## Sources de vérité
+- **`HANDOFF.md` : la passation complète (client, où vit quoi, mise en ligne, historique, ce qui reste). À lire d'abord.**
 - Retours d'Yves : tickets T-n du CRM (les commits citent `T-n`) ; ancien suivi dans `RETOURS.md`.
 - Mission, devis, factures, stratégie : `mission/` (générés par les scripts `*.py`, jamais publiés).
 - Veille concurrents : `veille/yves-2026-11/`. Webinaire (deck, bannières) : `webinaire/`.
@@ -22,7 +23,9 @@ L'ancien domaine `fena-eqology.vercel.app` ne sert plus qu'à rediriger (QR code
   long de votre parcours » (01/12).
 - Société affichée sur le site et les mentions : YAC (plus ZENCO).
 - Le remboursement du kit de bienvenue à 99 € est acquis : ne plus le faire confirmer.
-- Prix alignés sur eqology.com/fr (relevés le 30/11).
+- Prix : la liste en abonnement d'Yves (02/12) fait foi (`catalogue.js`, `abo: true`, « en abonnement ») ; les autres produits
+  gardent le prix eqology.com. Le coût du partenariat se dit « un abonnement et un kit de 99 € remboursé ».
+- Pubs Meta : jamais « rétribution de suivi » ni parrain (Damien) ; cible praticiens, 30 € par jour.
 - Facturation : Tam Labs, selon `REGLES-FACTURATION.md` (voir le CLAUDE.md du CRM). L'acompte
   ZENCO garde le n° 1004, corrigé avec le SIREN (choix de Damien).
 - Le mémo local `.claude/projects/…/project_partnership.md` (cible naturopathes FENA, Typeform) est périmé.
