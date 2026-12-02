@@ -29,7 +29,7 @@ Il complète le `CLAUDE.md` (règles courtes) et la fiche client du CRM (`cervea
 | Factures et devis | `mission/documents.py` du site V2 (Tam Labs, selon `REGLES-FACTURATION.md`) |
 | Guides pour Yves | `mission/tuto_meta.py` (compte Meta), `mission/guide_carte.py` (carte bancaire) → PDF dans `~/Downloads` |
 | Veille concurrents | `veille/yves-2026-11/` de ce dossier |
-| Carnet des changements | `carnet/` de ce dossier, publié à https://claude.ai/artifact/KchLUC4HH1GGtnmPV1bmvw |
+| Carnet des changements | `carnet/` de ce dossier, publié à https://pages.heyfuture.fr/omega-3/carnet/ (`carnet_outil.py publier .`) |
 
 ## Mettre en ligne le site V2
 
@@ -95,10 +95,12 @@ Il complète le `CLAUDE.md` (règles courtes) et la fiche client du CRM (`cervea
 
 **02/12**
 - Prix en abonnement d'Yves partout, mention « en abonnement », 3 produits de collagène ajoutés au rayon Beauté.
+- T-186 : la carte « Un parrain disponible » et l'étape 4 de la page partenaire disaient encore « les premières semaines » ; corrigé, en ligne (ef2021f).
+- T-187 : PDF LinkedIn, « ne cite aucun produit » sans gras (Yves dit « page d'accueil » pour la page 1 du PDF).
 
 ## Ce qui reste
 
-- [ ] **T-141 · carte bancaire** : vérifier qu'Yves l'a ajoutée au compte 1115842077938719 (texte court pour Claude dans Chrome donné le 01/12).
+- [ ] **T-141 / T-188 · carte bancaire** : Yves pense l'avoir ajoutée (02/12) mais ne voit « aucun prélèvement de 0 € » ; vérifier dans Facturation et paiements du compte 1115842077938719 (texte court pour Claude dans Chrome donné le 01/12).
 - [x] T-180 / T-181 · bannière LinkedIn : « Les oméga-3, mesurés et accompagnés par un conseiller. » (02/12)
 - [x] T-182 · PDF LinkedIn et bannière : « un parrain disponible tout au long de votre parcours, qui vous accompagne dans votre réussite » (02/12). Le site garde la phrase du 01/12.
 - [ ] **T-183 · prix sur Instagram** : sans doute la boutique vue depuis Instagram, corrigée par T-179 ; à confirmer avec Yves.

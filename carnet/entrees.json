@@ -72,5 +72,29 @@
     "Réseau Linkedin 6 - YAC.pdf"
    ]
   ]
+ },
+ {
+  "id": "parrain-carte-gras",
+  "e": "🤝",
+  "court": "Parrain et gras",
+  "date": "02/12/2026",
+  "titre": "Plus de « premières semaines » sur la page partenaire ; « ne cite aucun produit » sans gras dans le PDF",
+  "demande": "Ça n'a été changé Damien / Sur la page d'accueil il faudrait retirer le caractère gras de « ne cite aucun produit » merci Damien",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Carte « Un parrain disponible » : « Un parrain qui vous accompagne tout au long de votre parcours et répond à vos questions par téléphone. »",
+   "Étape 4 « Comment démarrer » : « …et un parrain qui vous accompagne tout au long de votre parcours. »",
+   "PDF LinkedIn, page 1 : « ne cite aucun produit » en texte normal, PDF refait dans les Téléchargements",
+   "En ligne et vérifié sur eqology-france.vercel.app (390 et 1440 px)"
+  ],
+  "statut": "en_ligne",
+  "commit": "ef2021f",
+  "commits": [
+   "ef2021f"
+  ],
+  "liens": []
  }
 ]
