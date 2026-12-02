@@ -100,13 +100,14 @@ Il complète le `CLAUDE.md` (règles courtes) et la fiche client du CRM (`cervea
 
 ## Ce qui reste
 
-- [ ] **T-141 / T-188 · carte bancaire** : Yves pense l'avoir ajoutée (02/12) mais ne voit « aucun prélèvement de 0 € » ; vérifier dans Facturation et paiements du compte 1115842077938719 (texte court pour Claude dans Chrome donné le 01/12).
+- [x] T-141 / T-188 · carte bancaire : ajoutée par Yves au compte 1115842077938719 (02/12).
 - [x] T-180 / T-181 · bannière LinkedIn : « Les oméga-3, mesurés et accompagnés par un conseiller. » (02/12)
 - [x] T-182 · PDF LinkedIn et bannière : « un parrain disponible tout au long de votre parcours, qui vous accompagne dans votre réussite » (02/12). Le site garde la phrase du 01/12.
 - [ ] **T-183 · prix sur Instagram** : sans doute la boutique vue depuis Instagram, corrigée par T-179 ; à confirmer avec Yves.
 - [ ] PDF LinkedIn : la pastille « Sans engagement » voisine « un abonnement » ; la retirer ? (question posée à Damien le 01/12).
 - [ ] Meta : passer l'annonceur et le payeur de ZENCO SAS à YAC.
-- [ ] Meta : créer la campagne en brouillon (objectif Prospects, événement Lead, 30 € par jour, A1 et A2), relire les textes
+- [ ] Meta : créer la campagne en brouillon depuis une session du CRM, avec le prompt `mission/prompt-campagne-meta.md`
+      (objectif Prospects, événement Lead, 30 € par jour, A1 et A2), relire les textes
       `annonces.md` (« commission » côté pub), puis lancer au feu vert.
 - [ ] Les demandes de rappel arrivent à Damien : décider si elles vont aussi à Yves (variable `LEAD_EMAIL_TO`, non changée).
 - [ ] Retours #5 et #7 (13 et 14/11) : un calendrier de prise de rendez-vous, comme « le hollandais » et « Join the team ».
