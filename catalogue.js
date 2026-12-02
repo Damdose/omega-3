@@ -1,6 +1,6 @@
 // ============================================================
 // CATALOGUE — une ligne par produit, alimente l'accueil, la boutique et les fiches.
-// Prix relevés sur eqology.com/fr le 23/11/2026 (achat unique, TTC).
+// Prix en abonnement communiqués par Yves le 02/12/2026 (abo: true) ; les autres, relevés sur eqology.com/fr le 23/11/2026 (TTC).
 // Le prix affiché chez Eqology au moment de la commande fait foi.
 // ============================================================
 window.CATEGORIES = [
@@ -14,23 +14,23 @@ window.CATEGORIES = [
 
 window.PRODUITS = [
   // --- Oméga-3 ---
-  { slug: 'pure-arctic-oil', cat: 'omega3', nom: 'Pure Arctic Oil', detail: 'Citron ou orange · 300 ml', prix: 55, badge: 'Meilleure vente', top: 1,
+  { slug: 'pure-arctic-oil', cat: 'omega3', nom: 'Pure Arctic Oil', detail: 'Citron ou orange · 300 ml', prix: 41, abo: true, badge: 'Meilleure vente', top: 1,
     texte: "L'huile de référence d'Eqology : des oméga-3 de morue sauvage pêchée en Arctique, de l'huile d'olive vierge extra biologique et de la vitamine D3.",
     points: ['Oméga-3 à spectre complet, EPA et DHA', "Huile d'olive vierge extra biologique pressée à froid", 'Vitamine D3', 'Pêche certifiée MSC, flacon en verre'],
     usage: 'Environ 0,15 ml par kilo de poids par jour, de préférence au repas. Au réfrigérateur après ouverture.' },
-  { slug: 'pure-arctic-oil-natural', cat: 'omega3', nom: 'Pure Arctic Oil Natural', detail: 'Sans arôme ajouté · 300 ml', prix: 57,
+  { slug: 'pure-arctic-oil-natural', cat: 'omega3', nom: 'Pure Arctic Oil Natural', detail: 'Sans arôme ajouté · 300 ml', prix: 43, abo: true,
     texte: "La même huile, au goût naturel de l'Arctique : 1 500 mg d'EPA et de DHA pour 10 ml, avec huile d'olive biologique et vitamine D.",
     points: ["1 500 mg d'EPA et de DHA pour 10 ml", 'Sans arôme ajouté', "Huile d'olive vierge extra biologique", 'Vitamine D'],
     usage: 'Environ 0,15 ml par kilo de poids par jour. Au réfrigérateur après ouverture.' },
-  { slug: 'pure-arctic-oil-gold', cat: 'omega3', nom: 'Pure Arctic Oil Gold', detail: 'Lutéine, vitamines A et D · 300 ml', prix: 87, top: 3,
+  { slug: 'pure-arctic-oil-gold', cat: 'omega3', nom: 'Pure Arctic Oil Gold', detail: 'Lutéine, vitamines A et D · 300 ml', prix: 65, abo: true, top: 3,
     texte: "Plus d'EPA et de DHA par dose quotidienne, enrichie en lutéine, vitamine A et vitamine D. Le DHA contribue au fonctionnement normal du cerveau et au maintien d'une vision normale.",
     points: ["Plus d'EPA et de DHA par dose", 'Lutéine et vitamine A', 'Vitamine D', 'Arôme citron frais'],
     usage: 'Une dose par jour au repas. Au réfrigérateur après ouverture.' },
-  { slug: 'pure-arctic-oil-heart-energy', cat: 'omega3', nom: 'Pure Arctic Oil Heart & Energy', detail: 'Avec ubiquinol (CoQ10) · 300 ml', prix: 87, top: 4,
+  { slug: 'pure-arctic-oil-heart-energy', cat: 'omega3', nom: 'Pure Arctic Oil Heart & Energy', detail: 'Avec ubiquinol (CoQ10) · 300 ml', prix: 65, abo: true, top: 4,
     texte: "Les oméga-3 de Pure Arctic Oil enrichis en Kaneka Ubiquinol®, la forme active de la coenzyme Q10. L'EPA et le DHA contribuent à une fonction cardiaque normale (250 mg par jour).",
     points: ['Oméga-3 à spectre complet', 'Ubiquinol Kaneka® (CoQ10)', 'Formule primée', 'Pêche certifiée MSC'],
     usage: 'Une dose par jour au repas. Au réfrigérateur après ouverture.' },
-  { slug: 'pure-vegan-oil', cat: 'omega3', nom: 'Pure Vegan Oil', detail: "Oméga-3 d'algues · 300 ml", prix: 88, badge: 'Végan', top: 5,
+  { slug: 'pure-vegan-oil', cat: 'omega3', nom: 'Pure Vegan Oil', detail: "Oméga-3 d'algues · 300 ml", prix: 66, abo: true, badge: 'Végan', top: 5,
     texte: "Des oméga-3 issus de microalgues cultivées durablement, avec de l'huile d'olive biologique, de la lutéine et de la vitamine D : 1 500 mg d'EPA et de DHA pour 10 ml.",
     points: ['100 % végan, sans poisson', "1 500 mg d'EPA et de DHA pour 10 ml", '10 mg de lutéine', 'Vitamine D'],
     usage: 'Une dose par jour au repas. Au réfrigérateur après ouverture.' },
@@ -40,11 +40,11 @@ window.PRODUITS = [
     usage: "Selon l'âge et le poids de l'enfant, au repas. Au réfrigérateur après ouverture." },
 
   // --- Tests ---
-  { slug: 'omega-3-test-kit', cat: 'tests', nom: 'Test oméga-3', detail: 'À domicile · résultats en ligne', prix: 88, badge: 'Pour commencer', top: 2,
+  { slug: 'omega-3-test-kit', cat: 'tests', nom: 'Test oméga-3', detail: 'À domicile · résultats en ligne', prix: 45, abo: true, badge: 'Pour commencer', top: 2,
     texte: "Une goutte de sang prélevée chez vous, analysée par un laboratoire indépendant : le profil de 11 acides gras, le rapport oméga-6 / oméga-3 et l'indice oméga-3.",
     points: ['Test à domicile en sept étapes', '11 acides gras analysés', 'Rapport oméga-6 / oméga-3 et indice oméga-3', 'Résultats anonymes en ligne sous 20 à 25 jours ouvrés'],
     usage: "Faites un premier test, puis un second après environ quatre mois de prise d'huile pour comparer." },
-  { slug: 'vitamin-k2d3-test', cat: 'tests', nom: 'Test vitamines K2 et D3', detail: 'À domicile · résultats en ligne', prix: 115,
+  { slug: 'vitamin-k2d3-test', cat: 'tests', nom: 'Test vitamines K2 et D3', detail: 'À domicile · résultats en ligne', prix: 115, abo: true,
     texte: 'Un test à faire chez soi pour connaître sa concentration sanguine en vitamine K2 (MK7) et en vitamine D3.',
     points: ['Test à domicile', 'Vitamine K2 (MK7) et vitamine D3', 'Résultats en ligne'],
     usage: 'Idéal avant de commencer une supplémentation, puis quelques mois après.' },
@@ -72,23 +72,23 @@ window.PRODUITS = [
     usage: "Abonnement Eqology de 6 mois : lisez les conditions sur la page de commande." },
 
   // --- Vitamines et forme ---
-  { slug: 'vitamin-k2-d3', cat: 'vitamines', nom: 'Vitamines K2 + D3', detail: 'Gélules', prix: 38, top: 6,
+  { slug: 'vitamin-k2-d3', cat: 'vitamines', nom: 'Vitamines K2 + D3', detail: 'Gélules', prix: 28, abo: true, top: 6,
     texte: "De la vitamine K2 (ménaquinone-7) et de la vitamine D3. La vitamine D contribue au maintien d'une ossature normale.",
     points: ['Vitamine K2 (MK-7)', 'Vitamine D3', 'Une gélule par jour'],
     usage: 'Une gélule par jour, au repas.' },
-  { slug: 'vitamin-k2d3-drops', cat: 'vitamines', nom: 'Vitamines K2 + D3 en gouttes', detail: 'Flacon compte-gouttes', prix: 43,
+  { slug: 'vitamin-k2d3-drops', cat: 'vitamines', nom: 'Vitamines K2 + D3 en gouttes', detail: 'Flacon compte-gouttes', prix: 32, abo: true,
     texte: 'Les vitamines K2 et D3 en gouttes, faciles à doser pour toute la famille. La vitamine D contribue au fonctionnement normal du système immunitaire.',
     points: ['Vitamine K2 naturelle', 'Vitamine D3', 'Format gouttes'],
     usage: 'Quelques gouttes par jour, selon la notice.' },
-  { slug: 'vitamin-k2d3-gold', cat: 'vitamines', nom: 'K2 + D3 Gold', detail: 'Avec astaxanthine', prix: 48,
+  { slug: 'vitamin-k2d3-gold', cat: 'vitamines', nom: 'K2 + D3 Gold', detail: 'Avec astaxanthine', prix: 36, abo: true,
     texte: "Vitamine K2 MenaQ7®, vitamine D3 et astaxanthine naturelle Astalif®, un antioxydant d'origine nordique.",
     points: ['Vitamine K2 MenaQ7®', 'Vitamine D3', 'Astaxanthine Astalif®'],
     usage: 'Une gélule par jour, au repas.' },
-  { slug: 'nordic-energy-booster', cat: 'vitamines', nom: 'Nordic Energy Booster', detail: 'Vitamines, minéraux, antioxydants', prix: 51,
+  { slug: 'nordic-energy-booster', cat: 'vitamines', nom: 'Nordic Energy Booster', detail: 'Vitamines, minéraux, antioxydants', prix: 38, abo: true,
     texte: "Un complexe de vitamines, de minéraux et d'antioxydants à forte biodisponibilité, doux pour l'estomac.",
     points: ['Vitamines et minéraux', 'Antioxydants', "Doux pour l'estomac"],
     usage: 'Selon la notice, au repas.' },
-  { slug: 'pure-vegan-shake', cat: 'vitamines', nom: 'Pure Vegan Shake', detail: 'Protéines de riz et de pois', prix: 49,
+  { slug: 'pure-vegan-shake', cat: 'vitamines', nom: 'Pure Vegan Shake', detail: 'Protéines de riz et de pois', prix: 35, abo: true,
     texte: 'Un substitut de repas végétal à base de protéines de riz et de pois.',
     points: ['Protéines de riz et de pois', '100 % végétal'],
     usage: 'À mélanger avec une boisson, selon la notice.' },
