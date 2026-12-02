@@ -1,0 +1,40 @@
+[
+ {
+  "id": "prix-abonnement",
+  "e": "🏷️",
+  "court": "Prix en abonnement",
+  "date": "02/12/2026",
+  "titre": "Les prix du site sont ceux de l'abonnement, comme dans la liste d'Yves",
+  "demande": "les prix sont pas les bons mets partout les memes",
+  "clients": [
+   "Yves Coignard"
+  ],
+  "onglets": [
+   "Boutique",
+   "Fiches produit",
+   "Accueil",
+   "Le test"
+  ],
+  "change": [
+   "Liste d'Yves du 02/12 appliquée : Pure Arctic Oil 41 €, Natural 43 €, Gold et Heart & Energy 65 €, Vegan 66 €, test oméga-3 45 €",
+   "Vitamines : K2 + D3 28 €, gouttes 32 €, Gold 36 €, test K2D3 115 €, Nordic Energy Booster 38 €, Shake 35 €",
+   "Mention « en abonnement » sur la fiche produit et en bas de la boutique",
+   "Accueil et page du test : le 88 € écrit en dur remplacé"
+  ],
+  "statut": "en_ligne",
+  "commit": "fc22f75",
+  "commits": [
+   "fc22f75"
+  ],
+  "liens": [
+   [
+    "Boutique en ligne",
+    "https://eqology-france.vercel.app/boutique.html"
+   ],
+   [
+    "Fiche Pure Arctic Oil",
+    "https://eqology-france.vercel.app/produit.html?p=pure-arctic-oil"
+   ]
+  ]
+ }
+]
