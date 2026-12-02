@@ -118,12 +118,14 @@
    "Chaque maillon repassé avec les skills Meta : mesure, conformité, page d'arrivée, budget.",
    "Trois corrections à faire sur le site : la question du métier, l'événement réservé aux praticiens, les titres alignés sur les pubs.",
    "Quatre contrôles à faire dans le compte Meta avant de monter la campagne, chacun avec sa parade.",
-   "Un calendrier de 14 jours, 420 € au plus, avec les règles d'arrêt écrites d'avance."
+   "Un calendrier de 14 jours, 420 € au plus, avec les règles d'arrêt écrites d'avance.",
+   "Ajout du 02/12 : visuels fixes la première semaine, vidéos la deuxième ; visuels verticaux à recomposer dans les zones sûres."
   ],
   "statut": "valider",
-  "commit": "8c35426",
+  "commit": "d4686f5",
   "commits": [
-   "8c35426"
+   "8c35426",
+   "d4686f5"
   ],
   "liens": []
  }
