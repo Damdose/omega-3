@@ -20,7 +20,9 @@ body { width: 1080px; height: 1920px; overflow: hidden; font-family: 'Albert San
 .ident { display: flex; align-items: center; gap: 22px; animation: entre .9s var(--sortie) both; }
 .ident img { height: 40px; width: auto; }
 .mono { font-family: 'IBM Plex Mono', monospace; font-size: 21px; letter-spacing: 0; text-transform: uppercase; opacity: .72; }
-h1 { font-weight: 300; font-size: 112px; line-height: 1; letter-spacing: -0.035em; margin-top: 40px; max-width: 11ch; }
+h1 { font-weight: 300; font-size: 112px; line-height: 1; letter-spacing: -0.035em; margin-top: 40px; }
+h1 .l span { white-space: nowrap; }
+.c-partner h1, .c-revenu h1 { font-size: 100px; }
 h1 .l { display: block; overflow: hidden; padding-bottom: .08em; }
 h1 .l span { display: block; animation: monte 1s var(--sortie) both; }
 h1 .l:nth-child(2) span { animation-delay: .12s; } h1 .l:nth-child(3) span { animation-delay: .24s; }
@@ -45,6 +47,8 @@ h1 em { font-style: normal; color: #3D8691; }
 .fin .gros { font-size: 52px; line-height: 1.05; letter-spacing: -0.03em; }
 .fin .gros b { font-weight: 400; color: #5BBFCB; }
 .fin .moyen { font-size: 32px; margin-top: 16px; color: rgba(255,255,255,.82); }
+.fin .petit { font-size: 22px; margin-top: 14px; color: rgba(255,255,255,.66); }
+.fin p.petit { animation-delay: 6.6s; }
 .fin .pied { display: flex; align-items: center; justify-content: space-between; margin-top: 34px; padding-top: 26px; border-top: 1px solid rgba(255,255,255,.18); }
 .fin .pied img { height: 38px; width: auto; }
 .fin .mono { opacity: .7; }
@@ -56,17 +60,25 @@ h1 em { font-style: normal; color: #3D8691; }
 var c = new URLSearchParams(location.search).get('c') || 'cures';
 // Titres de annonces.md ; étapes reprises des visuels validés (aucune nouvelle promesse)
 var V = {
+  partner: { scene: 'cures', h1: ['Devenez', '<em>business partner</em>', 'Eqology.'],
+    etapes: [['Vous', 'Recommandez le test et la cure'], ['Vos patients', 'Commandent avec votre lien'], ['Eqology', 'Encaisse et livre']],
+    fin: 'Un complément de revenu, <b>sans stock.</b>' },
+  revenu: { scene: 'revenu', h1: ['Un complément', 'de revenu,', '<em>sans rien vendre.</em>'],
+    etapes: [['Stock', 'Aucun'], ['Paiements', 'Gérés par Eqology'], ['Démarrage', 'Kit de 99 € remboursé']],
+    fin: 'Devenez <b>business partner Eqology.</b>' },
   cures: { h1: ['Ajoutez le test', 'oméga‑3', '<em>à vos cures.</em>'],
     etapes: [['Avant', 'Le test, à domicile'], ['Pendant', 'La cure, huile de Norvège'], ['Après', 'Le second test']] },
   test: { h1: ['Mesurez avant', '<em>de conseiller.</em>'],
     etapes: [['Où', 'Au bout du doigt, chez eux'], ['Qui', 'Un laboratoire indépendant'], ['Quand', 'Avant la cure, puis après']] }
 }[c];
+document.body.classList.add('c-' + c);
 document.getElementById('racine').innerHTML =
-  '<div class="scene"><img src="scenes/' + c + '-9x16.png" alt=""></div><div class="voile"></div>'
+  '<div class="scene"><img src="scenes/' + (V.scene || c) + '-9x16.png" alt=""></div><div class="voile"></div>'
   + '<div class="haut"><div class="ident"><img src="../assets/images/eqology-logo.png" alt="Eqology"><span class="mono">Distributeur indépendant Eqology</span></div>'
   + '<h1>' + V.h1.map(function (l) { return '<span class="l"><span>' + l + '</span></span>'; }).join('') + '</h1></div>'
   + '<div class="etapes">' + V.etapes.map(function (e) { return '<div class="etape"><span class="n">' + e[0] + '</span><b>' + e[1] + '</b></div>'; }).join('') + '</div>'
-  + '<div class="fin"><p class="gros">Kit de bienvenue de <b>99&nbsp;€ remboursé.</b></p><p class="moyen">Rappel sous 48 h, sans engagement.</p>'
+  + '<div class="fin"><p class="gros">' + (V.fin || 'Kit de bienvenue de <b>99&nbsp;€ remboursé.</b>') + '</p><p class="moyen">' + (V.fin ? 'Kit de 99&nbsp;€ remboursé · rappel sous 48 h, sans engagement.' : 'Rappel sous 48 h, sans engagement.') + '</p>'
+  + (V.fin ? '<p class="petit">Ce que vous gagnez dépend de votre activité. Aucun revenu n’est garanti.</p>' : '')
   + '<div class="pied"><img src="../assets/v2/eqology-logo-blanc.png" alt=""><span class="mono">Distributeur indépendant Eqology</span></div></div>';
 </script>
 </body>

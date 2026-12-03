@@ -38,6 +38,10 @@ const SCENES = {
     + 'The Pure Arctic Oil bottle stands on the desk beside a closed notebook. Only hands and forearms are visible, no faces. Eye-level close shot. '
     + 'The upper part of the frame is a soft, bright, out-of-focus room background, leaving generous empty space for a headline. ' + STYLE,
 };
+// P2 · Complément de revenu, sans rien vendre au cabinet : le cabinet lui-même, rien à vendre en vue
+SCENES.revenu = PRODUITS + 'Scene: a calm, well-kept naturopath consultation room seen from the doorway. Two comfortable armchairs face a light oak desk; on the desk only the Pure Arctic Oil bottle and the Omega-3 Test Kit pouch, a closed notebook and a small plant. '
+  + 'No shelves of products, no cash register, no boxes: nothing that looks like a shop. A large window with sheer linen curtains on the left. '
+  + 'The upper part of the frame is a bright, plain off-white wall, leaving generous empty space for a headline. ' + STYLE;
 const FORMATS = { '4x5': '4:5', '9x16': '9:16' };
 
 const voulues = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(SCENES);

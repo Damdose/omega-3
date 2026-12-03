@@ -64,3 +64,41 @@ Laissez votre numéro : un distributeur indépendant Eqology vous rappelle sous 
 
 **Titre** : Vous conseillez, Eqology encaisse et livre
 **Description** : Rappel sous 48 h, sans engagement
+
+---
+
+# Lot 2 · business partner (03/12, à valider par Damien)
+
+Damien, 03/12 : « la pub doit être sur devenir business partner », « gain de revenu ». Même cible (praticiens), mêmes réglages.
+Visuels : `lot2/partner-*` et `lot2/revenu-*` (variantes charte et photo, 4:5 et 9:16), vidéos `lot2/*-video-9x16.mp4`.
+Règle Meta des offres de revenu : aucun montant, le modèle décrit en entier, la mention « Aucun revenu n'est garanti ».
+
+## P1 · Business partner
+
+Lien : `https://eqology-france.vercel.app/partenaire.html?cible=pro&utm_source=meta&utm_medium=paid&utm_campaign=praticiens&utm_content=partner`
+
+Praticien de santé au naturel, vous conseillez déjà des cures à vos patients ? Devenez business partner Eqology et faites-en un complément de revenu.
+
+Vous recommandez le test oméga‑3 et l'huile de Norvège. Vos patients commandent seuls avec votre lien, Eqology encaisse et livre, et vous touchez une commission sur chaque commande, renouvellements compris. Pas de stock, pas de paiement à gérer.
+
+Votre kit de bienvenue de 99 € vous est remboursé. Ce que vous gagnez dépend de votre activité : le plan officiel d'Eqology vous est présenté avant tout engagement.
+
+Laissez votre numéro : un distributeur indépendant Eqology vous rappelle sous 48 h.
+
+**Titre** : Devenez business partner Eqology
+**Description** : Rappel sous 48 h, sans engagement
+
+## P2 · Complément de revenu
+
+Lien : `https://eqology-france.vercel.app/partenaire.html?cible=pro&utm_source=meta&utm_medium=paid&utm_campaign=praticiens&utm_content=revenu`
+
+Un complément de revenu, sans rien vendre au cabinet. En devenant business partner Eqology, vous recommandez le test oméga‑3 à vos patients, et ils commandent en ligne avec votre lien.
+
+Eqology encaisse, expédie et gère le service client ; vous touchez une commission sur leurs commandes. Votre kit de bienvenue de 99 € vous est remboursé.
+
+Aucun revenu n'est garanti : le plan officiel vous est présenté ligne par ligne, avant tout engagement.
+
+Laissez votre numéro : un distributeur indépendant Eqology vous rappelle sous 48 h.
+
+**Titre** : Un complément de revenu, sans stock
+**Description** : Rappel sous 48 h, sans engagement

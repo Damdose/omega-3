@@ -49,6 +49,17 @@ li::before { content: '✓'; flex-shrink: 0; width: 46px; height: 46px; border-r
 .etape:not(:last-child)::after { content: '→'; position: absolute; right: -25px; top: 50%; transform: translateY(-50%); z-index: 1; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-size: 22px; background: #0B1D2E; color: #5BBFCB; border: 1px solid rgba(91,191,203,.5); }
 .etape.fort::after { color: #5BBFCB; }
 .note { font-size: 28px; margin-top: 26px; opacity: .82; }
+.mention { font-size: 22px; line-height: 1.35; margin-top: 18px; opacity: .7; max-width: 40ch; }
+.scene .mention { opacity: .78; }
+.story .scene .mention { max-width: 34ch; }
+/* Lot 2 : titres plus longs, tenus en deux ou trois lignes */
+.scene.partner h1, .scene.revenu h1 { font-size: 88px; max-width: 15ch; }
+.story .scene.partner h1, .story .scene.revenu h1 { font-size: 96px; }
+.scene.partner .sous, .scene.revenu .sous { font-size: 31px; max-width: 30ch; }
+.scene.partner .fond::after, .scene.revenu .fond::after { background: linear-gradient(180deg, rgba(245,244,240,.94) 0%, rgba(245,244,240,.86) 36%, rgba(245,244,240,0) 56%); }
+.story .scene.partner .fond::after, .story .scene.revenu .fond::after { background: linear-gradient(180deg, rgba(245,244,240,.94) 0%, rgba(245,244,240,.88) 34%, rgba(245,244,240,0) 48%); }
+.story .sable.revenu h1 { font-size: 100px; }
+.story .sable.revenu ul { display: none; }
 /* Cabinet : photo pleine page */
 .plein { padding: 0; }
 .plein .fond { position: absolute; inset: 0; }
@@ -87,7 +98,26 @@ var q = new URLSearchParams(location.search), c = q.get('c') || 'cures', f = q.g
 if (f === 'story') document.body.classList.add('story');
 var oeil = '<span class="oeil">Praticiens de santé au naturel</span>';
 var pied = function (blanc) { return '<div class="pied"><img src="../assets/' + (blanc ? 'v2/eqology-logo-blanc.png' : 'images/eqology-logo.png') + '" alt=""><span class="mono">Distributeur indépendant Eqology</span></div>'; };
+var MENTION = '<p class="mention">Ce que vous gagnez dépend de votre activité. Aucun revenu n’est garanti&nbsp;: le plan officiel d’Eqology vous est présenté avant tout engagement.</p>';
 var P = {
+  // Lot 2 · P1 Business partner : le partenariat d'abord, le mécanisme en trois temps
+  partner: '<div class="page nuit">' + oeil
+    + '<h1>Devenez <em>business partner</em> Eqology.</h1>'
+    + '<div class="photo"><img src="../assets/v2/flacon-kit.webp" style="object-position:50% 60%"></div>'
+    + '<div class="frise">'
+    +   '<div class="etape"><span class="n">Vous</span><b>Recommandez</b><span>le test et la cure à vos patients</span></div>'
+    +   '<div class="etape fort"><span class="n">Vos patients</span><b>Commandent</b><span>seuls, avec votre lien</span></div>'
+    +   '<div class="etape"><span class="n">Eqology</span><b>Encaisse et livre</b><span>sans stock pour vous</span></div>'
+    + '</div>'
+    + '<p class="note">Un complément de revenu, avec une commission sur chaque commande.</p>' + MENTION
+    + pied(true) + '</div>',
+  // Lot 2 · P2 Complément de revenu : sans rien vendre au cabinet
+  revenu: '<div class="page sable revenu">' + oeil
+    + '<h1>Un complément de revenu, <em>sans rien vendre au cabinet.</em></h1>'
+    + '<p class="sous">Devenez business partner Eqology&nbsp;: vous recommandez, vos patients commandent seuls.</p>'
+    + '<div class="photo"><img src="scenes/revenu-4x5.png" style="object-position:50% 70%"><span class="badge">Kit de bienvenue de <b>99&nbsp;€ remboursé</b></span></div>'
+    + '<ul><li>Aucun stock, aucun paiement à gérer</li><li>Eqology encaisse, livre et gère le service client</li></ul>' + MENTION
+    + pied(false) + '</div>',
   // 1 · Les cures : le mécanisme que le praticien connaît déjà
   cures: '<div class="page nuit">' + oeil
     + '<h1>Ajoutez le test oméga‑3 <em>à vos cures.</em></h1>'
@@ -114,13 +144,15 @@ var P = {
 };
 // Variante « Photo » : la scène générée (pubs/scenes, kie-scenes.mjs), les titres de annonces.md
 var PHOTO = {
+  partner: { h1: 'Devenez <em>business partner</em> Eqology.', sous: 'Vos patients commandent avec votre lien, Eqology encaisse et livre&nbsp;: un complément de revenu, sans stock.', scene: 'cures', mention: true },
+  revenu: { h1: 'Un complément de revenu, <em>sans rien vendre au cabinet.</em>', sous: 'Devenez business partner Eqology&nbsp;: vous recommandez, vos patients commandent seuls.', scene: 'revenu', mention: true },
   cures: { h1: 'Ajoutez le test oméga‑3 <em>à vos cures.</em>', sous: 'Un test avant la cure, un second test après&nbsp;: vos patients voient où ils en sont.' },
   test: { h1: 'Mesurez avant <em>de conseiller.</em>', sous: 'Un test à domicile, au bout du doigt, analysé par un laboratoire indépendant.' }
 };
 if (v === 'photo' && PHOTO[c]) {
-  P[c] = '<div class="page scene ' + c + '"><div class="fond"><img src="scenes/' + c + '-' + (f === 'story' ? '9x16' : '4x5') + '.png" alt=""></div>'
+  P[c] = '<div class="page scene ' + c + '"><div class="fond"><img src="scenes/' + (PHOTO[c].scene || c) + '-' + (f === 'story' ? '9x16' : '4x5') + '.png" alt=""></div>'
     + '<div class="ident"><img src="../assets/images/eqology-logo.png" alt="Eqology"><span class="mono">Distributeur indépendant Eqology</span></div>'
-    + '<h1>' + PHOTO[c].h1 + '</h1><p class="sous">' + PHOTO[c].sous + '</p>'
+    + '<h1>' + PHOTO[c].h1 + '</h1><p class="sous">' + PHOTO[c].sous + '</p>' + (PHOTO[c].mention ? MENTION : '')
     + '<span class="pastille">Kit de bienvenue de <b>99&nbsp;€ remboursé</b></span></div>';
 }
 document.getElementById('racine').innerHTML = P[c] || P.cures;
