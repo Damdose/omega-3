@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Créas Meta praticiens · repartir de zéro (03/12)</title>
+<!-- Damien, 03/12 : « tout est nul, repars de zéro, pas d'image d'Yves ». Aucun gabarit des lots 1 à 4.
+     Deux directions, peu de mots, les vrais produits détourés, aucune personne :
+     A · zero.html?c=metier&m=naturo|diet|kine|osteo  : son métier en un mot géant, une ligne, les produits en grand
+     B · zero.html?c=conv                             : l'échange qu'il a déjà avec son patient, puis la commission
+     f=carre (1080×1350) | story (1080×1920 : texte entre 270 et 1240 px) -->
+<style>
+@font-face { font-family: 'Albert Sans'; src: url('../assets/fonts/albertsans.woff2') format('woff2'); font-weight: 100 900; }
+@font-face { font-family: 'IBM Plex Mono'; src: url('../assets/fonts/ibmplexmono-400.woff2') format('woff2'); font-weight: 400; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #racine { height: 100%; }
+body { width: 1080px; height: 1350px; overflow: hidden; font-family: 'Albert Sans', sans-serif; font-weight: 300; letter-spacing: -0.02em; color: #0B1D2E; }
+body.story { height: 1920px; }
+.page { position: relative; width: 100%; height: 100%; overflow: hidden; }
+.logo { position: absolute; left: 80px; top: 70px; height: 40px; width: auto; }
+.story .logo { top: 300px; }
+.signe { position: absolute; left: 232px; top: 80px; font-family: 'IBM Plex Mono', monospace; font-size: 19px; letter-spacing: 0; text-transform: uppercase; opacity: .6; }
+.story .signe { top: 310px; }
+
+/* A · Le métier */
+.metier { background: #D9ECEE; }
+.metier .texte { position: absolute; left: 74px; right: 60px; top: 150px; }
+.story .metier .texte { top: 380px; }
+.metier .mot { font-weight: 300; font-size: 156px; line-height: .95; letter-spacing: -0.05em; white-space: nowrap; }
+.metier .ligne { margin-top: 34px; margin-left: 6px; width: 600px; font-size: 52px; line-height: 1.1; letter-spacing: -0.03em; }
+.metier .ligne b { font-weight: 400; color: #2F6F79; }
+.duo { position: absolute; right: -30px; bottom: -40px; width: 820px; height: 760px; }
+.story .duo { right: -20px; bottom: 380px; }
+.duo img { position: absolute; bottom: 0; height: auto; filter: drop-shadow(0 40px 40px rgba(11,29,46,.22)); }
+.duo .flacon { right: 330px; width: 560px; }
+.duo .test { right: 0; width: 480px; bottom: 20px; transform: rotate(6deg); }
+
+/* B · La conversation */
+.conv { background: #F5F4F0; }
+.fil { position: absolute; left: 80px; right: 80px; top: 190px; display: grid; gap: 26px; }
+.story .fil { top: 400px; }
+.qui { font-family: 'IBM Plex Mono', monospace; font-size: 19px; letter-spacing: 0; text-transform: uppercase; opacity: .55; margin-bottom: 10px; }
+.bulle { max-width: 700px; font-size: 46px; line-height: 1.12; letter-spacing: -0.025em; padding: 30px 38px; border-radius: 40px; }
+.patient { justify-self: start; } .patient .bulle { background: #fff; border-bottom-left-radius: 10px; box-shadow: 0 18px 40px -28px rgba(11,29,46,.45); }
+.vous { justify-self: end; text-align: right; } .vous .bulle { background: #0B1D2E; color: #fff; border-bottom-right-radius: 10px; text-align: left; }
+.chute { position: absolute; left: 80px; width: 520px; bottom: 150px; font-size: 64px; line-height: 1.02; letter-spacing: -0.04em; }
+.chute b { font-weight: 400; color: #2F6F79; }
+.story .chute { bottom: 760px; }
+.conv .duo { width: 560px; height: 560px; right: -20px; bottom: -10px; }
+.story .conv .duo { bottom: 420px; right: -10px; }
+.conv .duo .flacon { width: 400px; right: 220px; } .conv .duo .test { width: 330px; }
+</style>
+</head>
+<body>
+<div id="racine"></div>
+<script>
+var q = new URLSearchParams(location.search), c = q.get('c') || 'metier', f = q.get('f') || 'carre', m = q.get('m') || 'naturo';
+if (f === 'story') document.body.classList.add('story');
+var MOT = { naturo: 'Naturopathe&nbsp;?', diet: 'Diététicien&nbsp;?', kine: 'Kiné&nbsp;?', osteo: 'Ostéopathe&nbsp;?' };
+var duo = '<div class="duo"><img class="flacon" src="../assets/images/eqology-real/arctic-natural.png" alt=""><img class="test" src="../assets/images/eqology-real/testkit.png" alt=""></div>';
+var logo = '<img class="logo" src="../assets/images/eqology-logo.png" alt="Eqology">';
+var signe = '<p class="signe">Distributeur indépendant Eqology</p>';
+var P = {
+  metier: '<div class="page metier">' + logo + '<div class="texte"><h1 class="mot">' + (MOT[m] || MOT.naturo) + '</h1>'
+    + '<p class="ligne">Vos conseils en oméga‑3 peuvent vous rapporter <b>une commission.</b></p></div>' + duo + signe + '</div>',
+  conv: '<div class="page conv">' + logo
+    + '<div class="fil"><div class="patient"><p class="qui">Votre patient</p><p class="bulle">Vous me conseillez quels oméga‑3&nbsp;?</p></div>'
+    + '<div class="vous"><p class="qui">Vous</p><p class="bulle">Faites d’abord ce test chez vous. Je vous envoie mon lien.</p></div></div>'
+    + '<p class="chute">Et à chaque commande, <b>vous touchez une commission.</b></p>' + duo + signe + '</div>'
+};
+document.getElementById('racine').innerHTML = P[c] || P.metier;
+</script>
+</body>
+</html>
