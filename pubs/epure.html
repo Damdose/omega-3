@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Visuels Meta épurés · praticiens (lot 4)</title>
+<!-- Lot 4 (03/12) : peu de mots sur l'image, tout le détail dans le texte de la pub.
+     Modèle relevé dans la bibliothèque Meta : les pubs pour thérapeutes qui durent (189 à 254 jours) s'ouvrent sur une question
+     qui nomme le métier et gardent un visuel presque sans texte (une personne, ou un titre court).
+     epure.html?c=visage|produit&f=carre|story · rendu par pubs/rendre-lot4.mjs -->
+<style>
+@font-face { font-family: 'Albert Sans'; src: url('../assets/fonts/albertsans.woff2') format('woff2'); font-weight: 100 900; }
+@font-face { font-family: 'IBM Plex Mono'; src: url('../assets/fonts/ibmplexmono-400.woff2') format('woff2'); font-weight: 400; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; height: 1350px; overflow: hidden; font-family: 'Albert Sans', sans-serif; font-weight: 300; letter-spacing: -0.02em; }
+body.story { height: 1920px; }
+#racine { height: 100%; }
+.page { position: relative; width: 100%; height: 100%; overflow: hidden; }
+.texte { position: absolute; left: 76px; right: 76px; top: 76px; }
+.story .texte { top: 300px; left: 80px; right: 80px; }
+.q { font-weight: 300; font-size: 128px; line-height: .98; letter-spacing: -0.04em; }
+.r { font-size: 56px; line-height: 1.08; letter-spacing: -0.03em; margin-top: 30px; max-width: 15ch; }
+.r em { font-style: normal; }
+.sign { position: absolute; left: 76px; bottom: 70px; display: flex; align-items: center; gap: 20px; }
+.story .sign { left: 80px; bottom: 720px; }
+.sign img { height: 36px; width: auto; }
+.sign span { font-family: 'IBM Plex Mono', monospace; font-size: 20px; letter-spacing: 0; text-transform: uppercase; }
+
+/* Visage : Yves, le distributeur, sur le bleu nuit du site */
+.visage { background: #0B1D2E; color: #fff; }
+.visage .portrait { position: absolute; right: -60px; bottom: 0; width: 820px; height: 820px; }
+.story .visage .portrait { right: -40px; width: 780px; height: 780px; bottom: 600px; }
+.story .visage .portrait img { -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 34%), linear-gradient(180deg, #000 78%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0%, #000 34%), linear-gradient(180deg, #000 78%, transparent 100%); }
+.visage .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 34%), linear-gradient(0deg, #000 70%, transparent 100%); -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 34%), linear-gradient(0deg, #000 70%, transparent 100%); mask-composite: intersect; }
+.visage .r em { color: #5BBFCB; }
+.visage .sign span { color: rgba(255,255,255,.72); }
+.visage .qui { position: absolute; left: 76px; bottom: 128px; font-size: 28px; color: rgba(255,255,255,.85); }
+.story .visage .qui { left: 80px; bottom: 778px; }
+
+/* Produit : le bureau du praticien, les vrais produits */
+.produit { color: #0B1D2E; }
+.produit .fond { position: absolute; inset: 0; }
+.produit .fond img { width: 100%; height: 100%; object-fit: cover; }
+.produit .fond::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(245,244,240,.95) 0%, rgba(245,244,240,.88) 34%, rgba(245,244,240,0) 52%); }
+.produit .q { font-size: 96px; max-width: 12ch; }
+.produit .r { font-size: 50px; max-width: 17ch; color: #2F6F79; }
+.produit .sign { background: rgba(255,255,255,.92); border-radius: 999px; padding: 14px 26px; }
+.produit .sign span { color: #0B1D2E; opacity: .8; }
+</style>
+</head>
+<body>
+<div id="racine"></div>
+<script>
+var q = new URLSearchParams(location.search), c = q.get('c') || 'visage', f = q.get('f') || 'carre';
+if (f === 'story') document.body.classList.add('story');
+var sign = function (blanc) { return '<div class="sign"><img src="../assets/' + (blanc ? 'v2/eqology-logo-blanc.png' : 'images/eqology-logo.png') + '" alt="Eqology"><span>Distributeur indépendant Eqology</span></div>'; };
+var P = {
+  visage: '<div class="page visage"><div class="portrait"><img src="../mission/linkedin-profil/photo-kie-nuit.png" alt=""></div>'
+    + '<div class="texte"><h1 class="q">Praticien de santé&nbsp;?</h1><p class="r">Recommandez des oméga‑3. <em>Touchez une commission.</em></p></div>'
+    + '<p class="qui">Yves Coignard</p>' + sign(true) + '</div>',
+  produit: '<div class="page produit"><div class="fond"><img src="scenes/cures-' + (f === 'story' ? '9x16' : '4x5') + '.png" alt=""></div>'
+    + '<div class="texte"><h1 class="q">Naturopathe, kiné, diététicien&nbsp;?</h1><p class="r">Touchez une commission sur les oméga‑3 que vous recommandez.</p></div>'
+    + sign(false) + '</div>'
+};
+document.getElementById('racine').innerHTML = P[c] || P.visage;
+</script>
+</body>
+</html>

@@ -142,3 +142,27 @@ Laissez votre numéro : Yves Coignard, distributeur indépendant Eqology, vous r
 
 **Titre** : Praticiens : un complément de revenu
 **Description** : Sans stock · rappel sous 48 h
+
+---
+
+# Lot 4 · épuré (03/12, à valider)
+
+Damien, 03/12 : « il y a trop de texte », « va chercher des pubs dans le style qui marchent déjà ». Relevé de la bibliothèque Meta
+(`~/Documents/omega-3/veille/pubs-meta-2026-12-03/recrutement/`) : les pubs pour thérapeutes qui durent (189 à 254 jours) ouvrent
+le texte sur une question qui nomme le métier, et gardent un visuel presque sans texte. Ici : une question et une réponse sur l'image,
+tout le reste dans le texte. Visuels `lot4/visage-*` (Yves, photo LinkedIn à faire valider par lui) et `lot4/produit-*`.
+
+## Texte (le même pour les deux visuels)
+
+Lien : `https://eqology-france.vercel.app/partenaire.html?cible=pro&utm_source=meta&utm_medium=paid&utm_campaign=praticiens&utm_content=epure-{visage|produit}`
+
+Naturopathe, diététicien, kiné ou ostéopathe ?
+
+Vous recommandez déjà des oméga‑3 à vos patients. Avec Eqology, marque norvégienne d'oméga‑3 et de test sanguin à domicile, vous pouvez toucher une commission sur chacune de leurs commandes.
+
+Ils commandent en ligne avec votre lien, Eqology encaisse et livre : ni stock, ni vente au cabinet. Pour démarrer, un abonnement et un kit de 99 € remboursé. Ce que vous gagnez dépend de votre activité ; aucun revenu n'est garanti.
+
+Je m'appelle Yves Coignard, distributeur indépendant Eqology. Laissez votre numéro : je vous rappelle sous 48 h pour vous expliquer comment devenir business partner.
+
+**Titre** : Praticiens : une commission sur vos conseils
+**Description** : Rappel sous 48 h, sans engagement
