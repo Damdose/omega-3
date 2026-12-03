@@ -217,7 +217,7 @@
   "e": "🎬",
   "court": "Créas Meta, lot 1",
   "date": "03/12/2026",
-  "titre": "Deux variantes par pub pour la semaine 1 et deux vidéos verticales pour la semaine 2, à choisir",
+  "titre": "Lot 1 écarté : la pub doit parler de devenir business partner, pas du test",
   "demande": "aussi avec les meilleurs slkills de créaiton de sréas statituques et vidéo ppiur coamâpgen meta tu bva regarder la strat meta et lancer la généraiton d'un premier lo  de créa pour atteindre nos objectfi s",
   "clients": [
    "Eqology"
@@ -232,7 +232,7 @@
    "Deux vidéos verticales de 9 s pour la semaine 2, lisibles sans le son : le titre, trois étapes, puis le kit remboursé et le rappel sous 48 h.",
    "Textes des pubs inchangés (annonces.md) ; ni rétribution de suivi ni parrain sur les visuels."
   ],
-  "statut": "choisir",
+  "statut": "abandonne",
   "commit": "1446717",
   "commits": [
    "1446717"
@@ -252,6 +252,53 @@
    [
     "charte",
     "Charte pour A1 et A2"
+   ],
+   [
+    "mix",
+    "Une de chaque (test A/B)"
+   ]
+  ]
+ },
+ {
+  "id": "creas-lot2-03-12",
+  "e": "🤝",
+  "court": "Créas Meta, lot 2",
+  "date": "03/12/2026",
+  "titre": "Les pubs parlent d'abord de devenir business partner Eqology et du complément de revenu",
+  "demande": "NON MAIS LA PBU DOIT ETRE SUR DEVenie busines spartner · gaind e revenue · pour les prodesiosnnel dde sénté on avait fait un plan va le charcher · et relance un lot",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Repris du plan Meta du 25/11 (mission/plan-meta.html) : la campagne « Complément de revenu » et ses messages, appliqués aux praticiens de santé.",
+   "P1 « Devenez business partner Eqology » : le principe en trois temps, vous recommandez, vos patients commandent avec votre lien, Eqology encaisse et livre.",
+   "P2 « Un complément de revenu, sans rien vendre au cabinet » : nouvelle scène de cabinet générée (8 crédits kie.ai).",
+   "Chaque pub en variante Charte et Photo, en 4:5 et 9:16, plus une vidéo de 9 s ; aucun montant, mention « Aucun revenu n'est garanti », exigée par Meta pour les offres de revenu.",
+   "Textes Meta proposés dans annonces.md (partie Lot 2), à valider ; ni rétribution de suivi ni parrain."
+  ],
+  "statut": "choisir",
+  "commit": "6b98d3f",
+  "commits": [
+   "6b98d3f"
+  ],
+  "liens": [
+   [
+    "Page de choix (en local)",
+    "http://localhost:8140/pubs/lot2/"
+   ]
+  ],
+  "choix": "Quelle variante lance-t-on ?",
+  "options": [
+   [
+    "photo",
+    "Photo pour P1 et P2"
+   ],
+   [
+    "charte",
+    "Charte pour P1 et P2"
    ],
    [
     "mix",
