@@ -102,3 +102,43 @@ Laissez votre numéro : un distributeur indépendant Eqology vous rappelle sous 
 
 **Titre** : Un complément de revenu, sans stock
 **Description** : Rappel sous 48 h, sans engagement
+
+---
+
+# Lot 3 · explicite pour un praticien qui ne connaît pas Eqology (03/12, à valider)
+
+Plan du message : `mission/plan-message-pros.html`. Damien, 03/12 : « faut que ce soit explicite pour quelqu'un qui est sur une pub,
+un professionnel de santé », « qui ne connaît pas Eqology », « utilise les bons mots », « on doit comprendre facilement la proposition ».
+Ordre de lecture : les métiers, le gain, le fonctionnement, puis « business partner » et le rappel. Remplace les lots 1 et 2.
+
+## Pub 1 · Vous recommandez déjà
+
+Lien : `https://eqology-france.vercel.app/partenaire.html?cible=pro&utm_source=meta&utm_medium=paid&utm_campaign=praticiens&utm_content=recommandez`
+Visuels : `lot3/reco-*` · vidéo `lot3/reco-video-9x16.mp4`
+
+Naturopathes, diététiciens, kinés, ostéopathes : vous recommandez des oméga‑3 à vos patients ou consultants ? Touchez une commission à chaque commande.
+
+Eqology est une marque norvégienne d'oméga‑3, avec un test sanguin à faire chez soi. Vos patients commandent en ligne avec votre lien ; Eqology encaisse, livre et gère le service client. Vous n'avez ni stock ni paiement à gérer.
+
+Pour démarrer : un abonnement et un kit de bienvenue de 99 €, qui vous est remboursé. Ce que vous gagnez dépend de votre activité : le plan officiel vous est présenté avant tout engagement.
+
+Laissez votre numéro : Yves Coignard, distributeur indépendant Eqology, vous rappelle sous 48 h pour vous expliquer comment devenir business partner.
+
+**Titre** : Une commission sur vos recommandations
+**Description** : Praticiens · rappel sous 48 h
+
+## Pub 2 · Le complément de revenu
+
+Lien : `https://eqology-france.vercel.app/partenaire.html?cible=pro&utm_source=meta&utm_medium=paid&utm_campaign=praticiens&utm_content=complement`
+Visuels : `lot3/revenu3-*` · vidéo `lot3/revenu3-video-9x16.mp4`
+
+Praticiens de santé au naturel : vos conseils sur les oméga‑3 peuvent vous apporter un complément de revenu, sans rien vendre au cabinet.
+
+Avec Eqology, marque norvégienne d'oméga‑3 et de test sanguin à domicile, vous devenez business partner : vos patients commandent en ligne avec votre lien, et vous touchez une commission sur leurs commandes. Eqology encaisse, livre et gère le service client.
+
+Pour démarrer : un abonnement et un kit de bienvenue de 99 €, remboursé. Aucun revenu n'est garanti : le plan officiel vous est présenté ligne par ligne, avant tout engagement.
+
+Laissez votre numéro : Yves Coignard, distributeur indépendant Eqology, vous rappelle sous 48 h.
+
+**Titre** : Praticiens : un complément de revenu
+**Description** : Sans stock · rappel sous 48 h

@@ -60,6 +60,30 @@ li::before { content: '✓'; flex-shrink: 0; width: 46px; height: 46px; border-r
 .story .scene.partner .fond::after, .story .scene.revenu .fond::after { background: linear-gradient(180deg, rgba(245,244,240,.94) 0%, rgba(245,244,240,.88) 34%, rgba(245,244,240,0) 48%); }
 .story .sable.revenu h1 { font-size: 100px; }
 .story .sable.revenu ul { display: none; }
+/* Lot 3 · explicite : les métiers, le gain, le fonctionnement, puis l'appel. Lisible par quelqu'un qui ne connaît pas Eqology. */
+.metiers { font-size: 34px; font-weight: 400; letter-spacing: -0.01em; line-height: 1.2; }
+.nuit .metiers { color: #5BBFCB; } .sable .metiers, .scene .metiers { color: #2F6F79; }
+.page.x h1 { font-size: 84px; margin-top: 18px; max-width: none; line-height: 1.02; }
+.comment { font-size: 29px; line-height: 1.32; margin-top: 22px; max-width: 42ch; opacity: .88; }
+.comment b { font-weight: 500; }
+.puces { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.puces span { font-size: 25px; font-weight: 400; padding: 10px 20px; border-radius: 999px; }
+.nuit .puces span { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.22); }
+.sable .puces span, .scene .puces span { background: #fff; border: 1px solid rgba(11,29,46,.14); }
+.appel { font-size: 30px; font-weight: 400; margin-top: 24px; }
+.nuit .appel b { color: #5BBFCB; font-weight: 500; } .sable .appel b, .scene .appel b { color: #2F6F79; font-weight: 500; }
+.x .photo { margin-top: 28px; }
+.x .mention { margin-top: 14px; }
+.scene.x .ident { margin-bottom: 8px; }
+.scene.x .fond::after { background: linear-gradient(180deg, rgba(245,244,240,.95) 0%, rgba(245,244,240,.9) 46%, rgba(245,244,240,0) 66%); }
+.story .scene.x .fond::after { background: linear-gradient(180deg, rgba(245,244,240,.95) 0%, rgba(245,244,240,.9) 46%, rgba(245,244,240,0) 58%); }
+.scene.x .comment { max-width: 36ch; }
+.story .page.x h1 { font-size: 84px; }
+.story .x .comment { font-size: 28px; max-width: 46ch; margin-top: 18px; }
+.story .x .puces { margin-top: 18px; } .story .x .puces span { font-size: 24px; padding: 8px 18px; }
+.story .x .appel { font-size: 28px; margin-top: 18px; }
+.story .x .mention { max-width: 52ch; font-size: 21px; }
+.story .x .pied { margin-top: 22px; padding-top: 18px; }
 /* Cabinet : photo pleine page */
 .plein { padding: 0; }
 .plein .fond { position: absolute; inset: 0; }
@@ -143,13 +167,31 @@ var P = {
     + pied(true) + '</div></div>'
 };
 // Variante « Photo » : la scène générée (pubs/scenes, kie-scenes.mjs), les titres de annonces.md
+// Lot 3 · les deux pubs explicites (plan du message, 03/12)
+var X3 = {
+  reco: { metiers: 'Naturopathes, diététiciens, kinés, ostéopathes', h1: 'Vous recommandez des oméga‑3&nbsp;? <em>Touchez une commission à chaque commande.</em>',
+    comment: 'Avec <b>Eqology</b>, marque norvégienne d’oméga‑3 et de test sanguin à domicile, vos patients commandent en ligne avec votre lien. Eqology encaisse et livre.',
+    puces: ['Sans stock', 'Rien à vendre au cabinet', 'Kit de 99&nbsp;€ remboursé'], theme: 'nuit', photo: '../assets/v2/flacon-kit.webp', scene: 'cures' },
+  revenu3: { metiers: 'Praticiens de santé au naturel', h1: 'Un complément de revenu, <em>sans rien vendre au cabinet.</em>',
+    comment: 'Vous recommandez les oméga‑3 <b>Eqology</b> (Norvège) et leur test à domicile. Vos patients commandent en ligne avec votre lien&nbsp;: vous touchez une commission.',
+    puces: ['Aucun stock, aucun paiement', 'Eqology encaisse et livre', 'Kit de 99&nbsp;€ remboursé'], theme: 'sable', photo: 'scenes/revenu-4x5.png', scene: 'revenu' }
+};
+var appel = '<p class="appel">Devenez <b>business partner Eqology</b> · rappel sous 48&nbsp;h</p>';
+if (X3[c]) {
+  var o = X3[c], puces = '<div class="puces">' + o.puces.map(function (p) { return '<span>' + p + '</span>'; }).join('') + '</div>';
+  P[c] = v === 'photo'
+    ? '<div class="page scene x ' + c + '"><div class="fond"><img src="scenes/' + o.scene + '-' + (f === 'story' ? '9x16' : '4x5') + '.png" alt=""></div>'
+      + '<p class="metiers">' + o.metiers + '</p><h1>' + o.h1 + '</h1><p class="comment">' + o.comment + '</p>' + puces + appel + MENTION + '</div>'
+    : '<div class="page x ' + o.theme + ' ' + c + '"><p class="metiers">' + o.metiers + '</p><h1>' + o.h1 + '</h1><p class="comment">' + o.comment + '</p>'
+      + puces + '<div class="photo"><img src="' + o.photo + '" style="object-position:50% 62%"></div>' + appel + MENTION + pied(o.theme === 'nuit') + '</div>';
+}
 var PHOTO = {
   partner: { h1: 'Devenez <em>business partner</em> Eqology.', sous: 'Vos patients commandent avec votre lien, Eqology encaisse et livre&nbsp;: un complément de revenu, sans stock.', scene: 'cures', mention: true },
   revenu: { h1: 'Un complément de revenu, <em>sans rien vendre au cabinet.</em>', sous: 'Devenez business partner Eqology&nbsp;: vous recommandez, vos patients commandent seuls.', scene: 'revenu', mention: true },
   cures: { h1: 'Ajoutez le test oméga‑3 <em>à vos cures.</em>', sous: 'Un test avant la cure, un second test après&nbsp;: vos patients voient où ils en sont.' },
   test: { h1: 'Mesurez avant <em>de conseiller.</em>', sous: 'Un test à domicile, au bout du doigt, analysé par un laboratoire indépendant.' }
 };
-if (v === 'photo' && PHOTO[c]) {
+if (v === 'photo' && PHOTO[c] && !X3[c]) {
   P[c] = '<div class="page scene ' + c + '"><div class="fond"><img src="scenes/' + (PHOTO[c].scene || c) + '-' + (f === 'story' ? '9x16' : '4x5') + '.png" alt=""></div>'
     + '<div class="ident"><img src="../assets/images/eqology-logo.png" alt="Eqology"><span class="mono">Distributeur indépendant Eqology</span></div>'
     + '<h1>' + PHOTO[c].h1 + '</h1><p class="sous">' + PHOTO[c].sous + '</p>' + (PHOTO[c].mention ? MENTION : '')

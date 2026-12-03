@@ -16,6 +16,6 @@ recopie/patch/node_modules/
 _versions/
 
 # Vidéos du lot : fabriquées par pubs/rendre-videos.mjs, trop lourdes pour git (régénérables)
-pubs/lot1/*.mp4
-pubs/lot1/.images-*/
+pubs/lot*/*.mp4
+pubs/lot*/.images-*/
 pubs/scenes/ref-*.png

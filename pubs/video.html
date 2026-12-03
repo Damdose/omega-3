@@ -23,6 +23,10 @@ body { width: 1080px; height: 1920px; overflow: hidden; font-family: 'Albert San
 h1 { font-weight: 300; font-size: 112px; line-height: 1; letter-spacing: -0.035em; margin-top: 40px; }
 h1 .l span { white-space: nowrap; }
 .c-partner h1, .c-revenu h1 { font-size: 100px; }
+.metiers { font-size: 34px; font-weight: 400; color: #2F6F79; margin-top: 34px; animation: entre .8s var(--sortie) .05s both; }
+.c-reco h1, .c-revenu3 h1 { font-size: 88px; margin-top: 16px; }
+.c-reco .etapes, .c-revenu3 .etapes { top: 840px; }
+.c-reco h1 { font-size: 78px; }
 h1 .l { display: block; overflow: hidden; padding-bottom: .08em; }
 h1 .l span { display: block; animation: monte 1s var(--sortie) both; }
 h1 .l:nth-child(2) span { animation-delay: .12s; } h1 .l:nth-child(3) span { animation-delay: .24s; }
@@ -60,6 +64,14 @@ h1 em { font-style: normal; color: #3D8691; }
 var c = new URLSearchParams(location.search).get('c') || 'cures';
 // Titres de annonces.md ; étapes reprises des visuels validés (aucune nouvelle promesse)
 var V = {
+  reco: { scene: 'cures', metiers: 'Naturopathes, diététiciens, kinés, ostéopathes',
+    h1: ['Vous recommandez', 'des oméga‑3&nbsp;?', '<em>Touchez une commission</em>', '<em>à chaque commande.</em>'],
+    etapes: [['Vous', 'Recommandez à vos patients'], ['Eux', 'Commandent avec votre lien'], ['Eqology', 'Encaisse et livre']],
+    fin: 'Devenez <b>business partner Eqology.</b>' },
+  revenu3: { scene: 'revenu', metiers: 'Praticiens de santé au naturel',
+    h1: ['Un complément', 'de revenu,', '<em>sans rien vendre</em>', '<em>au cabinet.</em>'],
+    etapes: [['Stock', 'Aucun'], ['Paiements', 'Gérés par Eqology'], ['Démarrage', 'Kit de 99 € remboursé']],
+    fin: 'Devenez <b>business partner Eqology.</b>' },
   partner: { scene: 'cures', h1: ['Devenez', '<em>business partner</em>', 'Eqology.'],
     etapes: [['Vous', 'Recommandez le test et la cure'], ['Vos patients', 'Commandent avec votre lien'], ['Eqology', 'Encaisse et livre']],
     fin: 'Un complément de revenu, <b>sans stock.</b>' },
@@ -75,7 +87,7 @@ document.body.classList.add('c-' + c);
 document.getElementById('racine').innerHTML =
   '<div class="scene"><img src="scenes/' + (V.scene || c) + '-9x16.png" alt=""></div><div class="voile"></div>'
   + '<div class="haut"><div class="ident"><img src="../assets/images/eqology-logo.png" alt="Eqology"><span class="mono">Distributeur indépendant Eqology</span></div>'
-  + '<h1>' + V.h1.map(function (l) { return '<span class="l"><span>' + l + '</span></span>'; }).join('') + '</h1></div>'
+  + (V.metiers ? '<p class="metiers">' + V.metiers + '</p>' : '') + '<h1>' + V.h1.map(function (l) { return '<span class="l"><span>' + l + '</span></span>'; }).join('') + '</h1></div>'
   + '<div class="etapes">' + V.etapes.map(function (e) { return '<div class="etape"><span class="n">' + e[0] + '</span><b>' + e[1] + '</b></div>'; }).join('') + '</div>'
   + '<div class="fin"><p class="gros">' + (V.fin || 'Kit de bienvenue de <b>99&nbsp;€ remboursé.</b>') + '</p><p class="moyen">' + (V.fin ? 'Kit de 99&nbsp;€ remboursé · rappel sous 48 h, sans engagement.' : 'Rappel sous 48 h, sans engagement.') + '</p>'
   + (V.fin ? '<p class="petit">Ce que vous gagnez dépend de votre activité. Aucun revenu n’est garanti.</p>' : '')
