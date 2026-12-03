@@ -489,5 +489,46 @@
     "Une autre combinaison (commentaire)"
    ]
   ]
+ },
+ {
+  "id": "concepts-premium-03-12",
+  "e": "📸",
+  "court": "Concepts en photo studio",
+  "date": "03/12/2026",
+  "titre": "Les concepts 1 et 2 en vraie photographie de produit, nordique ou cabinet",
+  "demande": "les image sosnt trop cheap par contre....",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Photos de studio générées à partir des vraies photos du flacon et du test (kie.ai, nano-banana-pro, 2K, 72 crédits) : étiquettes fidèles, vraie lumière.",
+   "Deux directions : nature morte nordique (pierre mouillée, brume, lumière froide) ou cabinet haut de gamme (noyer, lin, lumière chaude).",
+   "Concept 1 « Vous conseillez. Qui encaisse ? » avec sa comparaison en deux lignes ; concept 2 « Vous conseillez déjà des oméga-3 ? Faites-en un revenu. » ; fil et story, rien sous l'interface des Reels."
+  ],
+  "statut": "choisir",
+  "commit": "fdc55bb",
+  "commits": [
+   "fdc55bb"
+  ],
+  "liens": [
+   [
+    "Page de choix (en local)",
+    "http://localhost:8140/pubs/premium/"
+   ]
+  ],
+  "choix": "Quelle direction artistique ?",
+  "options": [
+   [
+    "nordique",
+    "Nordique"
+   ],
+   [
+    "cabinet",
+    "Cabinet"
+   ]
+  ]
  }
 ]
