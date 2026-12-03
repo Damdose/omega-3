@@ -311,7 +311,7 @@
   "e": "🎯",
   "court": "Créas Meta, lot 3",
   "date": "03/12/2026",
-  "titre": "Une pub qu'un praticien qui ne connaît pas Eqology comprend en deux secondes",
+  "titre": "Lot 3 écarté : trop de texte sur l'image",
   "demande": "non mais réfléchis bien faut que ce soit explicite pour quelque qui est sur une pub un prodfeioosnle de santé · qui ne conenai tpas eoqology · utilise le sbons mots · tu es nul refais un plan et relance · on doit comprendre lfaicleme,t al propsoition",
   "clients": [
    "Eqology"
@@ -326,7 +326,7 @@
    "Pub 1 « Vous recommandez des oméga-3 ? Touchez une commission à chaque commande. » ; Pub 2 « Un complément de revenu, sans rien vendre au cabinet. » ; variantes Charte et Photo, fil et story, une vidéo chacune.",
    "Textes Meta dans annonces.md (Lot 3), avec « un abonnement et un kit de 99 € remboursé » et la mention « Aucun revenu n'est garanti »."
   ],
-  "statut": "choisir",
+  "statut": "abandonne",
   "commit": "47d1764",
   "commits": [
    "47d1764"
@@ -354,6 +354,52 @@
    [
     "mix",
     "Une de chaque (test A/B)"
+   ]
+  ]
+ },
+ {
+  "id": "creas-lot4-03-12",
+  "e": "✂️",
+  "court": "Créas Meta, lot 4",
+  "date": "03/12/2026",
+  "titre": "Une question, une réponse, une image : le modèle des pubs pour thérapeutes qui durent",
+  "demande": "il y a torp de texte vas cherche r des bosn skill deisgn stp ou des pubs dnasa le style qui marchent deja stp pour ti'nspirer · développe le skill stp pour aller chercher cdesa ds concurrents et dnas le meme styke · et repérér des ads qui marchent déjà via tout le savoir deu skill",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Skill scraper-pubs-meta développé (il n'était qu'une fiche) : il relève la bibliothèque publique de Meta par mot-clé ou par concurrent, mesure la durée de diffusion de chaque pub, la capture et sort une galerie triée (commit CRM bcc8a07b).",
+   "Premier relevé : 8 recherches, 183 pubs, 70 annonceurs (distributeurs Eqology et Zinzino, pubs pour coachs et thérapeutes, en FR, NL, DE, EN).",
+   "Ce qui dure : les pubs pour thérapeutes qui tournent depuis 189 à 254 jours s'ouvrent sur « Vous êtes coach ou thérapeute ? » et gardent un visuel presque sans texte. Les distributeurs Eqology aux visuels chargés coupent leurs pubs en 6 à 24 jours.",
+   "Lot 4 : « Praticien de santé ? Recommandez des oméga-3. Touchez une commission. » avec Yves (variante Visage), ou « Naturopathe, kiné, diététicien ? » avec les produits (variante Produit) ; tout le détail dans le texte (annonces.md, Lot 4)."
+  ],
+  "statut": "choisir",
+  "commit": "998472c",
+  "commits": [
+   "998472c"
+  ],
+  "liens": [
+   [
+    "Page de choix (en local)",
+    "http://localhost:8140/pubs/lot4/"
+   ]
+  ],
+  "choix": "Quelle variante lance-t-on ?",
+  "options": [
+   [
+    "visage",
+    "Visage (Yves)"
+   ],
+   [
+    "produit",
+    "Produit"
+   ],
+   [
+    "les-deux",
+    "Les deux en test A/B"
    ]
   ]
  }
