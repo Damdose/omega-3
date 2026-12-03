@@ -578,7 +578,7 @@
   "e": "🗂️",
   "court": "Planche des huit créas",
   "date": "03/12/2026",
-  "titre": "Huit créas, une par idée, qui parlent du métier du praticien et présentent Eqology",
+  "titre": "Planche des huit créas, première version : hors de l'univers Eqology",
   "demande": "refasi une palette avec 8 créas différents les gens ne connaissent pas faut parler à des professionnels on dotit fiar eun truc bien · j'ai ppeur que ça ne marche pas",
   "clients": [
    "Eqology"
@@ -592,7 +592,7 @@
    "Cinq nouvelles photos de studio (le suivi, la preuve, le hasard, le cabinet d'ostéo, la visio), 90 crédits kie.ai ; aucune personne à l'image.",
    "Contre la peur que ça ne marche pas : trois créas lancées ensemble, 10 € par jour chacune, jugées à 7 jours sur les praticiens rappelés par Yves ; on coupe le reste."
   ],
-  "statut": "choisir",
+  "statut": "abandonne",
   "commit": "2b6d036",
   "commits": [
    "2b6d036"
@@ -612,6 +612,51 @@
    [
     "1-2-5",
     "1, 2 et 5"
+   ],
+   [
+    "autre",
+    "Une autre sélection (commentaire)"
+   ]
+  ]
+ },
+ {
+  "id": "creas-univers-eqology-03-12",
+  "e": "🧊",
+  "court": "Créas dans l'univers Eqology",
+  "date": "03/12/2026",
+  "titre": "Les huit créas refaites avec les codes d'Eqology, pour les professionnels de santé, complément de revenu en signature",
+  "demande": "plus dans l'univers d'eoqlogy · et parler de complément de revenur · viser aussi elsprofesisonnel se santé",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Codes relevés dans Chrome sur la page officielle « Devenir Business Partner » d'Eqology : Nunito Sans, EB Garamond italique, bleu roi #283996, encart glacier #F4FCFF, bouton carré au contour bleu.",
+   "Trois nouvelles photos claires et nordiques (roche et eau glacée, cabinet scandinave, bureau du suivi), kie.ai, 138 crédits.",
+   "Chaque créa : le métier visé (naturopathes, diététiciens, kinés, ostéopathes, professionnels de santé), l'idée, et « Devenez Business Partner : un complément de revenu pour votre cabinet. »"
+  ],
+  "statut": "choisir",
+  "commit": "f8fe238",
+  "commits": [
+   "f8fe238"
+  ],
+  "liens": [
+   [
+    "Les huit créas (en local)",
+    "http://localhost:8140/pubs/eqology/"
+   ]
+  ],
+  "choix": "Quelles créas lance-t-on en premier ?",
+  "options": [
+   [
+    "1-3-8",
+    "1, 3 et 8"
+   ],
+   [
+    "2-4-8",
+    "2, 4 et 8"
    ],
    [
     "autre",
