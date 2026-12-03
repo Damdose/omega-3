@@ -172,5 +172,44 @@
     "https://eqology-omega3.vercel.app/contact.html"
    ]
   ]
+ },
+ {
+  "id": "cartes-lisibles-03-12",
+  "e": "👁️",
+  "court": "Texte caché réapparu",
+  "date": "03/12/2026",
+  "titre": "Les cartes sombres de cinq pages montrent de nouveau tout leur texte",
+  "demande": "oui",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Site V2"
+  ],
+  "change": [
+   "Question posée : « je corrige aussi la carte illisible de la page contact et je la mets en ligne, oui ou non ? » Réponse : oui.",
+   "La cause touchait cinq pages : en mode clair, ces cartes passent en sombre, mais une partie de leur texte restait sombre, donc invisible.",
+   "Réapparaissent : le suivi des commandes (contact), « Dossier · référence complète » et le bouton « Ouvrir le dossier » (blog), « Envie de découvrir les produits ? » (merci), le paragraphe pour les praticiens (le test), les quatre allégations Cœur, Cerveau, Vision, Triglycérides (science).",
+   "Contraste mesuré dans le navigateur sur les six pages qui utilisent ces cartes : tout est lisible, en ligne comme en local."
+  ],
+  "statut": "en_ligne",
+  "commit": "75b010a",
+  "commits": [
+   "75b010a"
+  ],
+  "liens": [
+   [
+    "Contact",
+    "https://eqology-france.vercel.app/contact.html"
+   ],
+   [
+    "Science des oméga-3",
+    "https://eqology-france.vercel.app/science-omega3.html"
+   ],
+   [
+    "Le test",
+    "https://eqology-france.vercel.app/le-test.html"
+   ]
+  ]
  }
 ]
