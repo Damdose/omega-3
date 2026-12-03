@@ -211,5 +211,52 @@
     "https://eqology-france.vercel.app/le-test.html"
    ]
   ]
+ },
+ {
+  "id": "creas-lot1-03-12",
+  "e": "🎬",
+  "court": "Créas Meta, lot 1",
+  "date": "03/12/2026",
+  "titre": "Deux variantes par pub pour la semaine 1 et deux vidéos verticales pour la semaine 2, à choisir",
+  "demande": "aussi avec les meilleurs slkills de créaiton de sréas statituques et vidéo ppiur coamâpgen meta tu bva regarder la strat meta et lancer la généraiton d'un premier lo  de créa pour atteindre nos objectfi s",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Fait avec les skills claude-ads (créas, génération d'images, photos produit), banana (règles de génération), impeccable (charte et contrôles) ; images générées sur kie.ai à partir des vraies photos du flacon et du test, 16 crédits.",
+   "Variante « Photo » pour A1 et A2 : une scène de cabinet, les vrais produits, le titre de la pub et une phrase ; aucun visage.",
+   "Variante « Charte » : les visuels du 26/11, avec les formats verticaux recalés pour que rien d'écrit ne tombe sous l'interface des Stories et des Reels.",
+   "Deux vidéos verticales de 9 s pour la semaine 2, lisibles sans le son : le titre, trois étapes, puis le kit remboursé et le rappel sous 48 h.",
+   "Textes des pubs inchangés (annonces.md) ; ni rétribution de suivi ni parrain sur les visuels."
+  ],
+  "statut": "choisir",
+  "commit": "1446717",
+  "commits": [
+   "1446717"
+  ],
+  "liens": [
+   [
+    "Page de choix (en local)",
+    "http://localhost:8140/pubs/lot1/"
+   ]
+  ],
+  "choix": "Quelle variante part en semaine 1 ?",
+  "options": [
+   [
+    "photo",
+    "Photo pour A1 et A2"
+   ],
+   [
+    "charte",
+    "Charte pour A1 et A2"
+   ],
+   [
+    "mix",
+    "Une de chaque (test A/B)"
+   ]
+  ]
  }
 ]
