@@ -463,7 +463,7 @@
    "1 « Vous conseillez. Qui encaisse ? » (aujourd'hui 0 € pour vous, avec Eqology votre commission) · 2 « Vous conseillez déjà des oméga-3 ? Faites-en un revenu. » · 3 « Gagnez plus. Sans une consultation de plus. »",
    "4 « Vos patients commandent. Vous êtes notifié. » (à vérifier : Eqology prévient-il le distributeur ?) · 5 « Un test avant. Un test après. » · 6 « Recherche : 5 praticiens » (nombre et région à valider par Yves)."
   ],
-  "statut": "choisir",
+  "statut": "abandonne",
   "commit": "b7a9657",
   "commits": [
    "b7a9657"
@@ -495,7 +495,7 @@
   "e": "📸",
   "court": "Concepts en photo studio",
   "date": "03/12/2026",
-  "titre": "Les concepts 1 et 2 en vraie photographie de produit, nordique ou cabinet",
+  "titre": "Concepts « qui encaisse » et « faites-en un revenu » écartés : un praticien ne cliquerait pas",
   "demande": "les image sosnt trop cheap par contre....",
   "clients": [
    "Eqology"
@@ -508,7 +508,7 @@
    "Deux directions : nature morte nordique (pierre mouillée, brume, lumière froide) ou cabinet haut de gamme (noyer, lin, lumière chaude).",
    "Concept 1 « Vous conseillez. Qui encaisse ? » avec sa comparaison en deux lignes ; concept 2 « Vous conseillez déjà des oméga-3 ? Faites-en un revenu. » ; fil et story, rien sous l'interface des Reels."
   ],
-  "statut": "choisir",
+  "statut": "abandonne",
   "commit": "fdc55bb",
   "commits": [
    "fdc55bb"
@@ -528,6 +528,48 @@
    [
     "cabinet",
     "Cabinet"
+   ]
+  ]
+ },
+ {
+  "id": "idees-pubs-03-12",
+  "e": "🧠",
+  "court": "Huit idées de pubs",
+  "date": "03/12/2026",
+  "titre": "Huit idées qui parlent d'abord du métier du praticien, à choisir avant tout visuel",
+  "demande": "je veux plus de propsoitons et je trouve que tes ads ont pa de sens si un profesisonnel de santé vous ça il va jamais cliquer · ça n'a pas de sens tu es nulle en créa j'ai l'impresison trouve un moyen de t'améliroer · là c'eets riicule · et pas besoin de decliner en plusieurs fromat on doit avoir les bonnes idées",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Méthode changée : skill copywriting (malaise, vision, chemin), recherche sur la parole des praticiens, pubs qui durent ; plus aucun visuel avant le choix des idées.",
+   "Constat sourcé : les produits font partie du revenu d'un naturopathe (L'Étudiant) ; son souci, ce sont les consultants qui ne reviennent pas (Legalstart).",
+   "Huit idées : le suivi, la preuve, le hasard, sans stock, kiné et ostéo, l'essai sur soi, la visio, le revenu ; chacune avec son accroche, sa première ligne et pourquoi un praticien clique.",
+   "À tester en premier : 1 « Vos consultants reviennent-ils après la première séance ? », 3 « Vos consultants achètent leurs oméga-3 au hasard ? », 8 « Vos conseils en oméga-3 peuvent devenir un revenu régulier. »"
+  ],
+  "statut": "choisir",
+  "commit": "8f18998",
+  "commits": [
+   "8f18998"
+  ],
+  "liens": [
+   [
+    "Les huit idées (en local)",
+    "http://localhost:8140/mission/idees-pubs-pros.html"
+   ]
+  ],
+  "choix": "On teste les idées 1, 3 et 8 ?",
+  "options": [
+   [
+    "oui",
+    "Oui, 1, 3 et 8"
+   ],
+   [
+    "autre",
+    "Une autre sélection (commentaire)"
    ]
   ]
  }
