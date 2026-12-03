@@ -22,7 +22,14 @@ const SCENES = {
   cabinet: 'High-end editorial interior still life, the quality of a premium wellness brand campaign. The bottle and the test kit pouch sit on a dark walnut desk in a calm naturopath practice, beside a folded natural linen cloth, a ceramic cup and a sprig of rosemary; '
     + 'a brass desk lamp out of focus, warm low afternoon sun raking across the wood, soft long shadows, warm honey and deep green palette. Shot on medium format, 80mm, shallow depth of field, crisp products, generous calm wall space above the products for a headline. ' + PRODUITS,
 };
-const FORMATS = { '4x5': '4:5', '9x16': '9:16' };
+// Planche des huit idées (03/12) : une image par idée, format 4:5 seulement
+const STUDIO = 'High-end editorial product photograph, medium format, soft natural light, rich tonal range, crisp products, calm premium palette, generous empty space in the upper third for a headline. ';
+SCENES.suivi = STUDIO + 'On a dark walnut desk in a calm naturopath practice: two identical Omega-3 Test Kit pouches lying side by side with a small gap between them, the Pure Arctic Oil bottle standing behind them, an open paper appointment diary with blank pages and a fountain pen. Warm afternoon light. ' + PRODUITS;
+SCENES.preuve = STUDIO + 'Clean clinical still life on a matte white surface: the Omega-3 Test Kit pouch, and in front of it its contents laid out neatly: a sealed single-use finger lancet, a small unused white blood-spot collection card and a return envelope, all plain with no printing. Cool soft daylight, laboratory precision, a glass petri dish blurred in the background. ' + PRODUITS;
+SCENES.hasard = STUDIO + 'A shelf in soft focus behind, crowded with many plain unlabeled generic supplement bottles and boxes in random colors and sizes, like a supermarket aisle, deliberately anonymous with no brand and no text. In sharp focus in the foreground on a clean stone ledge: the Eqology Pure Arctic Oil bottle and the Omega-3 Test Kit pouch, lit like a hero. ' + PRODUITS;
+SCENES.osteo = STUDIO + 'A bright, minimal osteopathy and physiotherapy practice: a padded treatment table with a folded white towel, light wood floor, a large window with sheer curtains. On a small side cabinet in the foreground: the Pure Arctic Oil bottle and the Omega-3 Test Kit pouch. No people. ' + PRODUITS;
+SCENES.visio = STUDIO + 'A tidy practitioner desk at golden hour: an open laptop facing the camera at a slight angle with its screen showing a soft blurred abstract light-blue gradient (no interface, no text, no faces), a ceramic cup of tea, a notebook, and beside the laptop the Pure Arctic Oil bottle and the Omega-3 Test Kit pouch. ' + PRODUITS;
+const FORMATS = process.env.FORMATS === '4x5' ? { '4x5': '4:5' } : { '4x5': '4:5', '9x16': '9:16' };
 const voulues = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(SCENES);
 const avant = await credits(); console.log('crédits avant :', avant);
 const refs = [await envoie(ICI + '../assets/images/eqology-real/arctic-natural.png', 'pao.png'), await envoie(ICI + '../assets/images/eqology-real/testkit.png', 'testkit.png')];
