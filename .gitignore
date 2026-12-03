@@ -14,3 +14,8 @@ recopie/patch/node_modules/
 
 # Versions archivées pour comparaison locale
 _versions/
+
+# Vidéos du lot : fabriquées par pubs/rendre-videos.mjs, trop lourdes pour git (régénérables)
+pubs/lot1/*.mp4
+pubs/lot1/.images-*/
+pubs/scenes/ref-*.png

@@ -12,7 +12,10 @@ body { width: 1080px; height: 1350px; overflow: hidden; font-family: 'Albert San
 body.story { height: 1920px; }
 #racine { height: 100%; }
 .page { position: relative; width: 100%; height: 100%; padding: 72px; display: flex; flex-direction: column; overflow: hidden; }
-.story .page { padding: 150px 80px 300px; }
+/* Stories et Reels : l'interface recouvre ~14 % en haut (270 px) et jusqu'à 35 % en bas (680 px). Le texte reste entre les deux ; seule la photo descend dessous. */
+.story .page { padding: 270px 80px 0; }
+.story .photo { position: absolute; left: 0; right: 0; bottom: 0; height: 660px; margin: 0; border-radius: 44px 44px 0 0; flex: none; }
+.story .badge { position: static; display: inline-block; align-self: flex-start; margin-top: 30px; box-shadow: none; }
 .page > * { position: relative; }
 .nuit { background: #0B1D2E; color: #fff; }
 .nuit::before { content: ''; position: absolute; inset: 0; background: radial-gradient(55% 45% at 92% 6%, rgba(77,168,181,.35), transparent 70%), radial-gradient(50% 40% at 0% 100%, rgba(77,168,181,.16), transparent 70%); }
@@ -52,15 +55,35 @@ li::before { content: '✓'; flex-shrink: 0; width: 46px; height: 46px; border-r
 .plein .fond img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
 .plein .fond::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,29,46,0) 18%, rgba(11,29,46,.82) 50%, #0B1D2E 66%); }
 .plein .contenu { position: absolute; inset: auto 0 0 0; padding: 72px; color: #fff; }
-.story .plein .contenu { padding: 80px 80px 300px; }
+.story .plein .contenu { padding: 80px 80px 690px; }
 .plein .oeil { background: rgba(255,255,255,.94); color: #0B1D2E; } .plein .oeil::before { background: #0B1D2E; }
+.story .plein .fond img { object-position: 50% 0%; }
+.story .plein .fond::after { background: linear-gradient(180deg, rgba(11,29,46,0) 10%, rgba(11,29,46,.85) 32%, #0B1D2E 45%); }
+/* Variante « Photo » (v=photo) : scène pleine page générée avec les vrais produits, une phrase, l'identité en haut */
+.scene { padding: 64px 72px; color: #0B1D2E; }
+.story .scene { padding: 270px 80px 0; }
+.scene .fond { position: absolute; inset: 0; }
+.scene .fond img { width: 100%; height: 100%; object-fit: cover; }
+.scene .fond::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(245,244,240,.92) 0%, rgba(245,244,240,.72) 30%, rgba(245,244,240,0) 52%); }
+.story .scene .fond::after { background: linear-gradient(180deg, rgba(245,244,240,.9) 0%, rgba(245,244,240,.86) 24%, rgba(245,244,240,.55) 36%, rgba(245,244,240,0) 46%); }
+.scene .ident { display: flex; align-items: center; gap: 22px; }
+.scene .ident img { height: 40px; width: auto; }
+.scene .ident .mono { opacity: .72; }
+.scene h1 { font-size: 100px; margin-top: 40px; max-width: 11ch; text-wrap: balance; }
+.story .scene h1 { font-size: 112px; }
+.scene h1 em { color: #3D8691; }
+.scene .sous { font-size: 34px; max-width: 24ch; opacity: .86; margin-top: 24px; }
+.scene .pastille { position: absolute; left: 72px; bottom: 64px; background: #0B1D2E; color: #fff; border-radius: 999px; padding: 16px 28px; font-size: 28px; font-weight: 400; box-shadow: 0 24px 40px -24px rgba(11,29,46,.7); }
+.scene .pastille b { color: #5BBFCB; font-weight: 500; }
+.story .scene .pastille { position: relative; left: auto; bottom: auto; align-self: flex-start; margin-top: 30px; }
+.story .scene.test .pastille { position: absolute; left: 80px; bottom: 700px; margin: 0; }
 .plein h1 em { color: #5BBFCB; }
 </style>
 </head>
 <body>
 <div id="racine"></div>
 <script>
-var q = new URLSearchParams(location.search), c = q.get('c') || 'cures', f = q.get('f') || 'carre';
+var q = new URLSearchParams(location.search), c = q.get('c') || 'cures', f = q.get('f') || 'carre', v = q.get('v') || 'charte';
 if (f === 'story') document.body.classList.add('story');
 var oeil = '<span class="oeil">Praticiens de santé au naturel</span>';
 var pied = function (blanc) { return '<div class="pied"><img src="../assets/' + (blanc ? 'v2/eqology-logo-blanc.png' : 'images/eqology-logo.png') + '" alt=""><span class="mono">Distributeur indépendant Eqology</span></div>'; };
@@ -89,7 +112,20 @@ var P = {
     + '<ul><li>Aucun stock, aucun paiement au cabinet</li><li>Une commission sur chaque commande</li><li>Kit de bienvenue de 99&nbsp;€ remboursé</li></ul>'
     + pied(true) + '</div></div>'
 };
+// Variante « Photo » : la scène générée (pubs/scenes, kie-scenes.mjs), les titres de annonces.md
+var PHOTO = {
+  cures: { h1: 'Ajoutez le test oméga‑3 <em>à vos cures.</em>', sous: 'Un test avant la cure, un second test après&nbsp;: vos patients voient où ils en sont.' },
+  test: { h1: 'Mesurez avant <em>de conseiller.</em>', sous: 'Un test à domicile, au bout du doigt, analysé par un laboratoire indépendant.' }
+};
+if (v === 'photo' && PHOTO[c]) {
+  P[c] = '<div class="page scene ' + c + '"><div class="fond"><img src="scenes/' + c + '-' + (f === 'story' ? '9x16' : '4x5') + '.png" alt=""></div>'
+    + '<div class="ident"><img src="../assets/images/eqology-logo.png" alt="Eqology"><span class="mono">Distributeur indépendant Eqology</span></div>'
+    + '<h1>' + PHOTO[c].h1 + '</h1><p class="sous">' + PHOTO[c].sous + '</p>'
+    + '<span class="pastille">Kit de bienvenue de <b>99&nbsp;€ remboursé</b></span></div>';
+}
 document.getElementById('racine').innerHTML = P[c] || P.cures;
+// En story, la pastille posée sur la photo remonte dans la zone sûre, sous la liste
+if (f === 'story') { var b = document.querySelector('.photo .badge'), page = document.querySelector('.page'); if (b && page) page.insertBefore(b, page.querySelector('.pied')); }
 </script>
 </body>
 </html>
