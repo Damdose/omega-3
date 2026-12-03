@@ -51,6 +51,8 @@ Il complète le `CLAUDE.md` (règles courtes) et la fiche client du CRM (`cervea
 - **Le coût se dit « un abonnement et un kit de 99 € remboursé »** (Yves, 01/12). Le remboursement du kit est acquis : ne plus le faire confirmer.
 - **Les pubs Meta ne parlent ni de rétribution de suivi ni de parrain** (Damien : « sur les pubs faut pas parler de ça »).
   Les visuels `pubs/pro-*` et `annonces.md` parlent encore de « commission » : c'est voulu côté Meta, mais à relire avant le lancement.
+- **Coordonnées (Yves, 03/12)** : l'adresse affichée est coignard.eqology@gmail.com ; plus aucun numéro de portable, sur aucun support
+  (site, ancien site, PDF LinkedIn). Les messages d'erreur des formulaires renvoient vers l'adresse.
 - Toujours « distributeur indépendant Eqology ». Aucune promesse de revenu, aucun montant de gain, aucun témoignage inventé.
   Mention : « Aucun revenu n'est garanti. Le plan officiel d'Eqology est présenté avant tout engagement. »
 - Pas d'IFOS ; avis Trustpilot d'Eqology (Excellent, 1 886 avis), sans afficher la note de 4,1.
@@ -98,6 +100,12 @@ Il complète le `CLAUDE.md` (règles courtes) et la fiche client du CRM (`cervea
 - T-186 : la carte « Un parrain disponible » et l'étape 4 de la page partenaire disaient encore « les premières semaines » ; corrigé, en ligne (ef2021f).
 - T-187 : PDF LinkedIn, « ne cite aucun produit » sans gras (Yves dit « page d'accueil » pour la page 1 du PDF).
 
+**03/12**
+- T-200 / T-201 : nouvelle adresse et portable retiré, sur le site V2 (2d520cb), l'ancien site (63b7290) et le PDF LinkedIn
+  (`~/Downloads/Yves - Présentation LinkedIn 03-12.pdf`). En ligne sur les deux sites.
+- Les notes internes (`HANDOFF.md`, `CLAUDE.md`, `RETOURS.md`, `carnet/`) étaient servies en ligne : `*.md` et `carnet/` ajoutés aux deux `.vercelignore`.
+- La page Facebook d'Yves n'a pas été vérifiée (pas d'accès à Chrome) : regarder si elle affiche encore le portable ou l'ancienne adresse.
+
 ## Ce qui reste
 
 - [x] T-141 / T-188 · carte bancaire : ajoutée par Yves au compte 1115842077938719 (02/12).
@@ -118,6 +126,7 @@ Il complète le `CLAUDE.md` (règles courtes) et la fiche client du CRM (`cervea
 - Une demande d'Yves sur le « PDF » vise aussi la page ouverte par son QR code, mais jamais les visuels des pubs Meta.
 - `git add -A`, `git commit -a` et un `rm -f` dans la même commande qu'un push sont refusés par un hook : commandes séparées, fichiers nommés.
 - Après un déploiement, la première requête peut encore servir l'ancienne page : recharger avant de conclure.
+- Tout fichier commité hors des dossiers exclus part en ligne : une note interne se range dans un dossier exclu ou en `.md`.
 - Les grandes images d'eqology.com hors cache renvoient leur logo par défaut : prendre les images du cache `568x578`.
 - Un fichier d'identité d'Yves traîne dans `~/Downloads` : ne jamais l'utiliser ni le citer.
 - La clé Kie est lue dans `~/heyfuture-website/.env.local` (`KIE_API_KEY`), jamais recopiée.

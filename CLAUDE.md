@@ -14,7 +14,7 @@ L'ancien domaine `fena-eqology.vercel.app` ne sert plus qu'à rediriger (QR code
 - Retours d'Yves : tickets T-n du CRM (les commits citent `T-n`) ; ancien suivi dans `RETOURS.md`.
 - Mission, devis, factures, stratégie : `mission/` (générés par les scripts `*.py`, jamais publiés).
 - Veille concurrents : `veille/yves-2026-11/`. Webinaire (deck, bannières) : `webinaire/`.
-- `.vercelignore` exclut `mission/`, `veille/`, `webinaire/`, `.claude/` : rien de privé ne part en ligne.
+- `.vercelignore` exclut `mission/`, `veille/`, `webinaire/`, `.claude/`, `carnet/` et les `*.md` : rien de privé ne part en ligne.
 
 ## Faits métier à ne jamais redemander
 - Plus aucune mention de FENA, sur aucun support (Damien, 12/11) : uniquement ce que propose Eqology.
@@ -22,6 +22,7 @@ L'ancien domaine `fena-eqology.vercel.app` ne sert plus qu'à rediriger (QR code
 - Phrase exacte partout (page partenaire, PDF LinkedIn) : « un parrain qui vous accompagne tout au
   long de votre parcours » (01/12).
 - Société affichée sur le site et les mentions : YAC (plus ZENCO).
+- Coordonnées affichées (Yves, 03/12) : l'adresse coignard.eqology@gmail.com, et plus aucun numéro de portable, sur aucun support.
 - Le remboursement du kit de bienvenue à 99 € est acquis : ne plus le faire confirmer.
 - Prix : la liste en abonnement d'Yves (02/12) fait foi (`catalogue.js`, `abo: true`, « en abonnement ») ; les autres produits
   gardent le prix eqology.com. Le coût du partenariat se dit « un abonnement et un kit de 99 € remboursé ».

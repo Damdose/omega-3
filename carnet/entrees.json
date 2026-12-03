@@ -128,5 +128,49 @@
    "d4686f5"
   ],
   "liens": []
+ },
+ {
+  "id": "coordonnees-yves-03-12",
+  "e": "✉️",
+  "court": "Nouvelle adresse, portable retiré",
+  "date": "03/12/2026",
+  "titre": "Le site, l'ancien site et le PDF LinkedIn affichent coignard.eqology@gmail.com et plus aucun numéro de portable",
+  "demande": "fais mle smodifs sur le site et partotu et push et déploie",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Site V2",
+   "Ancien site",
+   "PDF LinkedIn"
+  ],
+  "change": [
+   "Demande d'Yves (WhatsApp, 03/12) : « Mettre plutôt l'adresse @ : coignard.eqology@gmail.com Et supprimer le numéro de téléphone portable. » Tickets T-200 et T-201.",
+   "Site V2 : l'adresse change sur l'accueil, la page partenaire, le contact, les mentions légales et la confidentialité ; une réponse à un mail du site arrive désormais à cette adresse.",
+   "Site V2 : le portable disparaît du bandeau du haut, du menu, des cartes « conseiller », de la page contact, du bouton « Ou appeler » et des messages d'erreur, qui renvoient vers l'adresse.",
+   "PDF LinkedIn : « Scannez le QR code ou écrivez-moi », avec l'adresse à la place du numéro (fichier « Yves - Présentation LinkedIn 03-12.pdf » dans Téléchargements).",
+   "Ancien site (eqology-omega3) : même adresse, portable retiré de la page contact.",
+   "Au passage : les notes internes du projet (passation, retours, carnet) étaient lisibles en ligne sur l'ancien site, et RETOURS.md sur le site V2 ; elles sont exclues de la mise en ligne."
+  ],
+  "statut": "en_ligne",
+  "commit": "63b7290",
+  "commits": [
+   "2d520cb",
+   "63b7290"
+  ],
+  "liens": [
+   [
+    "Page contact en ligne",
+    "https://eqology-france.vercel.app/contact.html"
+   ],
+   [
+    "Page partenaire (praticiens)",
+    "https://eqology-france.vercel.app/partenaire.html?cible=pro"
+   ],
+   [
+    "Ancien site, page contact",
+    "https://eqology-omega3.vercel.app/contact.html"
+   ]
+  ]
  }
 ]
