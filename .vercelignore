@@ -29,3 +29,7 @@ admin-test/
 
 # Annonces Meta (visuels et textes, jamais publics)
 pubs/
+
+# Notes internes du projet (retours du client) : jamais publiques
+*.md
+carnet/
