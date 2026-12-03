@@ -17,3 +17,7 @@ veille/
 
 # Documents de mission (devis, factures)
 mission/
+
+# Notes internes du projet (passation, règles, retours, carnet) : jamais publiques
+*.md
+carnet/
