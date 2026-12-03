@@ -264,7 +264,7 @@
   "e": "🤝",
   "court": "Créas Meta, lot 2",
   "date": "03/12/2026",
-  "titre": "Les pubs parlent d'abord de devenir business partner Eqology et du complément de revenu",
+  "titre": "Lot 2 écarté : pas assez explicite pour un praticien qui ne connaît pas Eqology",
   "demande": "NON MAIS LA PBU DOIT ETRE SUR DEVenie busines spartner · gaind e revenue · pour les prodesiosnnel dde sénté on avait fait un plan va le charcher · et relance un lot",
   "clients": [
    "Eqology"
@@ -279,7 +279,7 @@
    "Chaque pub en variante Charte et Photo, en 4:5 et 9:16, plus une vidéo de 9 s ; aucun montant, mention « Aucun revenu n'est garanti », exigée par Meta pour les offres de revenu.",
    "Textes Meta proposés dans annonces.md (partie Lot 2), à valider ; ni rétribution de suivi ni parrain."
   ],
-  "statut": "choisir",
+  "statut": "abandonne",
   "commit": "6b98d3f",
   "commits": [
    "6b98d3f"
@@ -299,6 +299,57 @@
    [
     "charte",
     "Charte pour P1 et P2"
+   ],
+   [
+    "mix",
+    "Une de chaque (test A/B)"
+   ]
+  ]
+ },
+ {
+  "id": "creas-lot3-03-12",
+  "e": "🎯",
+  "court": "Créas Meta, lot 3",
+  "date": "03/12/2026",
+  "titre": "Une pub qu'un praticien qui ne connaît pas Eqology comprend en deux secondes",
+  "demande": "non mais réfléchis bien faut que ce soit explicite pour quelque qui est sur une pub un prodfeioosnle de santé · qui ne conenai tpas eoqology · utilise le sbons mots · tu es nul refais un plan et relance · on doit comprendre lfaicleme,t al propsoition",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Plan du message refait (format Explication) : le lecteur, la proposition en une phrase, les bons mots, l'ordre de lecture, les deux pubs.",
+   "Ordre de lecture : les métiers nommés (naturopathes, diététiciens, kinés, ostéopathes), le gain (une commission à chaque commande), le fonctionnement (votre lien, Eqology encaisse et livre), puis « Devenez business partner Eqology » et le rappel.",
+   "Eqology toujours présentée : marque norvégienne d'oméga-3 et de test sanguin à domicile.",
+   "Pub 1 « Vous recommandez des oméga-3 ? Touchez une commission à chaque commande. » ; Pub 2 « Un complément de revenu, sans rien vendre au cabinet. » ; variantes Charte et Photo, fil et story, une vidéo chacune.",
+   "Textes Meta dans annonces.md (Lot 3), avec « un abonnement et un kit de 99 € remboursé » et la mention « Aucun revenu n'est garanti »."
+  ],
+  "statut": "choisir",
+  "commit": "47d1764",
+  "commits": [
+   "47d1764"
+  ],
+  "liens": [
+   [
+    "Page de choix (en local)",
+    "http://localhost:8140/pubs/lot3/"
+   ],
+   [
+    "Plan du message (en local)",
+    "http://localhost:8140/mission/plan-message-pros.html"
+   ]
+  ],
+  "choix": "Quelle variante lance-t-on ?",
+  "options": [
+   [
+    "photo",
+    "Photo pour les deux"
+   ],
+   [
+    "charte",
+    "Charte pour les deux"
    ],
    [
     "mix",
