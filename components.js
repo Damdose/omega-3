@@ -72,7 +72,7 @@
     <div class="bg-nuit text-white/85 text-[13px]">
       <div class="wrap h-9 flex items-center justify-between gap-4">
         <p class="truncate hidden sm:block"><span class="text-glacier-300">Livraison offerte par Eqology</span> dès deux produits de plus de 60&nbsp;€<span class="hidden lg:inline"> · Paiement sécurisé sur la boutique officielle</span></p>
-        <span class="shrink-0 flex items-center gap-5"><a href="tel:+33675242626" class="hover:text-white">Conseil gratuit&nbsp;: <span class="text-white">06 75 24 26 26</span></a><a href="partenaire.html" class="hover:text-white"><span class="sm:hidden">Partenaire →</span><span class="hidden sm:inline">Devenir partenaire →</span></a></span>
+        <span class="shrink-0 flex items-center gap-5"><a href="partenaire.html" class="hover:text-white"><span class="sm:hidden">Partenaire →</span><span class="hidden sm:inline">Devenir partenaire →</span></a></span>
       </div>
     </div>
     <div class="entete-verre text-nuit">
@@ -124,14 +124,12 @@
     <div class="bg-nuit text-white/85 text-[13px]">
       <div class="wrap h-9 flex items-center justify-between gap-4">
         <p class="truncate">Distributeur indépendant Eqology<span class="hidden sm:inline"> · Rappel sous 48 heures, sans engagement</span></p>
-        <a href="tel:+33675242626" class="shrink-0 hover:text-white">06 75 24 26 26</a>
       </div>
     </div>
     <div class="entete-verre text-nuit">
       <div class="wrap h-16 lg:h-[72px] flex items-center justify-between gap-4">
         ${marque('#')}
         <div class="flex items-center gap-3 sm:gap-5">
-          <a href="tel:+33675242626" class="hidden md:inline-flex items-center gap-2 text-[15px] hover:opacity-70"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>06 75 24 26 26</a>
           <a href="#premier-pas" id="nav-cta" class="btn btn-plein !min-h-[44px]"><span>Être rappelé<span class="hidden sm:inline"> par Yves</span></span></a>
         </div>
       </div>

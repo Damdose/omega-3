@@ -12,9 +12,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/images/eqology-eq.png">
   <link rel="preload" href="assets/fonts/albertsans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/v2/site-tw.css?v=202612021200">
-  <script src="site-config.js?v=202612021200"></script>
-  <script src="catalogue.js?v=202612021200"></script>
+  <link rel="stylesheet" href="assets/v2/site-tw.css?v=202612031200">
+  <script src="site-config.js?v=202612031200"></script>
+  <script src="catalogue.js?v=202612031200"></script>
 </head>
 <body class="clair" data-entete="boutique">
   <nav id="entete" class="fixed top-0 inset-x-0 z-50"></nav>
@@ -41,8 +41,7 @@
           <div>
             <h2 class="h2 max-w-[16ch]">Coordonnées.</h2>
             <ul class="mt-8 grid gap-3">
-              <li class="carte p-5 sm:p-6"><p class="text-sm text-white/55">E-mail</p><a href="mailto:zenco.coignard@gmail.com" class="text-lg sm:text-xl mt-1 inline-block underline-offset-4 hover:underline break-all">zenco.coignard@gmail.com</a></li>
-              <li class="carte p-5 sm:p-6"><p class="text-sm text-white/55">Téléphone</p><a href="tel:+33675242626" class="text-lg sm:text-xl mt-1 inline-block underline-offset-4 hover:underline">06 75 24 26 26</a></li>
+              <li class="carte p-5 sm:p-6"><p class="text-sm text-white/55">E-mail</p><a href="mailto:coignard.eqology@gmail.com" class="text-lg sm:text-xl mt-1 inline-block underline-offset-4 hover:underline break-all">coignard.eqology@gmail.com</a></li>
               <li class="carte p-5 sm:p-6"><p class="text-sm text-white/55">Ce formulaire</p><p class="text-white/75 mt-1">Remplissez le formulaire de cette page&nbsp;: votre message arrive directement chez Yves.</p></li>
             </ul>
             <div class="mt-3 carte-claire p-5 sm:p-6"><p class="text-sm text-nuit/70">Une commande déjà passée&nbsp;?</p><p class="text-nuit/80 mt-1">Le suivi, les retours et les abonnements sont gérés par le service client d'Eqology, depuis votre compte sur eqology.com.</p></div>
@@ -73,7 +72,7 @@
   </main>
 
   <footer></footer>
-  <script src="components.js?v=202612021200"></script>
+  <script src="components.js?v=202612031200"></script>
   <script>
   (function () {
     var f = document.getElementById('form-contact'), err = document.getElementById('c-erreur');
@@ -89,7 +88,7 @@
         body: JSON.stringify({ prenom: f.prenom.value, nom: f.nom.value, email: f.email.value, sujet: f.sujet.value, message: f.message.value }) })
       .then(function (r) { if (!r.ok) throw 0; if (window.suivre) window.suivre('Contact');
         f.querySelectorAll('label, button[type="submit"]').forEach(function (x) { x.classList.add('hidden'); }); document.getElementById('c-ok').classList.remove('hidden'); })
-      .catch(function () { b.disabled = false; b.textContent = 'Envoyer le message'; dit("L'envoi n'a pas marché. Écrivez directement à zenco.coignard@gmail.com."); });
+      .catch(function () { b.disabled = false; b.textContent = 'Envoyer le message'; dit("L'envoi n'a pas marché. Écrivez directement à coignard.eqology@gmail.com."); });
     });
   })();
   </script>

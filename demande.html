@@ -10,9 +10,9 @@
   <meta name="facebook-domain-verification" content="iyex3clb7aciozwuicu7trhyxu4wam" />
   <link rel="icon" href="assets/images/eqology-eq.png">
   <link rel="preload" href="assets/fonts/albertsans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/v2/site-tw.css?v=202612021200">
-  <script src="site-config.js?v=202612021200"></script>
-  <script src="catalogue.js?v=202612021200"></script>
+  <link rel="stylesheet" href="assets/v2/site-tw.css?v=202612031200">
+  <script src="site-config.js?v=202612031200"></script>
+  <script src="catalogue.js?v=202612031200"></script>
 </head>
 <body class="clair min-h-screen flex flex-col">
   <header class="wrap w-full h-16 sm:h-20 flex items-center justify-between gap-4 shrink-0">
@@ -42,12 +42,12 @@
       </div>
       <div class="pt-8 border-t border-white/15">
         <a href="https://fr.trustpilot.com/review/eqology.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 rounded-full bg-white text-nuit pl-3 pr-4 h-10"><img src="assets/v2/trustpilot.webp" alt="Trustpilot" width="320" height="79" class="h-5 w-auto"><span class="text-[14px]">Excellent · 1&nbsp;886 avis</span></a>
-        <p class="text-sm text-white/60 mt-4">Eqology, fondée en Norvège en 1998. Yves Coignard, distributeur indépendant Eqology · 06 75 24 26 26.</p>
+        <p class="text-sm text-white/60 mt-4">Eqology, fondée en Norvège en 1998. Yves Coignard, distributeur indépendant Eqology.</p>
       </div>
     </aside>
   </main>
 
-  <script src="components.js?v=202612021200"></script>
+  <script src="components.js?v=202612031200"></script>
   <script>
   (function () {
     var $ = function (id) { return document.getElementById(id); };
@@ -67,7 +67,7 @@
         location.href = 'merci.html?prenom=' + encodeURIComponent(d.prenom) + '&creneau=' + encodeURIComponent(d.creneau) + (CIBLE === 'visio' ? '&visio=1' : '');
       }).catch(function () {
         btn.disabled = false; btn.textContent = texteBouton;
-        montre("L'envoi n'a pas marché. Vérifiez votre connexion ou appelez Yves au 06 75 24 26 26.");
+        montre("L'envoi n'a pas marché. Vérifiez votre connexion ou écrivez à Yves : coignard.eqology@gmail.com.");
       });
     }
     var ETAPES = ['profil', 'volume', 'interet', 'connait', 'contact'], REP = {}, etape = 0, premierPas = false;

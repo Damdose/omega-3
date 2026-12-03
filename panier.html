@@ -13,9 +13,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/images/eqology-eq.png">
   <link rel="preload" href="assets/fonts/albertsans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/v2/site-tw.css?v=202612021200">
-  <script src="site-config.js?v=202612021200"></script>
-  <script src="catalogue.js?v=202612021200"></script>
+  <link rel="stylesheet" href="assets/v2/site-tw.css?v=202612031200">
+  <script src="site-config.js?v=202612031200"></script>
+  <script src="catalogue.js?v=202612031200"></script>
 </head>
 <body class="clair" data-entete="boutique">
   <nav id="entete"></nav>
@@ -75,8 +75,8 @@
   </main>
 
   <footer></footer>
-  <script src="components.js?v=202612021200"></script>
-  <script src="assets/v2/mecanismes.js?v=202612021200"></script>
+  <script src="components.js?v=202612031200"></script>
+  <script src="assets/v2/mecanismes.js?v=202612031200"></script>
   <script>
   (function () {
     var P = window.PANIER, page = document.getElementById('panier-page');
@@ -107,7 +107,7 @@
       var message = 'Commande depuis le site\n\n' + P.texte() + '\n\nSous-total : ' + P.euros(P.total()) + (P.aPrixVariable() ? ' (hors abonnements)' : '') + '\nTéléphone : ' + f.tel.value;
       fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ prenom: f.nom.value.trim(), nom: '', email: f.email.value, sujet: 'Commande depuis le site', message: message }) })
         .then(function (r) { if (!r.ok) throw new Error(); if (window.suivre) window.suivre('InitiateCheckout', { value: P.total(), currency: 'EUR', num_items: P.nombre() }); b.classList.add('hidden'); document.getElementById('c-ok').classList.remove('hidden'); })
-        .catch(function () { b.disabled = false; b.textContent = 'Envoyer ma commande à Yves'; montre("L'envoi n'a pas marché. Appelez Yves au 06 75 24 26 26."); });
+        .catch(function () { b.disabled = false; b.textContent = 'Envoyer ma commande à Yves'; montre("L'envoi n'a pas marché. Écrivez à Yves : coignard.eqology@gmail.com."); });
     });
   })();
   </script>

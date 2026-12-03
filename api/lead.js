@@ -94,7 +94,7 @@ async function sendLeadEmail(r) {
   if (!key) return 'skipped (no RESEND_API_KEY)';
 
   const from = process.env.LEAD_EMAIL_FROM || 'Équipe Eqology <zenco@heyfuture.fr>';
-  const to = (process.env.LEAD_EMAIL_TO || 'zenco.coignard@gmail.com')
+  const to = (process.env.LEAD_EMAIL_TO || 'coignard.eqology@gmail.com')
     .split(',').map(s => s.trim()).filter(Boolean);
 
   const esc = (s) => String(s == null ? '' : s)
@@ -165,7 +165,7 @@ async function sendConfirmation(r) {
   const key = process.env.RESEND_API_KEY;
   if (!key || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(r.email)) return 'skipped';
   const from = process.env.LEAD_EMAIL_FROM || 'Équipe Eqology <zenco@heyfuture.fr>';
-  const repondre = process.env.LEAD_REPLY_TO || 'zenco.coignard@gmail.com';
+  const repondre = process.env.LEAD_REPLY_TO || 'coignard.eqology@gmail.com';
   const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const prenom = (r.name || '').split(' ')[0];
   const quand = r.creneau ? ', ' + r.creneau.charAt(0).toLowerCase() + r.creneau.slice(1) : '';
