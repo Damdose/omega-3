@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Concepts 1 et 2 · photos haut de gamme</title>
+<!-- premium.html?k=qui|deja&d=nordique|cabinet&f=carre|story · photos pubs/premium (kie-premium.mjs, vrais produits en référence).
+     Concept 1 « Vous conseillez. Qui encaisse ? » · Concept 2 « Vous conseillez déjà des oméga-3 ? Faites-en un revenu. »
+     Story : texte entre 270 et 1240 px. -->
+<style>
+@font-face { font-family: 'Albert Sans'; src: url('../assets/fonts/albertsans.woff2') format('woff2'); font-weight: 100 900; }
+@font-face { font-family: 'IBM Plex Mono'; src: url('../assets/fonts/ibmplexmono-400.woff2') format('woff2'); font-weight: 400; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #r { height: 100%; }
+body { width: 1080px; height: 1350px; overflow: hidden; font-family: 'Albert Sans', sans-serif; font-weight: 300; letter-spacing: -0.02em; }
+body.story { height: 1920px; }
+.p { position: relative; height: 100%; overflow: hidden; }
+.fond { position: absolute; inset: 0; } .fond img { width: 100%; height: 100%; object-fit: cover; }
+.nordique .fond { background: #161e26; } .story .nordique .fond { background: #151b22; }
+.cabinet .fond { background: #8e7862; } .story .cabinet .fond { background: #76644d; }
+.story .fond img, .deja .fond img { -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 14%); mask-image: linear-gradient(180deg, transparent 0, #000 14%); }
+.story .fond img { transform: translateY(300px); }
+.deja .fond img { transform: translateY(130px); } .story .deja .fond img { transform: translateY(380px); }
+.deja h1 { font-size: 84px; max-width: 15ch; } .story .deja h1 { font-size: 90px; }
+.story .compa { top: 640px; bottom: auto; }
+.voile { position: absolute; inset: 0; }
+.nordique { color: #fff; } .nordique .voile { background: linear-gradient(180deg, rgba(8,16,24,.72) 0%, rgba(8,16,24,.35) 30%, rgba(8,16,24,0) 45%); }
+.cabinet { color: #1B1712; } .cabinet .voile { background: linear-gradient(180deg, rgba(214,196,170,.55) 0%, rgba(214,196,170,.15) 30%, rgba(214,196,170,0) 42%); }
+.haut { position: absolute; left: 80px; right: 80px; top: 80px; }
+.story .haut { top: 300px; }
+.marque { display: flex; align-items: center; gap: 18px; }
+.marque img { height: 34px; width: auto; }
+.marque span { font-family: 'IBM Plex Mono', monospace; font-size: 18px; letter-spacing: 0; text-transform: uppercase; opacity: .75; }
+h1 { font-weight: 300; font-size: 96px; line-height: .98; letter-spacing: -0.045em; margin-top: 40px; max-width: 12ch; }
+.story h1 { font-size: 104px; }
+h1 em { font-style: normal; }
+.nordique h1 em { color: #8FD3DC; } .cabinet h1 em { color: #7A4E1E; }
+/* concept 1 : la comparaison, en deux lignes sobres */
+.compa { position: absolute; left: 56px; right: 56px; bottom: 56px; border-radius: 28px; padding: 10px 34px; backdrop-filter: blur(18px) saturate(1.2); -webkit-backdrop-filter: blur(18px) saturate(1.2); }
+
+.nordique .compa { background: rgba(10,20,30,.55); border: 1px solid rgba(255,255,255,.16); }
+.cabinet .compa { background: rgba(250,244,234,.72); border: 1px solid rgba(27,23,18,.1); }
+.ligne { display: grid; grid-template-columns: 220px 1fr auto; align-items: baseline; gap: 18px; padding: 22px 0; }
+.ligne + .ligne { border-top: 1px solid currentColor; border-top-color: rgba(127,127,127,.3); }
+.ligne .q { font-family: 'IBM Plex Mono', monospace; font-size: 18px; letter-spacing: 0; text-transform: uppercase; opacity: .7; }
+.ligne .t { font-size: 30px; letter-spacing: -0.02em; }
+.ligne .v { font-size: 34px; font-weight: 400; letter-spacing: -0.02em; white-space: nowrap; }
+.ligne.avant .v { opacity: .55; }
+.nordique .ligne.avec .v { color: #8FD3DC; } .cabinet .ligne.avec .v { color: #7A4E1E; }
+</style>
+</head>
+<body>
+<div id="r"></div>
+<script>
+var q = new URLSearchParams(location.search), k = q.get('k') || 'qui', d = q.get('d') || 'nordique', f = q.get('f') || 'carre';
+if (f === 'story') document.body.classList.add('story');
+var marque = '<div class="marque"><img src="../assets/' + (d === 'nordique' ? 'v2/eqology-logo-blanc.png' : 'images/eqology-logo.png') + '" alt="Eqology"><span>Distributeur indépendant Eqology</span></div>';
+var fond = '<div class="fond"><img src="premium/' + d + '-' + (f === 'story' ? '9x16' : '4x5') + '.png" alt=""></div><div class="voile"></div>';
+var P = {
+  qui: '<div class="p qui ' + d + '">' + fond + '<div class="haut">' + marque + '<h1>Vous conseillez. <em>Qui encaisse&nbsp;?</em></h1></div>'
+    + '<div class="compa"><div class="ligne avant"><span class="q">Aujourd’hui</span><span class="t">Il achète en pharmacie</span><span class="v">0&nbsp;€ pour vous</span></div>'
+    + '<div class="ligne avec"><span class="q">Avec Eqology</span><span class="t">Il commande avec votre lien</span><span class="v">Votre commission</span></div></div></div>',
+  deja: '<div class="p deja ' + d + '">' + fond + '<div class="haut">' + marque + '<h1>Vous conseillez déjà des oméga‑3&nbsp;? <em>Faites-en un revenu.</em></h1></div></div>'
+};
+document.getElementById('r').innerHTML = P[k] || P.qui;
+</script>
+</body>
+</html>
