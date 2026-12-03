@@ -362,7 +362,7 @@
   "e": "✂️",
   "court": "Créas Meta, lot 4",
   "date": "03/12/2026",
-  "titre": "Une question, une réponse, une image : le modèle des pubs pour thérapeutes qui durent",
+  "titre": "Lot 4 écarté : pas d'image d'Yves, on repart de zéro",
   "demande": "il y a torp de texte vas cherche r des bosn skill deisgn stp ou des pubs dnasa le style qui marchent deja stp pour ti'nspirer · développe le skill stp pour aller chercher cdesa ds concurrents et dnas le meme styke · et repérér des ads qui marchent déjà via tout le savoir deu skill",
   "clients": [
    "Eqology"
@@ -376,7 +376,7 @@
    "Ce qui dure : les pubs pour thérapeutes qui tournent depuis 189 à 254 jours s'ouvrent sur « Vous êtes coach ou thérapeute ? » et gardent un visuel presque sans texte. Les distributeurs Eqology aux visuels chargés coupent leurs pubs en 6 à 24 jours.",
    "Lot 4 : « Praticien de santé ? Recommandez des oméga-3. Touchez une commission. » avec Yves (variante Visage), ou « Naturopathe, kiné, diététicien ? » avec les produits (variante Produit) ; tout le détail dans le texte (annonces.md, Lot 4)."
   ],
-  "statut": "choisir",
+  "statut": "abandonne",
   "commit": "998472c",
   "commits": [
    "998472c"
@@ -400,6 +400,48 @@
    [
     "les-deux",
     "Les deux en test A/B"
+   ]
+  ]
+ },
+ {
+  "id": "creas-zero-03-12",
+  "e": "🧭",
+  "court": "Créas Meta, de zéro",
+  "date": "03/12/2026",
+  "titre": "Deux directions neuves, sans personne à l'image : le métier en un mot, ou la conversation avec le patient",
+  "demande": "non tout ets nulle frepart de zéro et pas d'image d'yves",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Aucun gabarit des lots 1 à 4 repris ; skills design-taste-frontend et impeccable chargés avant de dessiner.",
+   "A « Le métier » : « Naturopathe ? », « Diététicien ? », « Kiné ? », « Ostéopathe ? » en un mot géant, puis « Vos conseils en oméga-3 peuvent vous rapporter une commission. » ; une pub par métier ou un carrousel.",
+   "B « La conversation » : « Vous me conseillez quels oméga-3 ? » / « Faites d'abord ce test chez vous. Je vous envoie mon lien. » puis « Et à chaque commande, vous touchez une commission. »",
+   "Les vrais produits détourés (flacon et test), aucune personne, aucune image générée ; le détail reste dans le texte de la pub."
+  ],
+  "statut": "choisir",
+  "commit": "ec82e68",
+  "commits": [
+   "ec82e68"
+  ],
+  "liens": [
+   [
+    "Page de choix (en local)",
+    "http://localhost:8140/pubs/zero/"
+   ]
+  ],
+  "choix": "Quelle direction ?",
+  "options": [
+   [
+    "metier",
+    "A · Le métier"
+   ],
+   [
+    "conversation",
+    "B · La conversation"
    ]
   ]
  }
