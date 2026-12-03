@@ -408,7 +408,7 @@
   "e": "🧭",
   "court": "Créas Meta, de zéro",
   "date": "03/12/2026",
-  "titre": "Deux directions neuves, sans personne à l'image : le métier en un mot, ou la conversation avec le patient",
+  "titre": "Directions « métier » et « conversation » écartées : pas assez explicites ni désirables",
   "demande": "non tout ets nulle frepart de zéro et pas d'image d'yves",
   "clients": [
    "Eqology"
@@ -422,7 +422,7 @@
    "B « La conversation » : « Vous me conseillez quels oméga-3 ? » / « Faites d'abord ce test chez vous. Je vous envoie mon lien. » puis « Et à chaque commande, vous touchez une commission. »",
    "Les vrais produits détourés (flacon et test), aucune personne, aucune image générée ; le détail reste dans le texte de la pub."
   ],
-  "statut": "choisir",
+  "statut": "abandonne",
   "commit": "ec82e68",
   "commits": [
    "ec82e68"
@@ -442,6 +442,51 @@
    [
     "conversation",
     "B · La conversation"
+   ]
+  ]
+ },
+ {
+  "id": "concepts-ads-03-12",
+  "e": "💡",
+  "court": "Six concepts d'ads",
+  "date": "03/12/2026",
+  "titre": "Six concepts tirés des pubs pour praticiens qui durent, à choisir avant de produire",
+  "demande": "ça doit etre explicite et donner envie l c'est àc tié de la plaque fas chercher des cocnepts d'ads stp",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Relevé de la bibliothèque Meta (skill scraper-pubs-meta) : 105 pubs qui vendent aux praticiens la recommandation de compléments ; les plus durables : PureBulk 437 j, Thorne 269 j, Optimal Health 115 j, Fullscript.",
+   "1 « Vous conseillez. Qui encaisse ? » (aujourd'hui 0 € pour vous, avec Eqology votre commission) · 2 « Vous conseillez déjà des oméga-3 ? Faites-en un revenu. » · 3 « Gagnez plus. Sans une consultation de plus. »",
+   "4 « Vos patients commandent. Vous êtes notifié. » (à vérifier : Eqology prévient-il le distributeur ?) · 5 « Un test avant. Un test après. » · 6 « Recherche : 5 praticiens » (nombre et région à valider par Yves)."
+  ],
+  "statut": "choisir",
+  "commit": "b7a9657",
+  "commits": [
+   "b7a9657"
+  ],
+  "liens": [
+   [
+    "Les six concepts (en local)",
+    "http://localhost:8140/pubs/concepts/"
+   ]
+  ],
+  "choix": "Quels concepts produit-on ?",
+  "options": [
+   [
+    "1-2",
+    "Concepts 1 et 2"
+   ],
+   [
+    "1-2-3",
+    "Concepts 1, 2 et 3"
+   ],
+   [
+    "autre",
+    "Une autre combinaison (commentaire)"
    ]
   ]
  }
