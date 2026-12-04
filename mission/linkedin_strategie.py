@@ -74,27 +74,27 @@ verdict = f'''
 <header class="chapeau">
 <img class="logo-print" src="data:image/png;base64,{LOGO}" alt="Eqology" width="140" height="41">
 <span class="oeil">Prospection LinkedIn · Yves Coignard, distributeur indépendant Eqology · décembre 2026</span>
-<h1>Parler d’abord des oméga-3 avec les naturopathes, présenter Eqology ensuite.</h1>
-<p class="sous">Votre méthode est la bonne : une vraie conversation, puis la présentation. Ce document la met en musique avec quatre approches, leurs messages prêts à copier et un rythme tenable en vingt minutes par jour. Votre livre « Oméga-3, le verdict de la science » vous donne un avantage que peu de distributeurs ont : vous arrivez avec quelque chose à offrir.</p>
-<div class="meta"><span><b>Cible</b> naturopathes, puis diététiciens, kinés et ostéopathes, en France</span><span><b>Canal</b> votre profil LinkedIn, à la main</span><span><b>Règles</b> celles de LinkedIn, relevées le 04/12/2026</span></div>
+<h1>Reprendre contact avec les naturopathes de votre réseau, parler d’abord des oméga-3, présenter Eqology ensuite.</h1>
+<p class="sous">Cette campagne s’adresse d’abord aux naturopathes déjà dans votre réseau LinkedIn. Votre méthode est la bonne : une vraie conversation, puis la présentation. Ce document la met en musique avec quatre approches, leurs messages prêts à copier et un rythme tenable en vingt minutes par jour. Votre livre « Oméga-3, le verdict de la science » vous donne un avantage que peu de distributeurs ont : vous arrivez avec quelque chose à offrir.</p>
+<div class="meta"><span><b>Cible</b> les naturopathes de votre réseau actuel, puis de nouveaux contacts</span><span><b>Canal</b> votre profil LinkedIn, à la main</span><span><b>Règles</b> celles de LinkedIn, relevées le 04/12/2026</span></div>
 </header>
 <div class="verdict">
-<span class="sceau">NOTRE CONSEIL · COMMENCER PAR LE LIVRE (APPROCHE B)</span>
-<p>Proposez d’abord les <b>pages de synthèse de votre livre</b>, avec la demande de votre avis pour la prochaine édition. Le naturopathe reçoit quelque chose d’utile, il vous répond en praticien, et la conversation s’installe d’elle-même. La présentation d’Eqology vient <b>une semaine plus tard</b>, seulement avec ceux qui ont répondu.</p>
+<span class="sceau">NOTRE CONSEIL · VOTRE RÉSEAU D’ABORD, AVEC LE LIVRE (MESSAGE B0)</span>
+<p>Commencez par les naturopathes <b>déjà en relation avec vous</b> : dans LinkedIn, cherchez « naturopathe » et filtrez sur « Relations : 1er niveau ». Pas d’invitation à envoyer : le premier message part de votre relation (« nous sommes en relation depuis un moment sans avoir jamais échangé ») et propose les <b>pages de synthèse de votre livre</b>, avec la demande de votre avis pour la prochaine édition. Le naturopathe reçoit quelque chose d’utile, il vous répond en praticien, et la conversation s’installe d’elle-même. La présentation d’Eqology vient <b>une semaine plus tard</b>, seulement avec ceux qui ont répondu.</p>
 <p>En parallèle, un post par semaine (approche C) entretient votre profil, que chaque naturopathe contacté ira regarder. La publicité payante (approche D) attend le premier mois : LinkedIn encadre de près les offres de distribution, et il faut d’abord savoir quel message fonctionne.</p>
 </div>
 <section>
 <div class="grille g4">
-{tuile('Invitations avec un mot', '5 par mois', 'Sur un compte gratuit : on invite donc sans mot, et on écrit après l’acceptation.', True)}
-{tuile('Invitations par semaine', '≈ 100', 'Plafond non publié par LinkedIn ; on reste en dessous, à 50 ou 75.')}
+{tuile('Invitations à envoyer', '0', 'Vos naturopathes sont déjà en relation avec vous : on leur écrit directement.', True)}
+{tuile('Messages par jour', '10', 'À la main, un par un. Les nouveaux contacts viendront ensuite, à 50 ou 75 invitations par semaine au plus.')}
 {tuile('Outils d’envoi automatique', 'Interdits', 'Ils mènent à la restriction du compte. Tout se fait à la main.')}
-{tuile('Votre temps', '20 min', 'Par jour ouvré : dix invitations et les réponses du jour.')}
+{tuile('Votre temps', '20 min', 'Par jour ouvré : dix messages et les réponses du jour.')}
 </div>
 </section>
 ''' + sec('01', 'Les quatre approches, côte à côte', table(
     ['Approche', 'Le premier message', 'Effort', 'Coût', 'Quand l’utiliser'], [
-        ['<b>A · La conversation d’abord</b><br>votre méthode', 'Une question sur leur pratique', '20 min / jour', '0 €', 'Tout de suite, avec les contacts que vous avez déjà'],
-        ['<b>B · Le livre en cadeau</b> ' + etq('conseillé', 'v'), 'Les pages de synthèse du livre, contre leur avis', '20 min / jour', '0 €', 'Dès la première semaine, pour tous les nouveaux contacts'],
+        ['<b>A · La conversation d’abord</b><br>votre méthode', 'Une question sur leur pratique', '20 min / jour', '0 €', 'Avec votre réseau actuel (message A0)'],
+        ['<b>B · Le livre en cadeau</b> ' + etq('conseillé', 'v'), 'Les pages de synthèse du livre, contre leur avis', '20 min / jour', '0 €', 'En premier, avec votre réseau actuel (message B0), puis les nouveaux contacts'],
         ['<b>C · Publier, puis écrire</b>', 'Un merci à ceux qui réagissent à vos posts', '1 h / semaine', '0 €', 'En fond, chaque semaine, à partir de la semaine 2'],
         ['<b>D · La publicité LinkedIn</b>', 'Une publicité « document » sur le livre', '30 min / jour', 'dès ≈ 300 € / mois', 'Après un mois, si B donne des rendez-vous'],
     ], lire='A et B se ressemblent : c’est l’ouverture qui change. B donne avant de demander, c’est ce qui la rend plus forte avec des praticiens qui reçoivent beaucoup de sollicitations.'))
@@ -115,6 +115,10 @@ regles = sec('02', 'Les règles de LinkedIn en 2026, et ce qu’elles changent p
     ], lire='la règle qui compte le plus pour vous est la deuxième : écrire à la main, peu mais bien, chaque jour. C’est aussi ce qui garde votre compte en sécurité.'))
 
 # ═════════════ 03 · APPROCHE A
+# Damien, 04/12 : « s'il va contacter des gens qu'il a déjà ajoutés, faut le mettre en accroche »
+A0 = '''Bonjour {Prénom},
+
+Nous sommes en relation ici depuis un moment sans avoir jamais vraiment échangé, et je voulais y remédier. Vous êtes naturopathe à {ville} : les oméga-3 reviennent souvent dans vos conseils ?'''
 A1 = '''Bonjour {Prénom},
 
 Merci d’avoir accepté ma demande. Je vois que vous êtes naturopathe à {ville} : les oméga-3 reviennent souvent dans vos conseils ?'''
@@ -139,6 +143,7 @@ appA = sec('03', 'Approche A · La conversation d’abord', fiche(
     'Les naturopathes déjà dans votre réseau, et ceux qui acceptent votre invitation.',
     'Une question sur leur métier n’a rien d’une sollicitation : on y répond volontiers. La présentation arrive quand l’échange existe déjà.',
     '20 min', '0 €', 'Semaine 1') + table(['Jour', 'Ce que vous faites', 'Message'], [
+        ['Déjà en relation', 'Pas d’invitation : premier message qui part de votre relation, puis une question sur leur pratique', 'A0'],
         ['J0', 'Invitation sans mot, depuis la recherche « naturopathe » + votre région', '—'],
         ['À l’acceptation', 'Premier message : une question sur leur pratique', 'A1 (ou A1 bis)'],
         ['S’il répond', 'Vous rebondissez sur sa réponse, puis vous parlez du livre', 'A2'],
@@ -146,7 +151,7 @@ appA = sec('03', 'Approche A · La conversation d’abord', fiche(
         ['Sans réponse à J+4', 'Une relance courte', 'Relance 1'],
         ['Sans réponse à J+10', 'Le dernier message, puis on s’arrête', 'Relance 2'],
     ], lire='on ne présente jamais Eqology dans le premier message. Et on s’arrête après deux relances : insister ferme la porte pour longtemps.')
-    + '<div class="grille g2" style="margin-top:14px">' + msg('A1 · à l’acceptation', A1, '180 caractères. Remplacez {Prénom} et {ville}.') + msg('A1 bis · variante plus directe', A1b)
+    + '<div class="grille g2" style="margin-top:14px">' + msg('A0 · déjà en relation', A0, 'Pour vos contacts actuels : l’accroche part de votre relation. Remplacez {Prénom} et {ville}.') + msg('A1 · à l’acceptation', A1, '180 caractères. Remplacez {Prénom} et {ville}.') + msg('A1 bis · variante plus directe', A1b)
     + msg('A2 · s’il répond', A2) + msg('A3 · la présentation, après deux ou trois échanges', A3, 'Joignez votre PDF « Réseau LinkedIn ». Le coût vient pendant l’appel.')
     + msg('Relance 1 · J+4 sans réponse', AR1) + msg('Relance 2 · J+10, la dernière', AR2) + '</div>'
     + suivi([['Invitations acceptées', '3 sur 10', 'Compléter le profil : titre, bannière, résumé'],
@@ -157,6 +162,11 @@ appA = sec('03', 'Approche A · La conversation d’abord', fiche(
 B1 = '''Bonjour {Prénom},
 
 Merci pour la mise en relation. Nous avons publié un livre sur les oméga-3 : deux ans à trier 95 000 études pour en retenir 300. Ses dernières pages résument les bienfaits, système par système.
+
+Voulez-vous que je vous les envoie ? Votre regard de naturopathe m’intéresse pour la prochaine édition.'''
+B0 = '''Bonjour {Prénom},
+
+Nous sommes en relation ici depuis un moment, sans avoir jamais échangé. Je vous écris au sujet de notre livre sur les oméga-3 : deux ans à trier 95 000 études pour en retenir 300. Ses dernières pages résument les bienfaits, système par système.
 
 Voulez-vous que je vous les envoie ? Votre regard de naturopathe m’intéresse pour la prochaine édition.'''
 B2 = '''Les voici, {Prénom} : les pages de synthèse de « Oméga-3, le verdict de la science ».
@@ -170,6 +180,7 @@ appB = sec('04', 'Approche B · Le livre en cadeau', fiche(
     'Tous les nouveaux contacts naturopathes, et les diététiciens ensuite.',
     'Vous donnez avant de demander, et vous demandez un avis d’expert : c’est flatteur et utile. Le livre ne cite aucun produit, il installe votre crédibilité sans rien vendre.',
     '20 min', '0 €', 'Semaine 1') + table(['Jour', 'Ce que vous faites', 'Message'], [
+        ['Déjà en relation', 'Pas d’invitation : l’offre des pages, en partant de votre relation', 'B0'],
         ['J0', 'Invitation sans mot', '—'],
         ['À l’acceptation', 'L’offre des pages de synthèse', 'B1'],
         ['S’il dit oui', 'Les pages, en PDF, et la demande de son avis', 'B2'],
@@ -177,7 +188,7 @@ appB = sec('04', 'Approche B · Le livre en cadeau', fiche(
         ['Une semaine après', 'La présentation d’Eqology', 'A3 (approche A)'],
         ['Sans retour à J+5', 'Une seule relance sur les pages', 'Relance'],
     ], lire='la présentation d’Eqology n’arrive qu’avec ceux qui ont lu et répondu. Ceux qui ne répondent pas gardent un bon souvenir de vous, et c’est déjà beaucoup.')
-    + '<div class="grille g2" style="margin-top:14px">' + msg('B1 · à l’acceptation', B1) + msg('B2 · l’envoi des pages', B2, 'Joignez les pages 218 à 222 du livre, déjà mises en forme dans votre PDF LinkedIn.')
+    + '<div class="grille g2" style="margin-top:14px">' + msg('B0 · déjà en relation', B0, 'Pour vos contacts actuels : c’est par eux qu’on commence la semaine 1.') + msg('B1 · à l’acceptation', B1) + msg('B2 · l’envoi des pages', B2, 'Joignez les pages 218 à 222 du livre, déjà mises en forme dans votre PDF LinkedIn.')
     + msg('B3 · après son avis', B3) + msg('Relance · J+5 sans retour', BR) + '</div>'
     + suivi([['« Oui » à l’offre des pages', '4 sur 10', 'Raccourcir B1 à deux phrases'],
              ['Avis reçus sur les pages', '1 sur 3 envois', 'Poser une question précise : « quel système manque ? »'],
@@ -252,10 +263,10 @@ regles_contenu = sec('07', 'Ce qu’on dit, ce qu’on ne dit pas', table(['Touj
 
 # ═════════════ 08 · LE CALENDRIER
 cal = sec('08', 'Le premier mois, semaine par semaine', table(['Semaine', 'Ce que vous faites', 'Combien', 'Ce qu’on regarde le vendredi'], [
-    ['S1 · 7/12', 'Profil vérifié (titre, bannière, résumé) ; approche B avec vos contacts naturopathes actuels', '50 invitations, B1 à chaque acceptation', 'Taux d’acceptation'],
-    ['S2 · 14/12', 'Approche B pour les nouveaux contacts ; premier post (approche C)', '50 à 75 invitations, 1 post', 'Les « oui » à l’offre des pages'],
-    ['S3 · 21/12', 'Les premières présentations (A3) ; semaine de Noël, rythme réduit', '30 invitations, 1 post', 'Présentations faites, échanges obtenus'],
-    ['S4 · 28/12', 'Bilan du mois avec nous ; décision sur la publicité (approche D)', '30 invitations, 1 post', 'Ce qui a donné des rendez-vous'],
+    ['S1 · 7/12', 'Profil vérifié (titre, bannière, résumé) ; liste des naturopathes de votre réseau ; message B0', '10 messages B0 par jour ouvré', 'Les « oui » à l’offre des pages'],
+    ['S2 · 14/12', 'Fin de la liste de votre réseau ; envoi des pages (B2) ; premier post (approche C)', 'B0 aux derniers contacts, 1 post', 'Avis reçus sur les pages'],
+    ['S3 · 21/12', 'Les premières présentations (A3) ; semaine de Noël, rythme réduit', 'Présentations, 1 post', 'Présentations faites, échanges obtenus'],
+    ['S4 · 28/12', 'Bilan du mois avec nous ; si votre réseau est épuisé, invitations à de nouveaux naturopathes (B1)', '30 invitations, 1 post', 'Ce qui a donné des rendez-vous'],
 ], lire='le mois de décembre est court à cause des fêtes. Le vrai rythme de croisière commence le 4 janvier.'))
 
 # ═════════════ 09 · CE DONT NOUS AVONS BESOIN
@@ -272,9 +283,9 @@ LIB = {'verdict': 'Vue d’ensemble', 'regles': 'Les règles de LinkedIn', 'a': 
        'c': 'C · Publier, puis écrire', 'd': 'D · La publicité', 'dire': 'Ce qu’on dit', 'cal': 'Le premier mois', 'besoin': 'Ce dont nous avons besoin'}
 PANELS = {'verdict': verdict, 'regles': regles, 'a': appA, 'b': appB, 'c': appC, 'd': appD, 'dire': regles_contenu, 'cal': cal, 'besoin': besoin}
 BREF = {
-    'regles': ['On écrit à la main, sans outil automatique.', 'Dix à quinze invitations par jour ouvré, sans mot.', 'Le premier message part après l’acceptation.'],
+    'regles': ['On écrit à la main, sans outil automatique.', 'Votre réseau actuel : aucune invitation, on écrit directement.', 'Nouveaux contacts : dix à quinze invitations par jour ouvré, sans mot.'],
     'a': ['Une question sur leur pratique, jamais une offre.', 'La présentation après deux ou trois échanges.', 'Deux relances au plus, puis on s’arrête.'],
-    'b': ['Vous offrez les pages de synthèse du livre.', 'Vous demandez leur avis pour la prochaine édition.', 'Eqology vient une semaine plus tard.'],
+    'b': ['Votre réseau actuel : le message B0, qui part de votre relation.', 'Vous offrez les pages de synthèse du livre.', 'Vous demandez leur avis pour la prochaine édition.', 'Eqology vient une semaine plus tard.'],
     'c': ['Un post par semaine, une étude ou une question.', 'Trois commentaires chez des naturopathes.', 'Un merci à ceux qui réagissent.'],
     'd': ['La publicité ne parle que du livre.', 'Un formulaire donne le nom et le métier.', 'Pas avant un mois de B.'],
     'dire': ['Toujours « distributeur indépendant Eqology ».', 'Aucun montant de gain, aucune promesse de santé.', 'La mention sur le revenu dès qu’on en parle.'],
@@ -310,7 +321,7 @@ p,li,td,button,.bouton,.verdict,.chapo,.aide,.sous{{font-family:"Albert Sans",sy
 
 nav = ''.join(f'<button class="onglet" role="tab" aria-selected="{"true" if i == 0 else "false"}" data-o="{o}"><span class="k">{i + 1:02d}</span><span>{esc(LIB[o])}</span><span class="vu" data-vu="{o}"></span></button>' for i, o in enumerate(ORDRE))
 aside = f'''<div class="coq"><aside class="lat"><div class="lat__tete"><span class="lat__logo"><img src="data:image/png;base64,{LOGO}" alt="Eqology" width="140" height="41"></span><div class="lat__client" style="margin-top:14px">Yves Coignard</div><div class="lat__sous">Prospection LinkedIn · décembre 2026</div></div>
-<div class="conseil"><span class="oeil">Notre conseil</span><b>Commencer par le livre (B), au rythme de la conversation (A)</b></div>
+<div class="conseil"><span class="oeil">Notre conseil</span><b>Votre réseau d’abord : le livre (B0), puis la conversation (A)</b></div>
 <nav class="nav" role="tablist" aria-label="Sections du document">{nav}</nav>
 <div class="lat__pied">Règles LinkedIn relevées le 04/12/2026<br>YAC · distributeur indépendant Eqology</div></aside>
 <main class="contenu"><div class="enveloppe">
