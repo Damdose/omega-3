@@ -624,7 +624,7 @@
   "e": "🧊",
   "court": "Créas dans l'univers Eqology",
   "date": "03/12/2026",
-  "titre": "Les huit créas refaites avec les codes d'Eqology, pour les professionnels de santé, complément de revenu en signature",
+  "titre": "Écartées le 04/12 : « j'aime pas du tout ce que t'as fait »",
   "demande": "plus dans l'univers d'eoqlogy · et parler de complément de revenur · viser aussi elsprofesisonnel se santé",
   "clients": [
    "Eqology"
@@ -637,7 +637,7 @@
    "Trois nouvelles photos claires et nordiques (roche et eau glacée, cabinet scandinave, bureau du suivi), kie.ai, 138 crédits.",
    "Chaque créa : le métier visé (naturopathes, diététiciens, kinés, ostéopathes, professionnels de santé), l'idée, et « Devenez Business Partner : un complément de revenu pour votre cabinet. »"
   ],
-  "statut": "choisir",
+  "statut": "abandonne",
   "commit": "f8fe238",
   "commits": [
    "f8fe238"
@@ -661,6 +661,45 @@
    [
     "autre",
     "Une autre sélection (commentaire)"
+   ]
+  ]
+ },
+ {
+  "id": "creas-treg-04-12",
+  "e": "🖼️",
+  "court": "Créas GPT Image",
+  "date": "04/12/2026",
+  "titre": "Huit créas praticiens générées d'un bloc, vraies photos Eqology en référence",
+  "demande": "ytilise la pour regénéré les créatives spt",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Générateur : GPT Image 2.5 (haute qualité) via treg, 0,128 $ l'image",
+   "Référence : le vrai flacon Pure Arctic Oil, le vrai kit de test et le logo Eqology",
+   "Chaque créa : métier visé, Business Partner, complément de revenu, bouton « Être rappelé sous 48 h »",
+   "Coût total : 1,41 $ (11 images, dont 3 refaites pour un produit inventé ou un accent mal formé)"
+  ],
+  "statut": "choisir",
+  "commit": "cd063ed",
+  "commits": [
+   "cd063ed"
+  ],
+  "liens": [],
+  "choix": "Lesquelles lance-t-on en premier ?",
+  "options": [
+   [
+    "1-3-8",
+    "1, 3 et 8"
+   ],
+   [
+    "2-5-7",
+    "2, 5 et 7"
+   ],
+   [
+    "autre",
+    "Autre choix"
    ]
   ]
  }
