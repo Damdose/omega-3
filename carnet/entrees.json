@@ -784,5 +784,29 @@
     "Autre choix"
    ]
   ]
+ },
+ {
+  "id": "cockpit-meta-eqology-04-12",
+  "e": "📊",
+  "court": "Cockpit Meta Eqology",
+  "date": "04/12/2026",
+  "titre": "Le cockpit Meta d'Yves ouvert (demandes de rappel), accès Meta à créer dans son portefeuille",
+  "demande": "j'aimerai lancer la camapgne avec 20€ par jour · comment faire pour que tu puisses le faire depuis ici via un cockpit meta ads uniquement pour Eqology · déjà construit le cockpit juste avec meta ads l'objectif est d'avoir des prospects qui remplissent le formulaire · il faut tout bien configurer",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Cockpit ouvert dans le produit Heyfuture : Meta seul, jugé au coût par demande de rappel (événement Lead du site)",
+   "Marque du site d'Yves, vocabulaire des demandes de rappel, cap proposé à 20 € par jour",
+   "Portefeuille Meta YAC relu : compte publicitaire et pixel présents, aucune application ni utilisateur système",
+   "Reste : créer l'application et l'utilisateur système réservés à Eqology, puis brancher le jeton"
+  ],
+  "statut": "valider",
+  "commit": "43c9b14",
+  "commits": [
+   "43c9b14"
+  ],
+  "liens": []
  }
 ]
