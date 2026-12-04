@@ -62,7 +62,7 @@ var EQ = '../assets/images/eqology-eq.png';
 // boîte du produit dans chaque photo (haut, bas, gauche, droite), relevée sur une grille le 04/12
 var BOX = { 'ia/gpt/scene-1.png': [.44, .86, .33, .77], 'ia/gpt/scene-3.png': [.10, .50, .33, .77], 'ia/gpt/scene-5.png': [.39, .83, .28, .80],
   'ia/nbp/scene-3.png': [.16, .50, .48, .84] };
-var d = function (s) { return ' style="--d:' + s + 's"'; };
+var d = function (s) { return ' data-d="' + s + '"'; }; // délai d'entrée, posé en --d après coup (un 2e attribut style serait ignoré)
 var marque = '<div class="marque"><img src="' + EQ + '" alt="Eqology"><span>Distributeur indépendant<br>Eqology</span></div>';
 var ph = function (src, style, voile) { return '<div class="ph" style="' + style + '" data-src="' + src + '"><img class="kb" src="' + src + '" alt="">' + (voile ? '<div class="abs" style="inset:0;' + voile + '"></div>' : '') + '</div>'; };
 var btn = function (cls, txt) { return '<span class="btn pulse ' + (cls || '') + '">' + (txt || 'Être rappelé sous 48&nbsp;h') + '</span>'; };
@@ -135,6 +135,7 @@ var P = {
     + '<p class="sous e" style="margin-top:20px"' + d(.7) + '>Business Partner Eqology&nbsp;: un complément de revenu.</p><div class="e" style="margin-top:28px"' + d(1) + '>' + btn('nb') + '</div></div></div>',
 };
 document.getElementById('r').innerHTML = '<div class="p" style="height:' + H + 'px">' + P[i] + '</div>';
+document.querySelectorAll('[data-d]').forEach(function (el) { el.style.setProperty('--d', el.dataset.d + 's'); });
 
 // Cadre chaque photo autour de son produit : le cadre est couvert, le produit centré ; signale toute coupe (marge 5 %, zoom de départ compris).
 window.COUPES = [];
