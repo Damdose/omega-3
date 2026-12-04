@@ -669,7 +669,7 @@
   "e": "🖼️",
   "court": "Créas GPT Image",
   "date": "04/12/2026",
-  "titre": "Huit créas praticiens générées d'un bloc, vraies photos Eqology en référence",
+  "titre": "Remplacée le 04/12 : « faudrait avec les polices du site », « plusieurs planches avec des IA différentes »",
   "demande": "ytilise la pour regénéré les créatives spt",
   "clients": [
    "Eqology"
@@ -681,7 +681,7 @@
    "Chaque créa : métier visé, Business Partner, complément de revenu, bouton « Être rappelé sous 48 h »",
    "Coût total : 1,41 $ (11 images, dont 3 refaites pour un produit inventé ou un accent mal formé)"
   ],
-  "statut": "choisir",
+  "statut": "abandonne",
   "commit": "cd063ed",
   "commits": [
    "cd063ed"
@@ -700,6 +700,45 @@
    [
     "autre",
     "Autre choix"
+   ]
+  ]
+ },
+ {
+  "id": "creas-trois-ia-04-12",
+  "e": "🎨",
+  "court": "Trois IA, polices du site",
+  "date": "04/12/2026",
+  "titre": "Les mêmes huit créas par trois IA d'image, textes en Albert Sans et IBM Plex Mono",
+  "demande": "c'est beaucoup mieux mais faudrai avec les polcies du site · fais plsueirus placnehs avec des ia différentes",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Planches : GPT Image 2.5 (OpenAI), Nano Banana Pro (Google), Seedream 4 (ByteDance)",
+   "Chaque IA fait la scène sans texte, à partir des vraies photos Eqology",
+   "Textes posés aux polices du site : Albert Sans fine pour les titres, IBM Plex Mono pour le métier",
+   "Coût : environ 2,4 $ sur treg et quelques crédits Kie"
+  ],
+  "statut": "choisir",
+  "commit": "66366e2",
+  "commits": [
+   "66366e2"
+  ],
+  "liens": [],
+  "choix": "Quelle IA garde-t-on ?",
+  "options": [
+   [
+    "gpt",
+    "GPT Image 2.5"
+   ],
+   [
+    "nbp",
+    "Nano Banana Pro"
+   ],
+   [
+    "seedream",
+    "Seedream 4"
    ]
   ]
  }
