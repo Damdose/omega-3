@@ -708,7 +708,7 @@
   "e": "🎨",
   "court": "Trois IA, polices du site",
   "date": "04/12/2026",
-  "titre": "Les mêmes huit créas par trois IA d'image, textes en Albert Sans et IBM Plex Mono",
+  "titre": "Remplacée le 04/12 : « fallait prendre le branding du site »",
   "demande": "c'est beaucoup mieux mais faudrai avec les polcies du site · fais plsueirus placnehs avec des ia différentes",
   "clients": [
    "Eqology"
@@ -720,7 +720,7 @@
    "Textes posés aux polices du site : Albert Sans fine pour les titres, IBM Plex Mono pour le métier",
    "Coût : environ 2,4 $ sur treg et quelques crédits Kie"
   ],
-  "statut": "choisir",
+  "statut": "abandonne",
   "commit": "66366e2",
   "commits": [
    "66366e2"
@@ -739,6 +739,45 @@
    [
     "seedream",
     "Seedream 4"
+   ]
+  ]
+ },
+ {
+  "id": "creas-site-04-12",
+  "e": "🧭",
+  "court": "Créas au style du site",
+  "date": "04/12/2026",
+  "titre": "Huit pubs pour les pros de santé, à l'habillage du site, chacune construite autrement",
+  "demande": "non mais falalit prendre le rbadnign du site poru les créas · et faire des pubs ien différnetes mais toujours assez clair poru la persone qui la lit · on vise des pros de santé",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Habillage du site : fond sable, carte nuit, mot en dégradé turquoise, pastille blanche, Albert Sans et IBM Plex Mono",
+   "Huit compositions : bandeau partenaire, formulaire « Vous êtes… », tuile produit, aujourd'hui / Business Partner, trois étapes, photo plein cadre, titre seul, tuile du test",
+   "Chaque pub nomme les pros de santé et dit Business Partner + complément de revenu",
+   "Aucune nouvelle génération d'image : scènes de la veille et vraies photos du site"
+  ],
+  "statut": "choisir",
+  "commit": "eac2c99",
+  "commits": [
+   "eac2c99"
+  ],
+  "liens": [],
+  "choix": "Lesquelles lance-t-on en premier ?",
+  "options": [
+   [
+    "1-2-7",
+    "1, 2 et 7"
+   ],
+   [
+    "3-4-6",
+    "3, 4 et 6"
+   ],
+   [
+    "autre",
+    "Autre choix"
    ]
   ]
  }
