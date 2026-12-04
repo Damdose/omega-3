@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Créas praticiens · habillage du site</title>
+<!-- eq-site.html?i=1..8 · 4:5. Habillage du site d'Yves (relevé le 04/12 sur partenaire.html et index.html) : fond sable #F5F4F0,
+     carte nuit #0B1D2E arrondie, mot en dégradé turquoise (.points), pastille blanche à losange (.oeil), étiquettes IBM Plex Mono,
+     titres Albert Sans 300, boutons pilule turquoise, tuiles pâles. Huit compositions différentes ; chacune nomme les pros de santé,
+     dit « Business Partner » et « complément de revenu ». Scènes : pubs/ia/<ia>/scene-n.png (sans texte) et vraies photos du site. -->
+<style>
+@font-face { font-family: 'Albert Sans'; src: url('../assets/fonts/albertsans.woff2') format('woff2'); font-weight: 100 900; }
+@font-face { font-family: 'IBM Plex Mono'; src: url('../assets/fonts/ibmplexmono-400.woff2') format('woff2'); font-weight: 400; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; height: 1350px; overflow: hidden; font-family: 'Albert Sans', sans-serif; font-weight: 300; color: #0B1D2E; background: #F5F4F0; letter-spacing: -0.01em; }
+.p { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: #F5F4F0; }
+.nuit { background: #0B1D2E; background-image: radial-gradient(120% 80% at 85% 0%, #17414f 0%, rgba(11,29,46,0) 60%); color: #fff; }
+.carte { position: absolute; border-radius: 30px; overflow: hidden; }
+.pts { background: linear-gradient(90deg, #81CFD8, #5BBFCB 40%, #9BE3C9); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.clair .pts, .pts.fonce { background: none; color: #2F8C99; -webkit-text-fill-color: #2F8C99; }
+.oeil { display: inline-flex; align-items: center; gap: 12px; font-size: 26px; font-weight: 400; padding: 10px 18px; border-radius: 10px; background: rgba(255,255,255,.94); color: #0B1D2E; }
+.oeil::before { content: ''; width: 12px; height: 12px; background: #0B1D2E; transform: rotate(45deg); }
+.oeil.nuit-o { background: #0B1D2E; color: #fff; } .oeil.nuit-o::before { background: #fff; }
+.mono { font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: .06em; text-transform: uppercase; color: #2F8C99; }
+.nuit .mono { color: #81CFD8; }
+h1 { font-weight: 300; line-height: 1.02; letter-spacing: -0.035em; text-wrap: balance; }
+.sous { font-size: 34px; line-height: 1.3; color: rgba(11,29,46,.78); text-wrap: pretty; }
+.nuit .sous { color: rgba(255,255,255,.8); }
+.btn { display: inline-flex; align-items: center; gap: 14px; background: #5BBFCB; color: #0B1D2E; font-weight: 500; font-size: 30px; padding: 20px 34px; border-radius: 999px; white-space: nowrap; }
+.btn::after { content: '→'; font-weight: 400; }
+.btn.nuit-b { background: #0B1D2E; color: #fff; }
+.pill { display: inline-flex; align-items: center; gap: 12px; font-size: 26px; padding: 12px 22px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.28); color: #fff; }
+.pill::before { content: '✓'; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #5BBFCB; color: #0B1D2E; font-size: 17px; font-weight: 700; }
+.clair .pill { border-color: rgba(11,29,46,.18); color: #0B1D2E; }
+.marque { display: flex; align-items: center; gap: 16px; }
+.marque img { height: 46px; width: auto; }
+.marque span { font-size: 22px; line-height: 1.2; border-left: 1.5px solid currentColor; padding-left: 16px; opacity: .75; }
+.ph { position: absolute; overflow: hidden; } .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.abs { position: absolute; }
+</style>
+</head>
+<body>
+<div id="r"></div>
+<script>
+var i = +(new URLSearchParams(location.search).get('i') || 1);
+var EQ = '../assets/images/eqology-eq.png';
+var marque = function (txt) { return '<div class="marque"><img src="' + EQ + '" alt="Eqology"><span>' + (txt || 'Distributeur indépendant<br>Eqology') + '</span></div>'; };
+var ph = function (src, style, pos) { return '<div class="ph" style="' + style + '"><img src="' + src + '" alt="" style="object-position:' + (pos || '50% 50%') + '"></div>'; };
+var BTN = '<span class="btn">Être rappelé sous 48&nbsp;h</span>';
+var P = {
+  // 1 · Le bandeau sombre de la page partenaire : titre, pastilles, photo en bas
+  1: '<div class="carte nuit" style="inset:36px">'
+    + '<div class="abs" style="left:64px;right:64px;top:64px"><span class="oeil">Pour les professionnels de santé</span>'
+    + '<h1 style="font-size:98px;margin-top:36px">Devenez Business Partner <span class="pts">Eqology.</span></h1>'
+    + '<p class="sous" style="margin-top:26px;max-width:24ch">Un complément de revenu pour votre cabinet.</p>'
+    + '<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:34px"><span class="pill">Sans stock ni livraison</span><span class="pill">À votre rythme</span></div></div>'
+    + ph('ia/gpt/scene-1.png', 'left:0;right:0;bottom:0;height:520px', '50% 85%') + '</div>',
+  // 2 · Le formulaire du site : « Vous êtes… »
+  2: '<div class="abs" style="left:76px;right:76px;top:76px"><p class="mono">Partenariat Eqology</p>'
+    + '<h1 style="font-size:92px;margin-top:20px">Un complément de revenu pour les <span class="pts fonce">pros de santé.</span></h1></div>'
+    + '<div class="carte" style="left:60px;right:60px;top:500px;background:#fff;box-shadow:0 40px 80px -50px rgba(11,29,46,.45);padding:52px 50px">'
+    + '<div style="display:flex;justify-content:space-between" class="mono"><span>Devenir Business Partner</span><span style="color:#8a94a0">1 / 4</span></div>'
+    + '<div style="height:6px;border-radius:6px;background:#E8ECEE;margin-top:18px"><div style="width:25%;height:100%;border-radius:6px;background:#5BBFCB"></div></div>'
+    + '<p style="font-size:46px;margin-top:36px">Vous êtes…</p>'
+    + ['Naturopathe', 'Diététicien·ne', 'Kiné ou ostéopathe'].map(function (t, k) { return '<div style="display:flex;align-items:center;gap:22px;border:1.5px solid #E2E5E8;border-radius:18px;padding:22px 26px;margin-top:18px;font-size:34px' + (k === 0 ? ';border-color:#5BBFCB;background:#F2FAFB' : '') + '"><span style="display:grid;place-items:center;width:46px;height:46px;border:1.5px solid #cfd5da;border-radius:10px;font-size:22px;font-family:IBM Plex Mono">' + 'ABC'[k] + '</span>' + t + '<span style="margin-left:auto;color:#8a94a0">→</span></div>'; }).join('')
+    + '</div><div class="abs" style="left:76px;right:76px;bottom:52px;display:flex;justify-content:space-between;align-items:center">' + marque() + '<span class="btn">Être rappelé</span></div>',
+  // 3 · La tuile produit de l'accueil, puis la bande nuit
+  3: '<div class="carte" style="left:36px;right:36px;top:36px;height:820px;background:#DCEEF1">'
+    + ph('../assets/images/eqology-real/duo-oil-testkit.png', 'right:0;top:0;bottom:0;width:520px', '62% 60%')
+    + '<div class="abs" style="left:60px;top:60px;width:420px"><p class="mono">Kinés · ostéos · naturos</p><h1 style="font-size:74px;margin-top:22px">Recommandez l’oméga‑3 de Norvège.</h1></div></div>'
+    + '<div class="carte nuit" style="left:36px;right:36px;top:880px;bottom:36px;padding:56px 60px">'
+    + '<h1 style="font-size:64px">Devenez Business Partner&nbsp;: <span class="pts">un complément de revenu.</span></h1>'
+    + '<div style="margin-top:34px">' + BTN + '</div></div>',
+  // 4 · Aujourd'hui / Business Partner, en deux cartes
+  4: '<div class="abs" style="left:76px;right:76px;top:80px"><p class="mono">Naturopathes · diététiciens · kinés</p>'
+    + '<h1 style="font-size:80px;margin-top:20px">Vos conseils en oméga‑3, <span class="pts fonce">un complément de revenu.</span></h1></div>'
+    + '<div class="carte" style="left:60px;width:466px;top:520px;height:470px;background:#fff;padding:46px 42px"><p class="mono" style="color:#8a94a0">Aujourd’hui</p>'
+    + '<p style="font-size:42px;line-height:1.2;margin-top:26px">Vous conseillez des oméga‑3.</p><p style="font-size:42px;line-height:1.2;margin-top:22px;color:#8a94a0">Vos patients les achètent ailleurs.</p></div>'
+    + '<div class="carte nuit" style="right:60px;width:466px;top:520px;height:470px;padding:46px 42px"><p class="mono">Business Partner</p>'
+    + '<p style="font-size:42px;line-height:1.2;margin-top:26px">Ils commandent avec votre lien.</p><p style="font-size:42px;line-height:1.2;margin-top:22px" class="pts">Vous touchez une commission.</p></div>'
+    + '<div class="abs" style="left:76px;right:76px;bottom:70px;display:flex;justify-content:space-between;align-items:center">' + marque() + BTN + '</div>',
+  // 5 · Trois étapes, numérotées en mono
+  5: '<div class="carte nuit" style="inset:36px;padding:70px 64px">'
+    + '<span class="oeil">Professionnels de santé</span>'
+    + '<h1 style="font-size:88px;margin-top:34px">Business Partner Eqology, <span class="pts">en trois étapes.</span></h1>'
+    + ['Testez l’oméga‑3 sur vous', 'Proposez le test à vos patients', 'Un complément de revenu, sans stock'].map(function (t, k) { return '<div style="display:flex;align-items:baseline;gap:30px;border-top:1.5px solid rgba(255,255,255,.16);padding:40px 0;margin-top:' + (k ? 0 : 70) + 'px"><span class="mono" style="font-size:30px">0' + (k + 1) + '</span><span style="font-size:50px">' + t + '</span></div>'; }).join('')
+    + '<div style="position:absolute;left:64px;right:64px;bottom:64px;display:flex;justify-content:space-between;align-items:center">' + BTN + '<img src="' + EQ + '" alt="" style="height:50px;filter:brightness(0) invert(1)"></div></div>',
+  // 6 · Photo plein cadre, texte en bas sur un voile nuit
+  6: ph('ia/gpt/scene-3.png', 'inset:0', '50% 30%')
+    + '<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(11,29,46,0) 48%,rgba(11,29,46,.85) 66%,#0B1D2E 100%)"></div>'
+    + '<div class="abs nuit" style="background:none;left:76px;right:76px;bottom:76px"><span class="oeil">Naturopathes · diététiciens · kinés · ostéos</span>'
+    + '<h1 style="font-size:96px;margin-top:30px">Un complément de revenu, <span class="pts">à votre rythme.</span></h1>'
+    + '<p class="sous" style="margin-top:22px">Devenez Business Partner Eqology.</p><div style="margin-top:36px">' + BTN + '</div></div>',
+  // 7 · Le titre seul, en très grand
+  7: '<div class="abs" style="left:76px;right:76px;top:96px"><p class="mono">Partenariat Eqology</p>'
+    + '<h1 style="font-size:170px;line-height:.95;margin-top:48px">Kiné, ostéo, naturo&nbsp;?</h1>'
+    + '<p style="font-size:70px;line-height:1.1;letter-spacing:-0.03em;margin-top:70px;max-width:17ch"><span class="pts fonce">Un complément de revenu,</span> sans quitter votre métier.</p>'
+    + '<p class="sous" style="margin-top:40px">Devenez Business Partner Eqology.</p></div>'
+    + '<div class="abs" style="left:76px;right:76px;bottom:76px;display:flex;justify-content:space-between;align-items:center">' + marque() + BTN + '</div>',
+  // 8 · La tuile du test, comme sur l'accueil
+  8: '<div class="carte" style="left:36px;right:36px;top:36px;bottom:36px;background:#E3EEF0">'
+    + ph('ia/gpt/scene-5.png', 'left:0;right:0;bottom:0;height:640px', '50% 90%')
+    + '<div class="abs" style="left:0;right:0;bottom:560px;height:120px;background:linear-gradient(180deg,#E3EEF0,rgba(227,238,240,0))"></div>'
+    + '<div class="abs" style="left:64px;right:64px;top:64px"><p class="mono">Praticiens de santé</p>'
+    + '<h1 style="font-size:88px;margin-top:22px">Proposez le test oméga‑3 à vos patients.</h1>'
+    + '<p class="sous" style="margin-top:24px">Business Partner Eqology&nbsp;: un complément de revenu.</p></div>'
+    + '<div class="abs" style="left:64px;bottom:64px"><span class="btn nuit-b">Être rappelé sous 48&nbsp;h</span></div></div>',
+};
+document.getElementById('r').innerHTML = '<div class="p' + ([2, 4, 7].indexOf(i) >= 0 ? ' clair' : '') + '">' + P[i] + '</div>';
+</script>
+</body>
+</html>
