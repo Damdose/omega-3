@@ -808,5 +808,47 @@
    "43c9b14"
   ],
   "liens": []
+ },
+ {
+  "id": "linkedin-strategie-04-12",
+  "e": "💼",
+  "court": "Stratégie LinkedIn",
+  "date": "04/12/2026",
+  "titre": "Un document pour Yves : quatre façons de contacter les naturopathes sur LinkedIn, avec les messages prêts à copier",
+  "demande": "il voudrait lancer des campagnes LinkedIn. Il faudrait qu'on trouve une bonne stratégie pour contacter les naturopathes, sachant qu'il a écrit aussi un livre sur les oméga-3. Sa stratégie, ça va être globalement : 1. Leur envoyer un premier message en mode transactionnel, en mode conversation. 2. Présenter ce qu'il a présenté. Est-ce que tu pourrais me présenter des modèles de campagnes LinkedIn selon les règles 2026 de prospection, s'il te plaît, et me préparer un doc que je pourrais lui envoyer, s'il te plaît ? · avec différentes approches, bien sûr",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Document LinkedIn"
+  ],
+  "change": [
+   "Quatre approches : A la conversation d'abord (sa méthode), B le livre en cadeau (conseillée), C publier puis écrire, D la publicité LinkedIn sur le livre",
+   "Chaque approche : pour qui, pourquoi, la séquence jour par jour, les messages prêts à copier (bouton Copier), le suivi du vendredi",
+   "Les règles LinkedIn 2026 relevées et marquées vérifié / à vérifier (5 mots d'invitation par mois en gratuit, pas d'outil automatique, publicité réseau restreinte)",
+   "Les règles d'Yves appliquées : distributeur indépendant Eqology, mention sur le revenu, kit de 99 € remboursé, rétribution de suivi, aucun portable"
+  ],
+  "statut": "valider",
+  "commit": "5dda0a2",
+  "commits": [
+   "5dda0a2"
+  ],
+  "liens": [
+   [
+    "Le document",
+    "https://pages.heyfuture.fr/omega-3/linkedin/"
+   ]
+  ],
+  "choix": "Je l'envoie à Yves tel quel ?",
+  "options": [
+   [
+    "envoyer",
+    "Oui, je l'envoie"
+   ],
+   [
+    "reprendre",
+    "À reprendre"
+   ]
+  ]
  }
 ]
