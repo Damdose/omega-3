@@ -812,10 +812,10 @@
  {
   "id": "linkedin-strategie-04-12",
   "e": "💼",
-  "court": "Stratégie LinkedIn",
+  "court": "LinkedIn : son réseau",
   "date": "04/12/2026",
-  "titre": "Un document pour Yves : quatre façons de contacter les naturopathes sur LinkedIn, avec les messages prêts à copier",
-  "demande": "il voudrait lancer des campagnes LinkedIn. Il faudrait qu'on trouve une bonne stratégie pour contacter les naturopathes, sachant qu'il a écrit aussi un livre sur les oméga-3. Sa stratégie, ça va être globalement : 1. Leur envoyer un premier message en mode transactionnel, en mode conversation. 2. Présenter ce qu'il a présenté. Est-ce que tu pourrais me présenter des modèles de campagnes LinkedIn selon les règles 2026 de prospection, s'il te plaît, et me préparer un doc que je pourrais lui envoyer, s'il te plaît ? · avec différentes approches, bien sûr",
+  "titre": "La campagne LinkedIn part du réseau actuel d'Yves, avec une accroche « déjà en relation »",
+  "demande": "pour les messages s'il va contacter des gens qu'il a déjà ajoutés faut le mettre en accroche · là c'est une campagne LinkedIn pour son réseau actuel de naturopathes",
   "clients": [
    "Eqology"
   ],
@@ -826,12 +826,16 @@
    "Quatre approches : A la conversation d'abord (sa méthode), B le livre en cadeau (conseillée), C publier puis écrire, D la publicité LinkedIn sur le livre",
    "Chaque approche : pour qui, pourquoi, la séquence jour par jour, les messages prêts à copier (bouton Copier), le suivi du vendredi",
    "Les règles LinkedIn 2026 relevées et marquées vérifié / à vérifier (5 mots d'invitation par mois en gratuit, pas d'outil automatique, publicité réseau restreinte)",
-   "Les règles d'Yves appliquées : distributeur indépendant Eqology, mention sur le revenu, kit de 99 € remboursé, rétribution de suivi, aucun portable"
+   "Les règles d'Yves appliquées : distributeur indépendant Eqology, mention sur le revenu, kit de 99 € remboursé, rétribution de suivi, aucun portable",
+   "Titre et conseil recentrés sur les naturopathes déjà en relation (recherche « naturopathe », filtre 1er niveau)",
+   "Deux nouveaux messages : A0 (question sur leur pratique) et B0 (les pages du livre), qui partent de la relation existante",
+   "Calendrier : semaines 1 et 2 sur le réseau, sans invitation ; nouveaux contacts seulement si le réseau est épuisé"
   ],
   "statut": "valider",
-  "commit": "5dda0a2",
+  "commit": "1cc277e",
   "commits": [
-   "5dda0a2"
+   "5dda0a2",
+   "1cc277e"
   ],
   "liens": [
    [
