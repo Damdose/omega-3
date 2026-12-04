@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Créas praticiens · polices du site</title>
+<!-- eq-polices.html?ia=gpt|nbp|seedream&i=1..8 · 4:5. Scène générée sans texte (pubs/ia/<ia>/scene-<i>.png, gen-scenes.mjs),
+     textes posés avec les polices du site d'Yves : Albert Sans (titres en 300, comme .geant) et IBM Plex Mono (métier, comme les surtitres).
+     Couleurs de l'univers Eqology gardées (bleu roi #283996, glacier #F4FCFF, encre #00132F). -->
+<style>
+@font-face { font-family: 'Albert Sans'; src: url('../assets/fonts/albertsans.woff2') format('woff2'); font-weight: 100 900; }
+@font-face { font-family: 'IBM Plex Mono'; src: url('../assets/fonts/ibmplexmono-400.woff2') format('woff2'); font-weight: 400; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; height: 1350px; overflow: hidden; font-family: 'Albert Sans', sans-serif; color: #00132F; background: #F4FCFF; }
+.p { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+.scene { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.bloc { position: absolute; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.logo { height: 78px; width: auto; }
+.metier { font-family: 'IBM Plex Mono', monospace; font-size: 21px; letter-spacing: .08em; text-transform: uppercase; color: #283996; margin-top: 34px; }
+h1 { font-weight: 300; font-size: 76px; line-height: 1.02; letter-spacing: -0.035em; color: #283996; margin-top: 18px; text-wrap: balance; }
+.sous { font-weight: 400; font-size: 32px; line-height: 1.22; letter-spacing: -0.015em; color: #00132F; margin-top: 20px; max-width: 32ch; text-wrap: pretty; }
+.btn { font-weight: 500; font-size: 26px; letter-spacing: -0.01em; color: #283996; border: 2px solid #283996; padding: 16px 30px; margin-top: 34px; white-space: nowrap; background: rgba(255,255,255,.55); }
+/* haut : voile glacier en haut, texte centré */
+.haut .voile { position: absolute; inset: 0; background: linear-gradient(180deg, #F4FCFF 0%, rgba(244,252,255,.96) 30%, rgba(244,252,255,.7) 42%, rgba(244,252,255,0) 54%); }
+.haut .bloc { left: 80px; right: 80px; top: 72px; }
+/* bas : encart glacier posé sur la scène */
+.bas .bloc { left: 76px; right: 76px; bottom: 60px; background: #F4FCFF; padding: 54px 56px 52px; box-shadow: 0 30px 60px -36px rgba(0,19,47,.5); }
+.bas h1 { font-size: 64px; }
+/* split : bandeau haut glacier, bandeau bas blanc */
+.split .bande-h { position: absolute; left: 0; right: 0; top: 0; height: 360px; background: #F4FCFF; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 70px; }
+.split .bande-h .metier { margin-top: 0; }
+.split .bande-h h1 { font-size: 66px; }
+.split .bande-b { position: absolute; left: 0; right: 0; bottom: 0; height: 190px; background: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 80px; }
+.split .bande-b .btn { margin-top: 0; }
+/* carte : encart glacier sur le bureau */
+.carte .bloc { left: 150px; right: 150px; top: 640px; background: #F4FCFF; padding: 50px 48px 48px; box-shadow: 0 24px 50px -30px rgba(0,19,47,.45); }
+.carte .bloc .metier { margin-top: 0; }
+.carte h1 { font-size: 62px; }
+.carte .logo { margin-top: 26px; height: 60px; }
+.grand h1 { font-size: 92px; }
+</style>
+</head>
+<body>
+<div id="r"></div>
+<script>
+var q = new URLSearchParams(location.search), ia = q.get('ia') || 'gpt', i = +(q.get('i') || 1);
+var LOGO = '<img class="logo" src="../assets/images/eqology-logo.png" alt="Eqology">';
+var BTN = '<span class="btn">Être rappelé sous 48&nbsp;h</span>';
+var C = {
+  1: ['haut', 'Naturopathes · diététiciens', 'Devenez Business Partner Eqology', 'Un complément de revenu pour votre cabinet.'],
+  2: ['haut', 'Kinés · ostéopathes', 'Un complément de revenu, sans quitter votre métier', 'Devenez Business Partner Eqology.'],
+  3: ['bas', 'Professionnels de santé', 'Recommandez l’oméga‑3 de Norvège. Devenez Business Partner.', ''],
+  4: ['split', 'Naturopathes · diététiciens · kinés', 'Vos conseils en oméga‑3 deviennent un complément de revenu', ''],
+  5: ['haut', 'Praticiens de santé', 'Proposez le test oméga‑3 à vos patients', 'et devenez Business Partner Eqology&nbsp;: un complément de revenu.'],
+  6: ['carte', 'Naturopathes · diététiciens', 'À temps partiel, à côté de vos consultations', 'Devenez Business Partner Eqology.'],
+  7: ['haut', 'Professionnels de santé', 'Vos patients commandent en ligne. Rien à stocker.', 'Devenez Business Partner&nbsp;: un complément de revenu.'],
+  8: ['haut grand', 'Naturopathes · diététiciens · kinés · ostéopathes', 'Devenez Business Partner Eqology', 'Un complément de revenu, à votre rythme.'],
+}[i];
+var sc = '<img class="scene" src="ia/' + ia + '/scene-' + i + '.png" alt="">';
+var sous = C[3] ? '<p class="sous">' + C[3] + '</p>' : '';
+var h;
+if (C[0] === 'split') h = sc + '<div class="bande-h"><p class="metier">' + C[1] + '</p><h1>' + C[2] + '</h1></div><div class="bande-b">' + LOGO + '<span class="btn">Devenir Business Partner</span></div>';
+else if (C[0] === 'carte') h = sc + '<div class="bloc"><p class="metier">' + C[1] + '</p><h1>' + C[2] + '</h1>' + sous + BTN + LOGO + '</div>';
+else h = sc + (C[0].indexOf('haut') === 0 ? '<div class="voile"></div>' : '') + '<div class="bloc">' + LOGO + '<p class="metier">' + C[1] + '</p><h1>' + C[2] + '</h1>' + sous + BTN + '</div>';
+document.getElementById('r').innerHTML = '<div class="p ' + C[0] + '">' + h + '</div>';
+</script>
+</body>
+</html>
