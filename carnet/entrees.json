@@ -748,7 +748,7 @@
   "court": "Créas au style du site",
   "date": "04/12/2026",
   "titre": "Huit pubs pour les pros de santé, à l'habillage du site, chacune construite autrement",
-  "demande": "non mais falalit prendre le rbadnign du site poru les créas · et faire des pubs ien différnetes mais toujours assez clair poru la persone qui la lit · on vise des pros de santé",
+  "demande": "non mais falalit prendre le rbadnign du site poru les créas · et faire des pubs ien différnetes mais toujours assez clair poru la persone qui la lit · on vise des pros de santé · c'est meiux retravaille les stp pour pas d'images coupés stp · puis après animes les quand tu auras fini · et décline les formats",
   "clients": [
    "Eqology"
   ],
@@ -757,12 +757,16 @@
    "Habillage du site : fond sable, carte nuit, mot en dégradé turquoise, pastille blanche, Albert Sans et IBM Plex Mono",
    "Huit compositions : bandeau partenaire, formulaire « Vous êtes… », tuile produit, aujourd'hui / Business Partner, trois étapes, photo plein cadre, titre seul, tuile du test",
    "Chaque pub nomme les pros de santé et dit Business Partner + complément de revenu",
-   "Aucune nouvelle génération d'image : scènes de la veille et vraies photos du site"
+   "Aucune nouvelle génération d'image : scènes de la veille et vraies photos du site",
+   "Photos cadrées sur le produit, contrôle automatique : aucun produit coupé",
+   "Déclinées en 4:5 (fil d'actu) et 9:16 (stories, reels), textes dans les zones sûres de Meta",
+   "Versions animées de 7 s : entrées décalées, zoom lent, choix dans le formulaire, bouton qui appelle"
   ],
   "statut": "choisir",
-  "commit": "eac2c99",
+  "commit": "3c4385d",
   "commits": [
-   "eac2c99"
+   "eac2c99",
+   "3c4385d"
   ],
   "liens": [],
   "choix": "Lesquelles lance-t-on en premier ?",
