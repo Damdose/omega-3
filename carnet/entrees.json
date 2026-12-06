@@ -900,5 +900,28 @@
    "ab448f1"
   ],
   "liens": []
+ },
+ {
+  "id": "linkedin-simplifie-06-12",
+  "e": "📝",
+  "court": "Doc LinkedIn simplifié",
+  "date": "06/12/2026",
+  "titre": "5 onglets au lieu de 10, charte Heyfuture aux couleurs d'Eqology",
+  "demande": "simplifie toun doc gard 'lessentiek stp · et brandte le à partir de la charte heyfuture adapté aux couleurs du clients",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Retirés : les approches A à D, la pub LinkedIn, les posts, les règles en détail",
+   "Gardés : vue d'ensemble, une campagne par onglet, quand quelqu'un répond, pour démarrer",
+   "Polices et pièces Heyfuture (Sora, Plus Jakarta Sans), couleurs et logo d'Eqology"
+  ],
+  "statut": "valider",
+  "commit": "a7b8987",
+  "commits": [
+   "a7b8987"
+  ],
+  "liens": []
  }
 ]
