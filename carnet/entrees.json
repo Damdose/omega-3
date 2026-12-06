@@ -877,5 +877,28 @@
    "0ef8218"
   ],
   "liens": []
+ },
+ {
+  "id": "linkedin-deux-campagnes-06-12",
+  "e": "📝",
+  "court": "Deux campagnes LinkedIn",
+  "date": "06/12/2026",
+  "titre": "Campagne 1 : son réseau, le livre en cadeau · campagne 2 : nouveaux professionnels de santé, sa lettre en 3 messages",
+  "demande": "à mpartid e ces message sfaudrait créer une strat pour fair ed ela prospectioin deux campagne sdifférnetes · une sur son réseau et une pour ajouter des nouevaux profesisonnels de santé",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Onglet « Les deux campagnes » : tableau côte à côte (public, idée, ton, séquence, volume, départ)",
+   "Campagne 2 : naturopathes, diététiciens, kinés, ostéopathes hors réseau ; invitation sans mot puis 3 messages tirés de sa lettre",
+   "Tableaux empilés sur téléphone dans tout le doc"
+  ],
+  "statut": "valider",
+  "commit": "ab448f1",
+  "commits": [
+   "ab448f1"
+  ],
+  "liens": []
  }
 ]
