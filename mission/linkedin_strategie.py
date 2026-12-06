@@ -12,6 +12,7 @@ Règles du client appliquées (fiche eqology) : « distributeur indépendant Eqo
 99 € remboursé », jamais la FENA, aucun numéro de portable (adresse coignard.eqology@gmail.com), aucune photo d'Yves, « rétribution de
 suivi » dans les messages (son mot, comme dans son PDF LinkedIn), ni parrain ni rétribution dans une publicité (règle 4607c33d).
 """
+import re
 import base64
 import html as H
 import json
@@ -37,7 +38,8 @@ def sec(num, titre, inner, chapo=None):
 
 def table(head, rows, lire=''):
     th = ''.join(f'<th>{h}</th>' for h in head)
-    tr = ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows)
+    lab = [re.sub('<[^>]+>', '', h) for h in head]
+    tr = ''.join('<tr>' + ''.join(f'<td data-l="{lab[k]}">{c}</td>' for k, c in enumerate(r)) + '</tr>' for r in rows)
     l = f'<p class="aide" style="margin:10px 4px 0"><b>Ce que ça veut dire :</b> {lire}</p>' if lire else ''
     return f'<div class="carte defile"><table><tr>{th}</tr>{tr}</table></div>{l}'
 
@@ -79,8 +81,9 @@ verdict = f'''
 <div class="meta"><span><b>Cible</b> les naturopathes de votre réseau actuel, puis de nouveaux contacts</span><span><b>Canal</b> votre profil LinkedIn, avec Waalaxy</span><span><b>Règles</b> celles de LinkedIn, relevées le 04/12/2026</span></div>
 </header>
 <div class="verdict">
-<span class="sceau">NOTRE CONSEIL · VOTRE RÉSEAU D’ABORD, AVEC LE LIVRE, ENVOYÉ PAR WAALAXY</span>
+<span class="sceau">NOTRE CONSEIL · DEUX CAMPAGNES WAALAXY EN PARALLÈLE</span>
 <p>Commencez par les naturopathes <b>déjà en relation avec vous</b> : dans LinkedIn, cherchez « naturopathe », filtrez sur « Relations : 1er niveau », et <b>Waalaxy</b> importe la liste en un clic. Il leur envoie le premier message, quinze par jour, puis les relances, et s’arrête dès que quelqu’un répond : la suite, c’est vous, à la main. Pas d’invitation à envoyer : le premier message part de votre relation (« nous sommes en relation depuis un moment sans avoir jamais échangé ») et propose les <b>pages de synthèse de votre livre</b>, avec la demande de votre avis pour la prochaine édition. Le naturopathe reçoit quelque chose d’utile, il vous répond en praticien, et la conversation s’installe d’elle-même. La présentation d’Eqology vient <b>une semaine plus tard</b>, seulement avec ceux qui ont répondu.</p>
+<p>Dès la semaine 2, une <b>deuxième campagne</b> invite de nouveaux professionnels de santé (naturopathes, diététiciens, kinés, ostéopathes) et reprend votre lettre aux praticiens en trois messages : le livre, la collaboration, le rendez-vous de 20 minutes. Au bout d’un mois, on compare les rendez-vous des deux campagnes.</p>
 <p>En parallèle, un post par semaine (approche C) entretient votre profil, que chaque naturopathe contacté ira regarder. La publicité payante (approche D) attend le premier mois : LinkedIn encadre de près les offres de distribution, et il faut d’abord savoir quel message fonctionne.</p>
 </div>
 <section>
@@ -129,30 +132,52 @@ Je travaille avec Eqology, une marque norvégienne d’oméga-3. Son produit pha
 Des praticiens comme vous le recommandent à leurs consultants : ils commandent en ligne avec votre lien, Eqology encaisse et livre, et vous recevez une rétribution de suivi. Ce que vous gagnez dépend de votre activité ; aucun revenu n’est garanti.
 
 Si la démarche vous intéresse, je vous la présente en 20 minutes, en visio ou par téléphone : {lien de rendez-vous}. Sans aucune obligation : le livre suffit pour vous faire votre opinion."""
-waalaxy = sec('02', 'Le plan Waalaxy : il envoie, vous conversez', fiche(
-    'Les naturopathes déjà en relation avec vous, puis les nouveaux contacts quand la liste est épuisée.',
-    'Waalaxy envoie le premier message et les relances à heure fixe, sans oubli. Vous gardez votre temps pour la partie qui compte : répondre à ceux qui répondent.',
-    '10 min', '19 à 39 € / mois', 'Semaine 1') + table(['Réglage', 'Ce qu’on fait'], [
-        ['L’offre', 'Waalaxy <b>Pro</b> : 300 invitations par mois, assez pour toute la suite. 14 jours d’essai gratuit ; ensuite 19 € par mois en annuel, environ 39 € en mensuel (les prix affichés changent selon la période choisie)'],
+# Damien, 06/12 : « à partir de ces messages, il faudrait créer une strat pour faire de la prospection, deux campagnes différentes »
+N1 = """Bonjour {Prénom},
+
+Merci d’avoir accepté. Je suis l’auteur de « Oméga-3 Le Verdict de la Science », un guide clinique fondé sur les preuves, écrit pour les professionnels de santé : EPA et DHA, formes, oxydation, oméga-3 index.
+
+Vos patients vous interrogent souvent sur les oméga-3 ? Je vous envoie volontiers les pages de synthèse."""
+N2 = """Un mot sur ce que je fais à côté du livre, {Prénom}.
+
+Je travaille avec Eqology, une marque norvégienne d’oméga-3 que l’on ne trouve qu’auprès de distributeurs indépendants, parce que les oméga-3 demandent à être expliqués.
+
+Si la démarche vous intéresse, je vous présente la gamme et la collaboration en 20 minutes, en visio ou par téléphone : {lien de rendez-vous}. Sans aucune obligation."""
+N3 = """Je ne vous relancerai plus, {Prénom}. Le livre est disponible sur Amazon.fr si le sujet vous intéresse un jour : {lien Amazon}. Belle journée à vous."""
+waalaxy = sec('02', 'Deux campagnes Waalaxy, deux publics, deux tons', table(
+    ['', '<b>Campagne 1 · Mon réseau</b>', '<b>Campagne 2 · Nouveaux professionnels de santé</b>'], [
+        ['Pour qui', 'Les naturopathes déjà en relation avec vous', 'De nouveaux professionnels de santé, hors de votre réseau : naturopathes, diététiciens-nutritionnistes, kinésithérapeutes, ostéopathes (2e niveau, France)'],
+        ['L’idée', 'Le livre en cadeau, contre leur avis de praticien. Eqology vient seulement après un vrai échange', 'Votre lettre aux praticiens, en trois messages : le livre, puis la collaboration, puis le rendez-vous de 20 minutes'],
+        ['Le ton', 'Une conversation entre gens qui se connaissent déjà', 'Celui d’un auteur qui présente son travail et propose une collaboration, en toute transparence'],
+        ['Dans Waalaxy', 'Campagne « messages seuls » : pas d’invitation', 'Campagne « invitation puis messages » : invitation sans mot, messages à l’acceptation'],
+        ['Séquence', 'Message 1 le jour J · relance à J+4 · dernier message à J+10', 'Message 1 à l’acceptation · Eqology à J+5 · dernier message à J+12'],
+        ['Volume', '15 messages par jour ouvré', '15 invitations par jour ouvré, soit les 300 par mois de Waalaxy Pro'],
+        ['Départ', 'Semaine 1', 'Semaine 2, une fois les premiers retours de la campagne 1 lus'],
+        ['Ce qu’on attend', 'Beaucoup de réponses, des rendez-vous plus lents', 'Moins de réponses, mais des rendez-vous plus directs'],
+    ], lire='les deux campagnes s’arrêtent dès que quelqu’un répond : vous prenez la main. Au bout d’un mois, on compare les rendez-vous obtenus et on met le budget de temps sur la meilleure.')
+    + table(['Réglage commun', 'Ce qu’on fait'], [
+        ['L’offre', 'Waalaxy <b>Pro</b> : 300 invitations par mois. 14 jours d’essai gratuit ; ensuite 19 € par mois en annuel, environ 39 € en mensuel (à confirmer à l’inscription)'],
         ['L’installation', 'Vous ajoutez l’extension Waalaxy à Chrome et la connectez à votre LinkedIn, vous-même : elle utilise votre session, nous ne voyons jamais votre mot de passe'],
-        ['La liste', 'Recherche LinkedIn « naturopathe », filtre « Relations : 1er niveau », puis le bouton Waalaxy « Importer » : la liste « Naturopathes · mon réseau »'],
-        ['La campagne', 'Une campagne <b>messages seuls</b> : vos contacts sont déjà en relation, Waalaxy saute l’invitation'],
-        ['La séquence', 'Message 1 le jour J ; message 2 à J+4 sans réponse ; message 3 à J+10 sans réponse, puis on s’arrête'],
-        ['Le rythme', '15 messages par jour ouvré, aux heures de bureau'],
-        ['Quand quelqu’un répond', 'Il sort de la campagne, et vous prenez la main : les pages du livre (B2), son avis (B3), puis la présentation (message ci-dessous)'],
-        ['Les nouveaux contacts', 'Plus tard, une campagne « invitation puis message » : invitation sans mot, message B1 à l’acceptation, 50 à 75 invitations par semaine au plus'],
-        ['À vérifier pendant l’essai', 'Que la campagne saute bien l’invitation pour vos relations, et qu’un contact qui répond sort bien de la séquence'],
-    ], lire='Waalaxy ne fait que les envois. Toute réponse se traite à la main, par vous : c’est ce qui rend la conversation vraie, et ce qui protège votre compte.')
-    + '<div class="grille g2" style="margin-top:14px">'
-    + msg('Message 1 · jour J', W1, 'Dans Waalaxy, remplacez {Prénom} par la variable « Prénom ».')
-    + msg('Message 2 · J+4 sans réponse', W2)
-    + msg('Message 3 · J+10 sans réponse, le dernier', W3, 'Ajoutez le lien Amazon du livre.')
-    + msg('La présentation · à la main, après deux ou trois échanges', WP, 'Reprise de votre lettre aux praticiens, raccourcie pour LinkedIn. Ajoutez votre lien de prise de rendez-vous.')
+        ['Les deux listes', 'Recherche « naturopathe » + « Relations : 1er niveau » → liste « Mon réseau ». Une recherche par métier (naturopathe, diététicien, kinésithérapeute, ostéopathe) + « 2e niveau » + France → liste « Nouveaux professionnels de santé »'],
+        ['Les doublons', 'Waalaxy ne met pas deux fois la même personne en campagne : quelqu’un de votre réseau ne reçoit jamais les deux séquences'],
+        ['À vérifier pendant l’essai', 'Que la campagne 1 saute bien l’invitation, et qu’un contact qui répond sort bien de sa séquence'],
+    ])
+    + '<h3 style="margin:22px 0 4px">Campagne 1 · Mon réseau</h3><div class="grille g2" style="margin-top:10px">'
+    + msg('C1 · message 1 · jour J', W1, 'Dans Waalaxy, remplacez {Prénom} par la variable « Prénom ».')
+    + msg('C1 · message 2 · J+4 sans réponse', W2)
+    + msg('C1 · message 3 · J+10, le dernier', W3, 'Ajoutez le lien Amazon du livre.')
+    + '</div><h3 style="margin:22px 0 4px">Campagne 2 · Nouveaux professionnels de santé</h3><div class="grille g2" style="margin-top:10px">'
+    + msg('C2 · invitation', 'Sans mot : un compte LinkedIn gratuit n’en permet que cinq par mois.')
+    + msg('C2 · message 1 · à l’acceptation', N1)
+    + msg('C2 · message 2 · J+5 sans réponse', N2, 'Votre paragraphe Eqology de la lettre, raccourci. Ajoutez votre lien de rendez-vous.')
+    + msg('C2 · message 3 · J+12, le dernier', N3)
+    + '</div><h3 style="margin:22px 0 4px">Quand quelqu’un répond, dans les deux campagnes</h3><div class="grille g2" style="margin-top:10px">'
+    + msg('À la main · la présentation, après deux ou trois échanges', WP, 'Reprise de votre lettre aux praticiens. Ajoutez votre lien de prise de rendez-vous.')
     + '</div>'
-    + '<div class="carte" style="margin-top:14px;padding:14px 16px"><span class="oeil">Votre lettre aux praticiens</span><p style="margin:6px 0 0">Elle est trop longue pour un message LinkedIn. On la garde telle quelle pour l’e-mail ou le courrier, à envoyer à ceux qui ont dit oui et vous ont donné leur adresse. Ses idées sont reprises ci-dessus : le livre d’abord, « sans surpromesse », puis Eqology « en toute transparence », puis l’échange de 20 minutes.</p></div>'
-    + suivi([['Réponses au message 1 ou 2', '3 sur 15 par jour', 'Raccourcir le message 1 à deux phrases'],
-             ['« Oui » à l’offre des pages', '2 par jour', 'Proposer d’abord l’avis, puis les pages'],
-             ['Échanges de 20 minutes obtenus', '2 par semaine', 'Envoyer la présentation dès le deuxième échange']]))
+    + '<div class="carte" style="margin-top:14px;padding:14px 16px"><span class="oeil">Votre lettre aux praticiens</span><p style="margin:6px 0 0">Trop longue pour LinkedIn, elle sert de mail à ceux qui ont dit oui et vous ont donné leur adresse. Les deux campagnes en reprennent les idées : le livre d’abord, « sans surpromesse », puis Eqology « en toute transparence », puis l’échange de 20 minutes.</p></div>'
+    + suivi([['Réponses, campagne 1', '3 sur 15 messages', 'Raccourcir le message 1 à deux phrases'],
+             ['Invitations acceptées, campagne 2', '4 sur 15', 'Compléter le profil : titre d’auteur, bannière du livre'],
+             ['Rendez-vous de 20 minutes', '2 par semaine au total', 'Mettre le temps sur la campagne qui en donne le plus']]))
 
 # ═════════════ 03 · APPROCHE A
 # Damien, 04/12 : « s'il va contacter des gens qu'il a déjà ajoutés, faut le mettre en accroche »
@@ -294,9 +319,9 @@ regles_contenu = sec('08', 'Ce qu’on dit, ce qu’on ne dit pas', table(['Touj
 # ═════════════ 08 · LE CALENDRIER
 cal = sec('09', 'Le premier mois, semaine par semaine', table(['Semaine', 'Ce que vous faites', 'Combien', 'Ce qu’on regarde le vendredi'], [
     ['S1 · 7/12', 'Profil vérifié (titre, bannière, résumé) ; essai Waalaxy ouvert ; liste « Naturopathes · mon réseau » importée ; campagne lancée', '15 messages par jour ouvré, envoyés par Waalaxy', 'Les « oui » à l’offre des pages'],
-    ['S2 · 14/12', 'Envoi des pages (B2) à ceux qui ont dit oui ; premier post (approche C)', 'Relances par Waalaxy, 1 post', 'Avis reçus sur les pages'],
+    ['S2 · 14/12', 'Lancement de la campagne 2 (nouveaux professionnels de santé) ; envoi des pages (B2) à ceux qui ont dit oui ; premier post (approche C)', '15 invitations par jour, 1 post', 'Invitations acceptées, avis reçus sur les pages'],
     ['S3 · 21/12', 'Les premières présentations (A3) ; semaine de Noël, rythme réduit', 'Présentations, 1 post', 'Présentations faites, échanges obtenus'],
-    ['S4 · 28/12', 'Bilan du mois avec nous ; Waalaxy gardé ou non (l’essai finit vers le 21/12) ; si votre réseau est épuisé, campagne d’invitations (B1)', '50 invitations, 1 post', 'Ce qui a donné des rendez-vous'],
+    ['S4 · 28/12', 'Bilan du mois avec nous ; Waalaxy gardé ou non (l’essai finit vers le 21/12) ; on compare les deux campagnes', 'Les deux campagnes, 1 post', 'Ce qui a donné des rendez-vous'],
 ], lire='le mois de décembre est court à cause des fêtes. Le vrai rythme de croisière commence le 4 janvier.'))
 
 # ═════════════ 09 · CE DONT NOUS AVONS BESOIN
@@ -310,11 +335,11 @@ besoin = sec('10', 'Ce dont nous avons besoin de vous', table(['Quoi', 'Pourquoi
 ], lire='nous préparons le reste : les messages à copier, les posts du mois et un tableau de suivi simple.'))
 
 ORDRE = ['verdict', 'waalaxy', 'regles', 'a', 'b', 'c', 'd', 'dire', 'cal', 'besoin']
-LIB = {'verdict': 'Vue d’ensemble', 'waalaxy': 'Le plan Waalaxy', 'regles': 'Les règles de LinkedIn', 'a': 'A · La conversation', 'b': 'B · Le livre en cadeau',
+LIB = {'verdict': 'Vue d’ensemble', 'waalaxy': 'Les deux campagnes', 'regles': 'Les règles de LinkedIn', 'a': 'A · La conversation', 'b': 'B · Le livre en cadeau',
        'c': 'C · Publier, puis écrire', 'd': 'D · La publicité', 'dire': 'Ce qu’on dit', 'cal': 'Le premier mois', 'besoin': 'Ce dont nous avons besoin'}
 PANELS = {'verdict': verdict, 'waalaxy': waalaxy, 'regles': regles, 'a': appA, 'b': appB, 'c': appC, 'd': appD, 'dire': regles_contenu, 'cal': cal, 'besoin': besoin}
 BREF = {
-    'waalaxy': ['Waalaxy envoie le premier message et deux relances, quinze par jour.', 'Il s’arrête dès que quelqu’un répond.', 'Vous répondez à la main : les pages du livre, puis la présentation.', 'Waalaxy Pro : 14 jours offerts, puis 19 à 39 € par mois.'],
+    'waalaxy': ['Campagne 1 : votre réseau, le livre en cadeau, quinze messages par jour.', 'Campagne 2 : de nouveaux professionnels de santé, votre lettre en trois messages, quinze invitations par jour.', 'Les deux s’arrêtent dès que quelqu’un répond : vous prenez la main.', 'Au bout d’un mois, on garde la meilleure.'],
     'regles': ['Waalaxy envoie, à petits volumes et aux heures de bureau.', 'Votre réseau actuel : aucune invitation, on écrit directement.', 'Nouveaux contacts : dix à quinze invitations par jour ouvré, sans mot.'],
     'a': ['Une question sur leur pratique, jamais une offre.', 'La présentation après deux ou trois échanges.', 'Deux relances au plus, puis on s’arrête.'],
     'b': ['Votre réseau actuel : le message B0, qui part de votre relation.', 'Vous offrez les pages de synthèse du livre.', 'Vous demandez leur avis pour la prochaine édition.', 'Eqology vient une semaine plus tard.'],
@@ -349,11 +374,12 @@ table{{border-collapse:collapse;width:100%;font-size:14px}}td,th{{text-align:lef
 .msg__note{{margin:8px 2px 0;font-size:12.5px;color:var(--encre-3)}}
 p,li,td,button,.bouton,.verdict,.chapo,.aide,.sous{{font-family:"Albert Sans",system-ui,sans-serif}}
 @media(max-width:900px){{.lat__logo img{{max-width:110px}}.conseil{{display:none}}}}
+@media(max-width:640px){{.carte.defile table,.carte.defile tbody,.carte.defile tr,.carte.defile td{{display:block;width:auto}}.carte.defile tr:first-child{{display:none}}.carte.defile tr{{padding:10px 0;border-bottom:1px solid var(--trait)}}.carte.defile td{{border:0;padding:3px 4px}}.carte.defile td:first-child{{font-weight:500}}.carte.defile td:not(:first-child)[data-l]:not([data-l=""])::before{{content:attr(data-l);display:block;font:11px/1.4 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--encre-3);margin-top:4px}}}}
 .logo-print{{display:none}}@media print{{.logo-print{{display:block;margin:0 0 18px}}aside.lat,.suivant,.msg__copier{{display:none!important}}.coq{{display:block}}[role=tabpanel]{{display:block!important;break-before:page}}[role=tabpanel]:first-of-type{{break-before:auto}}main.contenu .enveloppe{{max-width:none;padding:0 28px}}}}'''
 
 nav = ''.join(f'<button class="onglet" role="tab" aria-selected="{"true" if i == 0 else "false"}" data-o="{o}"><span class="k">{i + 1:02d}</span><span>{esc(LIB[o])}</span><span class="vu" data-vu="{o}"></span></button>' for i, o in enumerate(ORDRE))
 aside = f'''<div class="coq"><aside class="lat"><div class="lat__tete"><span class="lat__logo"><img src="data:image/png;base64,{LOGO}" alt="Eqology" width="140" height="41"></span><div class="lat__client" style="margin-top:14px">Yves Coignard</div><div class="lat__sous">Prospection LinkedIn · décembre 2026</div></div>
-<div class="conseil"><span class="oeil">Notre conseil</span><b>Votre réseau d’abord, avec Waalaxy : le livre, puis la présentation</b></div>
+<div class="conseil"><span class="oeil">Notre conseil</span><b>Deux campagnes Waalaxy : votre réseau avec le livre, de nouveaux professionnels de santé avec votre lettre</b></div>
 <nav class="nav" role="tablist" aria-label="Sections du document">{nav}</nav>
 <div class="lat__pied">Règles LinkedIn relevées le 04/12/2026<br>YAC · distributeur indépendant Eqology</div></aside>
 <main class="contenu"><div class="enveloppe">
