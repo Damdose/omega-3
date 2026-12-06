@@ -854,5 +854,28 @@
     "À reprendre"
    ]
   ]
+ },
+ {
+  "id": "linkedin-waalaxy-06-12",
+  "e": "📝",
+  "court": "LinkedIn avec Waalaxy",
+  "date": "06/12/2026",
+  "titre": "Waalaxy envoie les messages, Yves répond ; messages repris de sa lettre",
+  "demande": "il m'a envoyé des truc sur linkedin pasr mail yves vas voir ce qu'il m'a envoyé et ajuste la straté linekdin avec comme plan prendre waalaxy",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Nouvel onglet « Le plan Waalaxy » : offre Pro, installation, liste, séquence J, J+4, J+10",
+   "Messages repris de la lettre d'Yves du 04/12 : titre exact du livre, Pur Arctic Oil, échange de 20 minutes",
+   "Règles, calendrier et besoins mis à jour pour Waalaxy"
+  ],
+  "statut": "valider",
+  "commit": "0ef8218",
+  "commits": [
+   "0ef8218"
+  ],
+  "liens": []
  }
 ]
