@@ -1,0 +1,9 @@
+@font-face{font-family:Albert;src:url(file:///Users/damientamazout/worktrees/omega-3-site-v2/assets/fonts/albertsans.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:Plex;src:url(file:///Users/damientamazout/worktrees/omega-3-site-v2/assets/fonts/ibmplexmono-400.woff2) format('woff2');font-weight:400}
+*{margin:0;box-sizing:border-box}html,body{width:1584px;height:396px;overflow:hidden}
+body{font-family:Albert,sans-serif;position:relative}
+.oeil{font-family:Plex,monospace;font-size:17px;letter-spacing:.14em;text-transform:uppercase}
+h1{font-weight:300;font-size:64px;line-height:1.02;letter-spacing:-.025em}
+.sous{font-size:22px;font-weight:400;margin-top:16px}
+.cover{position:absolute;right:120px;top:38px;height:320px;border-radius:4px;box-shadow:0 24px 50px -18px rgba(0,0,0,.6)}
+.txt{position:absolute;left:560px;top:84px;width:640px}

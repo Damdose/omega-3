@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "prix-abonnement",
+  "e": "🏷️",
+  "court": "Prix en abonnement",
+  "date": "02/12/2026",
+  "titre": "Les prix du site sont ceux de l'abonnement, comme dans la liste d'Yves",
+  "demande": "les prix sont pas les bons mets partout les memes",
+  "clients": [
+   "Yves Coignard"
+  ],
+  "onglets": [
+   "Boutique",
+   "Fiches produit",
+   "Accueil",
+   "Le test"
+  ],
+  "change": [
+   "Liste d'Yves du 02/12 appliquée : Pure Arctic Oil 41 €, Natural 43 €, Gold et Heart & Energy 65 €, Vegan 66 €, test oméga-3 45 €",
+   "Vitamines : K2 + D3 28 €, gouttes 32 €, Gold 36 €, test K2D3 115 €, Nordic Energy Booster 38 €, Shake 35 €",
+   "Mention « en abonnement » sur la fiche produit et en bas de la boutique",
+   "Accueil et page du test : le 88 € écrit en dur remplacé",
+   "Les 3 produits de collagène de sa liste ajoutés au rayon Beauté : Marine Collagen Premium+ 55 €, Collagen Booster 51 €, Anti Age Collagen Premium 40 €"
+  ],
+  "statut": "en_ligne",
+  "commit": "c13b5af",
+  "commits": [
+   "fc22f75",
+   "c13b5af"
+  ],
+  "liens": [
+   [
+    "Boutique en ligne",
+    "https://eqology-france.vercel.app/boutique.html"
+   ],
+   [
+    "Fiche Pure Arctic Oil",
+    "https://eqology-france.vercel.app/produit.html?p=pure-arctic-oil"
+   ]
+  ]
+ },
+ {
+  "id": "linkedin-slogan-parrain",
+  "e": "💼",
+  "court": "Slogan et parrain",
+  "date": "02/12/2026",
+  "titre": "Bannière et PDF LinkedIn avec les mots d'Yves",
+  "demande": "Pour la bannière il faut changer le slogan · Mesuré et accompagné par un conseiller… etc · Dans ma présentation LinkedIn il faut changer : Un parrain disponible tout le long de votre parcours et vous accompagne dans votre réussite. (Après votre formation)",
+  "clients": [
+   "Yves Coignard"
+  ],
+  "onglets": [
+   "LinkedIn"
+  ],
+  "change": [
+   "Bannière : « Les oméga-3, mesurés et accompagnés par un conseiller. »",
+   "Bannière : « un parrain disponible tout au long de votre parcours, qui vous accompagne dans votre réussite »",
+   "PDF LinkedIn, page 1 et page Devenir partenaire : la même phrase, avec « après votre formation »"
+  ],
+  "statut": "valider",
+  "commit": "3d4aad7",
+  "commits": [
+   "3d4aad7"
+  ],
+  "liens": [
+   [
+    "Bannière (Téléchargements)",
+    "Bannière LinkedIn Yves.png"
+   ],
+   [
+    "PDF (Téléchargements)",
+    "Réseau Linkedin 6 - YAC.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "parrain-carte-gras",
+  "e": "🤝",
+  "court": "Parrain et gras",
+  "date": "02/12/2026",
+  "titre": "Parrain « tout au long de votre parcours » sur tout le site, plus de « commission » ; « ne cite aucun produit » sans gras dans le PDF",
+  "demande": "Ça n'a été changé Damien / Sur la page d'accueil il faudrait retirer le caractère gras de « ne cite aucun produit » merci Damien / TU AS BIEN MODIFI2 PARTOUT",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Carte « Un parrain disponible » : « Un parrain qui vous accompagne tout au long de votre parcours et répond à vos questions par téléphone. »",
+   "Étape 4 « Comment démarrer » : « …et un parrain qui vous accompagne tout au long de votre parcours. »",
+   "PDF LinkedIn, page 1 : « ne cite aucun produit » en texte normal, PDF refait dans les Téléchargements",
+   "En ligne et vérifié sur eqology-france.vercel.app (390 et 1440 px)",
+   "Page partenaire : carte « Un parrain disponible », étape 4, « Accompagné par un parrain », pastille pro « Un parrain tout au long de votre parcours »",
+   "Conditions (les deux sites) : « rétribution de suivi » au lieu de « commission »",
+   "À propos : « distributeur indépendant Eqology » au lieu de « Distributeur officiel » ; webinaire : parrain et rétribution de suivi",
+   "PDF LinkedIn, page 1 : « ne cite aucun produit » en texte normal",
+   "En ligne et vérifié : eqology-france et eqology-omega3, QR code toujours redirigé"
+  ],
+  "statut": "en_ligne",
+  "commit": "7bbc87b",
+  "commits": [
+   "ef2021f",
+   "7bbc87b"
+  ],
+  "liens": []
+ },
+ {
+  "id": "plan-leads-pros",
+  "e": "📝",
+  "court": "Plan Meta praticiens",
+  "date": "02/12/2026",
+  "titre": "Un plan de lancement Meta pour obtenir des demandes de professionnels de santé",
+  "demande": "avec les skillsmeta les plus adaptés vas faire un pla stp · il faut que ça marche pas le droit à l'erreur · il faut des leads de pro de la santé",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Chaque maillon repassé avec les skills Meta : mesure, conformité, page d'arrivée, budget.",
+   "Trois corrections à faire sur le site : la question du métier, l'événement réservé aux praticiens, les titres alignés sur les pubs.",
+   "Quatre contrôles à faire dans le compte Meta avant de monter la campagne, chacun avec sa parade.",
+   "Un calendrier de 14 jours, 420 € au plus, avec les règles d'arrêt écrites d'avance.",
+   "Ajout du 02/12 : visuels fixes la première semaine, vidéos la deuxième ; visuels verticaux à recomposer dans les zones sûres."
+  ],
+  "statut": "valider",
+  "commit": "d4686f5",
+  "commits": [
+   "8c35426",
+   "d4686f5"
+  ],
+  "liens": []
+ },
+ {
+  "id": "coordonnees-yves-03-12",
+  "e": "✉️",
+  "court": "Nouvelle adresse, portable retiré",
+  "date": "03/12/2026",
+  "titre": "Le site, l'ancien site et le PDF LinkedIn affichent coignard.eqology@gmail.com et plus aucun numéro de portable",
+  "demande": "fais mle smodifs sur le site et partotu et push et déploie",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Site V2",
+   "Ancien site",
+   "PDF LinkedIn"
+  ],
+  "change": [
+   "Demande d'Yves (WhatsApp, 03/12) : « Mettre plutôt l'adresse @ : coignard.eqology@gmail.com Et supprimer le numéro de téléphone portable. » Tickets T-200 et T-201.",
+   "Site V2 : l'adresse change sur l'accueil, la page partenaire, le contact, les mentions légales et la confidentialité ; une réponse à un mail du site arrive désormais à cette adresse.",
+   "Site V2 : le portable disparaît du bandeau du haut, du menu, des cartes « conseiller », de la page contact, du bouton « Ou appeler » et des messages d'erreur, qui renvoient vers l'adresse.",
+   "PDF LinkedIn : « Scannez le QR code ou écrivez-moi », avec l'adresse à la place du numéro (fichier « Yves - Présentation LinkedIn 03-12.pdf » dans Téléchargements).",
+   "Ancien site (eqology-omega3) : même adresse, portable retiré de la page contact.",
+   "Au passage : les notes internes du projet (passation, retours, carnet) étaient lisibles en ligne sur l'ancien site, et RETOURS.md sur le site V2 ; elles sont exclues de la mise en ligne."
+  ],
+  "statut": "en_ligne",
+  "commit": "63b7290",
+  "commits": [
+   "2d520cb",
+   "63b7290"
+  ],
+  "liens": [
+   [
+    "Page contact en ligne",
+    "https://eqology-france.vercel.app/contact.html"
+   ],
+   [
+    "Page partenaire (praticiens)",
+    "https://eqology-france.vercel.app/partenaire.html?cible=pro"
+   ],
+   [
+    "Ancien site, page contact",
+    "https://eqology-omega3.vercel.app/contact.html"
+   ]
+  ]
+ },
+ {
+  "id": "cartes-lisibles-03-12",
+  "e": "👁️",
+  "court": "Texte caché réapparu",
+  "date": "03/12/2026",
+  "titre": "Les cartes sombres de cinq pages montrent de nouveau tout leur texte",
+  "demande": "oui",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Site V2"
+  ],
+  "change": [
+   "Question posée : « je corrige aussi la carte illisible de la page contact et je la mets en ligne, oui ou non ? » Réponse : oui.",
+   "La cause touchait cinq pages : en mode clair, ces cartes passent en sombre, mais une partie de leur texte restait sombre, donc invisible.",
+   "Réapparaissent : le suivi des commandes (contact), « Dossier · référence complète » et le bouton « Ouvrir le dossier » (blog), « Envie de découvrir les produits ? » (merci), le paragraphe pour les praticiens (le test), les quatre allégations Cœur, Cerveau, Vision, Triglycérides (science).",
+   "Contraste mesuré dans le navigateur sur les six pages qui utilisent ces cartes : tout est lisible, en ligne comme en local."
+  ],
+  "statut": "en_ligne",
+  "commit": "75b010a",
+  "commits": [
+   "75b010a"
+  ],
+  "liens": [
+   [
+    "Contact",
+    "https://eqology-france.vercel.app/contact.html"
+   ],
+   [
+    "Science des oméga-3",
+    "https://eqology-france.vercel.app/science-omega3.html"
+   ],
+   [
+    "Le test",
+    "https://eqology-france.vercel.app/le-test.html"
+   ]
+  ]
+ },
+ {
+  "id": "creas-lot1-03-12",
+  "e": "🎬",
+  "court": "Créas Meta, lot 1",
+  "date": "03/12/2026",
+  "titre": "Lot 1 écarté : la pub doit parler de devenir business partner, pas du test",
+  "demande": "aussi avec les meilleurs slkills de créaiton de sréas statituques et vidéo ppiur coamâpgen meta tu bva regarder la strat meta et lancer la généraiton d'un premier lo  de créa pour atteindre nos objectfi s",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Fait avec les skills claude-ads (créas, génération d'images, photos produit), banana (règles de génération), impeccable (charte et contrôles) ; images générées sur kie.ai à partir des vraies photos du flacon et du test, 16 crédits.",
+   "Variante « Photo » pour A1 et A2 : une scène de cabinet, les vrais produits, le titre de la pub et une phrase ; aucun visage.",
+   "Variante « Charte » : les visuels du 26/11, avec les formats verticaux recalés pour que rien d'écrit ne tombe sous l'interface des Stories et des Reels.",
+   "Deux vidéos verticales de 9 s pour la semaine 2, lisibles sans le son : le titre, trois étapes, puis le kit remboursé et le rappel sous 48 h.",
+   "Textes des pubs inchangés (annonces.md) ; ni rétribution de suivi ni parrain sur les visuels."
+  ],
+  "statut": "abandonne",
+  "commit": "1446717",
+  "commits": [
+   "1446717"
+  ],
+  "liens": [
+   [
+    "Page de choix (en local)",
+    "http://localhost:8140/pubs/lot1/"
+   ]
+  ],
+  "choix": "Quelle variante part en semaine 1 ?",
+  "options": [
+   [
+    "photo",
+    "Photo pour A1 et A2"
+   ],
+   [
+    "charte",
+    "Charte pour A1 et A2"
+   ],
+   [
+    "mix",
+    "Une de chaque (test A/B)"
+   ]
+  ]
+ },
+ {
+  "id": "creas-lot2-03-12",
+  "e": "🤝",
+  "court": "Créas Meta, lot 2",
+  "date": "03/12/2026",
+  "titre": "Lot 2 écarté : pas assez explicite pour un praticien qui ne connaît pas Eqology",
+  "demande": "NON MAIS LA PBU DOIT ETRE SUR DEVenie busines spartner · gaind e revenue · pour les prodesiosnnel dde sénté on avait fait un plan va le charcher · et relance un lot",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Repris du plan Meta du 25/11 (mission/plan-meta.html) : la campagne « Complément de revenu » et ses messages, appliqués aux praticiens de santé.",
+   "P1 « Devenez business partner Eqology » : le principe en trois temps, vous recommandez, vos patients commandent avec votre lien, Eqology encaisse et livre.",
+   "P2 « Un complément de revenu, sans rien vendre au cabinet » : nouvelle scène de cabinet générée (8 crédits kie.ai).",
+   "Chaque pub en variante Charte et Photo, en 4:5 et 9:16, plus une vidéo de 9 s ; aucun montant, mention « Aucun revenu n'est garanti », exigée par Meta pour les offres de revenu.",
+   "Textes Meta proposés dans annonces.md (partie Lot 2), à valider ; ni rétribution de suivi ni parrain."
+  ],
+  "statut": "abandonne",
+  "commit": "6b98d3f",
+  "commits": [
+   "6b98d3f"
+  ],
+  "liens": [
+   [
+    "Page de choix (en local)",
+    "http://localhost:8140/pubs/lot2/"
+   ]
+  ],
+  "choix": "Quelle variante lance-t-on ?",
+  "options": [
+   [
+    "photo",
+    "Photo pour P1 et P2"
+   ],
+   [
+    "charte",
+    "Charte pour P1 et P2"
+   ],
+   [
+    "mix",
+    "Une de chaque (test A/B)"
+   ]
+  ]
+ },
+ {
+  "id": "creas-lot3-03-12",
+  "e": "🎯",
+  "court": "Créas Meta, lot 3",
+  "date": "03/12/2026",
+  "titre": "Lot 3 écarté : trop de texte sur l'image",
+  "demande": "non mais réfléchis bien faut que ce soit explicite pour quelque qui est sur une pub un prodfeioosnle de santé · qui ne conenai tpas eoqology · utilise le sbons mots · tu es nul refais un plan et relance · on doit comprendre lfaicleme,t al propsoition",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Plan du message refait (format Explication) : le lecteur, la proposition en une phrase, les bons mots, l'ordre de lecture, les deux pubs.",
+   "Ordre de lecture : les métiers nommés (naturopathes, diététiciens, kinés, ostéopathes), le gain (une commission à chaque commande), le fonctionnement (votre lien, Eqology encaisse et livre), puis « Devenez business partner Eqology » et le rappel.",
+   "Eqology toujours présentée : marque norvégienne d'oméga-3 et de test sanguin à domicile.",
+   "Pub 1 « Vous recommandez des oméga-3 ? Touchez une commission à chaque commande. » ; Pub 2 « Un complément de revenu, sans rien vendre au cabinet. » ; variantes Charte et Photo, fil et story, une vidéo chacune.",
+   "Textes Meta dans annonces.md (Lot 3), avec « un abonnement et un kit de 99 € remboursé » et la mention « Aucun revenu n'est garanti »."
+  ],
+  "statut": "abandonne",
+  "commit": "47d1764",
+  "commits": [
+   "47d1764"
+  ],
+  "liens": [
+   [
+    "Page de choix (en local)",
+    "http://localhost:8140/pubs/lot3/"
+   ],
+   [
+    "Plan du message (en local)",
+    "http://localhost:8140/mission/plan-message-pros.html"
+   ]
+  ],
+  "choix": "Quelle variante lance-t-on ?",
+  "options": [
+   [
+    "photo",
+    "Photo pour les deux"
+   ],
+   [
+    "charte",
+    "Charte pour les deux"
+   ],
+   [
+    "mix",
+    "Une de chaque (test A/B)"
+   ]
+  ]
+ },
+ {
+  "id": "creas-lot4-03-12",
+  "e": "✂️",
+  "court": "Créas Meta, lot 4",
+  "date": "03/12/2026",
+  "titre": "Lot 4 écarté : pas d'image d'Yves, on repart de zéro",
+  "demande": "il y a torp de texte vas cherche r des bosn skill deisgn stp ou des pubs dnasa le style qui marchent deja stp pour ti'nspirer · développe le skill stp pour aller chercher cdesa ds concurrents et dnas le meme styke · et repérér des ads qui marchent déjà via tout le savoir deu skill",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Skill scraper-pubs-meta développé (il n'était qu'une fiche) : il relève la bibliothèque publique de Meta par mot-clé ou par concurrent, mesure la durée de diffusion de chaque pub, la capture et sort une galerie triée (commit CRM bcc8a07b).",
+   "Premier relevé : 8 recherches, 183 pubs, 70 annonceurs (distributeurs Eqology et Zinzino, pubs pour coachs et thérapeutes, en FR, NL, DE, EN).",
+   "Ce qui dure : les pubs pour thérapeutes qui tournent depuis 189 à 254 jours s'ouvrent sur « Vous êtes coach ou thérapeute ? » et gardent un visuel presque sans texte. Les distributeurs Eqology aux visuels chargés coupent leurs pubs en 6 à 24 jours.",
+   "Lot 4 : « Praticien de santé ? Recommandez des oméga-3. Touchez une commission. » avec Yves (variante Visage), ou « Naturopathe, kiné, diététicien ? » avec les produits (variante Produit) ; tout le détail dans le texte (annonces.md, Lot 4)."
+  ],
+  "statut": "abandonne",
+  "commit": "998472c",
+  "commits": [
+   "998472c"
+  ],
+  "liens": [
+   [
+    "Page de choix (en local)",
+    "http://localhost:8140/pubs/lot4/"
+   ]
+  ],
+  "choix": "Quelle variante lance-t-on ?",
+  "options": [
+   [
+    "visage",
+    "Visage (Yves)"
+   ],
+   [
+    "produit",
+    "Produit"
+   ],
+   [
+    "les-deux",
+    "Les deux en test A/B"
+   ]
+  ]
+ },
+ {
+  "id": "creas-zero-03-12",
+  "e": "🧭",
+  "court": "Créas Meta, de zéro",
+  "date": "03/12/2026",
+  "titre": "Directions « métier » et « conversation » écartées : pas assez explicites ni désirables",
+  "demande": "non tout ets nulle frepart de zéro et pas d'image d'yves",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Aucun gabarit des lots 1 à 4 repris ; skills design-taste-frontend et impeccable chargés avant de dessiner.",
+   "A « Le métier » : « Naturopathe ? », « Diététicien ? », « Kiné ? », « Ostéopathe ? » en un mot géant, puis « Vos conseils en oméga-3 peuvent vous rapporter une commission. » ; une pub par métier ou un carrousel.",
+   "B « La conversation » : « Vous me conseillez quels oméga-3 ? » / « Faites d'abord ce test chez vous. Je vous envoie mon lien. » puis « Et à chaque commande, vous touchez une commission. »",
+   "Les vrais produits détourés (flacon et test), aucune personne, aucune image générée ; le détail reste dans le texte de la pub."
+  ],
+  "statut": "abandonne",
+  "commit": "ec82e68",
+  "commits": [
+   "ec82e68"
+  ],
+  "liens": [
+   [
+    "Page de choix (en local)",
+    "http://localhost:8140/pubs/zero/"
+   ]
+  ],
+  "choix": "Quelle direction ?",
+  "options": [
+   [
+    "metier",
+    "A · Le métier"
+   ],
+   [
+    "conversation",
+    "B · La conversation"
+   ]
+  ]
+ },
+ {
+  "id": "concepts-ads-03-12",
+  "e": "💡",
+  "court": "Six concepts d'ads",
+  "date": "03/12/2026",
+  "titre": "Six concepts tirés des pubs pour praticiens qui durent, à choisir avant de produire",
+  "demande": "ça doit etre explicite et donner envie l c'est àc tié de la plaque fas chercher des cocnepts d'ads stp",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Relevé de la bibliothèque Meta (skill scraper-pubs-meta) : 105 pubs qui vendent aux praticiens la recommandation de compléments ; les plus durables : PureBulk 437 j, Thorne 269 j, Optimal Health 115 j, Fullscript.",
+   "1 « Vous conseillez. Qui encaisse ? » (aujourd'hui 0 € pour vous, avec Eqology votre commission) · 2 « Vous conseillez déjà des oméga-3 ? Faites-en un revenu. » · 3 « Gagnez plus. Sans une consultation de plus. »",
+   "4 « Vos patients commandent. Vous êtes notifié. » (à vérifier : Eqology prévient-il le distributeur ?) · 5 « Un test avant. Un test après. » · 6 « Recherche : 5 praticiens » (nombre et région à valider par Yves)."
+  ],
+  "statut": "abandonne",
+  "commit": "b7a9657",
+  "commits": [
+   "b7a9657"
+  ],
+  "liens": [
+   [
+    "Les six concepts (en local)",
+    "http://localhost:8140/pubs/concepts/"
+   ]
+  ],
+  "choix": "Quels concepts produit-on ?",
+  "options": [
+   [
+    "1-2",
+    "Concepts 1 et 2"
+   ],
+   [
+    "1-2-3",
+    "Concepts 1, 2 et 3"
+   ],
+   [
+    "autre",
+    "Une autre combinaison (commentaire)"
+   ]
+  ]
+ },
+ {
+  "id": "concepts-premium-03-12",
+  "e": "📸",
+  "court": "Concepts en photo studio",
+  "date": "03/12/2026",
+  "titre": "Concepts « qui encaisse » et « faites-en un revenu » écartés : un praticien ne cliquerait pas",
+  "demande": "les image sosnt trop cheap par contre....",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Photos de studio générées à partir des vraies photos du flacon et du test (kie.ai, nano-banana-pro, 2K, 72 crédits) : étiquettes fidèles, vraie lumière.",
+   "Deux directions : nature morte nordique (pierre mouillée, brume, lumière froide) ou cabinet haut de gamme (noyer, lin, lumière chaude).",
+   "Concept 1 « Vous conseillez. Qui encaisse ? » avec sa comparaison en deux lignes ; concept 2 « Vous conseillez déjà des oméga-3 ? Faites-en un revenu. » ; fil et story, rien sous l'interface des Reels."
+  ],
+  "statut": "abandonne",
+  "commit": "fdc55bb",
+  "commits": [
+   "fdc55bb"
+  ],
+  "liens": [
+   [
+    "Page de choix (en local)",
+    "http://localhost:8140/pubs/premium/"
+   ]
+  ],
+  "choix": "Quelle direction artistique ?",
+  "options": [
+   [
+    "nordique",
+    "Nordique"
+   ],
+   [
+    "cabinet",
+    "Cabinet"
+   ]
+  ]
+ },
+ {
+  "id": "idees-pubs-03-12",
+  "e": "🧠",
+  "court": "Huit idées de pubs",
+  "date": "03/12/2026",
+  "titre": "Huit idées qui parlent d'abord du métier du praticien, à choisir avant tout visuel",
+  "demande": "je veux plus de propsoitons et je trouve que tes ads ont pa de sens si un profesisonnel de santé vous ça il va jamais cliquer · ça n'a pas de sens tu es nulle en créa j'ai l'impresison trouve un moyen de t'améliroer · là c'eets riicule · et pas besoin de decliner en plusieurs fromat on doit avoir les bonnes idées",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Méthode changée : skill copywriting (malaise, vision, chemin), recherche sur la parole des praticiens, pubs qui durent ; plus aucun visuel avant le choix des idées.",
+   "Constat sourcé : les produits font partie du revenu d'un naturopathe (L'Étudiant) ; son souci, ce sont les consultants qui ne reviennent pas (Legalstart).",
+   "Huit idées : le suivi, la preuve, le hasard, sans stock, kiné et ostéo, l'essai sur soi, la visio, le revenu ; chacune avec son accroche, sa première ligne et pourquoi un praticien clique.",
+   "À tester en premier : 1 « Vos consultants reviennent-ils après la première séance ? », 3 « Vos consultants achètent leurs oméga-3 au hasard ? », 8 « Vos conseils en oméga-3 peuvent devenir un revenu régulier. »"
+  ],
+  "statut": "choisir",
+  "commit": "8f18998",
+  "commits": [
+   "8f18998"
+  ],
+  "liens": [
+   [
+    "Les huit idées (en local)",
+    "http://localhost:8140/mission/idees-pubs-pros.html"
+   ]
+  ],
+  "choix": "On teste les idées 1, 3 et 8 ?",
+  "options": [
+   [
+    "oui",
+    "Oui, 1, 3 et 8"
+   ],
+   [
+    "autre",
+    "Une autre sélection (commentaire)"
+   ]
+  ]
+ },
+ {
+  "id": "planche-8-creas-03-12",
+  "e": "🗂️",
+  "court": "Planche des huit créas",
+  "date": "03/12/2026",
+  "titre": "Planche des huit créas, première version : hors de l'univers Eqology",
+  "demande": "refasi une palette avec 8 créas différents les gens ne connaissent pas faut parler à des professionnels on dotit fiar eun truc bien · j'ai ppeur que ça ne marche pas",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Une créa par idée du document des huit idées, chacune avec sa propre composition, en un seul format (fil 4:5).",
+   "Partout : le métier visé en premier, l'idée en titre, et un bandeau « Oméga-3 de Norvège · test sanguin à domicile » qui présente Eqology.",
+   "Cinq nouvelles photos de studio (le suivi, la preuve, le hasard, le cabinet d'ostéo, la visio), 90 crédits kie.ai ; aucune personne à l'image.",
+   "Contre la peur que ça ne marche pas : trois créas lancées ensemble, 10 € par jour chacune, jugées à 7 jours sur les praticiens rappelés par Yves ; on coupe le reste."
+  ],
+  "statut": "abandonne",
+  "commit": "2b6d036",
+  "commits": [
+   "2b6d036"
+  ],
+  "liens": [
+   [
+    "La planche (en local)",
+    "http://localhost:8140/pubs/planche/"
+   ]
+  ],
+  "choix": "Quelles créas lance-t-on en premier ?",
+  "options": [
+   [
+    "1-3-8",
+    "1, 3 et 8"
+   ],
+   [
+    "1-2-5",
+    "1, 2 et 5"
+   ],
+   [
+    "autre",
+    "Une autre sélection (commentaire)"
+   ]
+  ]
+ },
+ {
+  "id": "creas-univers-eqology-03-12",
+  "e": "🧊",
+  "court": "Créas dans l'univers Eqology",
+  "date": "03/12/2026",
+  "titre": "Écartées le 04/12 : « j'aime pas du tout ce que t'as fait »",
+  "demande": "plus dans l'univers d'eoqlogy · et parler de complément de revenur · viser aussi elsprofesisonnel se santé",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Pubs Meta"
+  ],
+  "change": [
+   "Codes relevés dans Chrome sur la page officielle « Devenir Business Partner » d'Eqology : Nunito Sans, EB Garamond italique, bleu roi #283996, encart glacier #F4FCFF, bouton carré au contour bleu.",
+   "Trois nouvelles photos claires et nordiques (roche et eau glacée, cabinet scandinave, bureau du suivi), kie.ai, 138 crédits.",
+   "Chaque créa : le métier visé (naturopathes, diététiciens, kinés, ostéopathes, professionnels de santé), l'idée, et « Devenez Business Partner : un complément de revenu pour votre cabinet. »"
+  ],
+  "statut": "abandonne",
+  "commit": "f8fe238",
+  "commits": [
+   "f8fe238"
+  ],
+  "liens": [
+   [
+    "Les huit créas (en local)",
+    "http://localhost:8140/pubs/eqology/"
+   ]
+  ],
+  "choix": "Quelles créas lance-t-on en premier ?",
+  "options": [
+   [
+    "1-3-8",
+    "1, 3 et 8"
+   ],
+   [
+    "2-4-8",
+    "2, 4 et 8"
+   ],
+   [
+    "autre",
+    "Une autre sélection (commentaire)"
+   ]
+  ]
+ },
+ {
+  "id": "creas-treg-04-12",
+  "e": "🖼️",
+  "court": "Créas GPT Image",
+  "date": "04/12/2026",
+  "titre": "Remplacée le 04/12 : « faudrait avec les polices du site », « plusieurs planches avec des IA différentes »",
+  "demande": "ytilise la pour regénéré les créatives spt",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Générateur : GPT Image 2.5 (haute qualité) via treg, 0,128 $ l'image",
+   "Référence : le vrai flacon Pure Arctic Oil, le vrai kit de test et le logo Eqology",
+   "Chaque créa : métier visé, Business Partner, complément de revenu, bouton « Être rappelé sous 48 h »",
+   "Coût total : 1,41 $ (11 images, dont 3 refaites pour un produit inventé ou un accent mal formé)"
+  ],
+  "statut": "abandonne",
+  "commit": "cd063ed",
+  "commits": [
+   "cd063ed"
+  ],
+  "liens": [],
+  "choix": "Lesquelles lance-t-on en premier ?",
+  "options": [
+   [
+    "1-3-8",
+    "1, 3 et 8"
+   ],
+   [
+    "2-5-7",
+    "2, 5 et 7"
+   ],
+   [
+    "autre",
+    "Autre choix"
+   ]
+  ]
+ },
+ {
+  "id": "creas-trois-ia-04-12",
+  "e": "🎨",
+  "court": "Trois IA, polices du site",
+  "date": "04/12/2026",
+  "titre": "Remplacée le 04/12 : « fallait prendre le branding du site »",
+  "demande": "c'est beaucoup mieux mais faudrai avec les polcies du site · fais plsueirus placnehs avec des ia différentes",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Planches : GPT Image 2.5 (OpenAI), Nano Banana Pro (Google), Seedream 4 (ByteDance)",
+   "Chaque IA fait la scène sans texte, à partir des vraies photos Eqology",
+   "Textes posés aux polices du site : Albert Sans fine pour les titres, IBM Plex Mono pour le métier",
+   "Coût : environ 2,4 $ sur treg et quelques crédits Kie"
+  ],
+  "statut": "abandonne",
+  "commit": "66366e2",
+  "commits": [
+   "66366e2"
+  ],
+  "liens": [],
+  "choix": "Quelle IA garde-t-on ?",
+  "options": [
+   [
+    "gpt",
+    "GPT Image 2.5"
+   ],
+   [
+    "nbp",
+    "Nano Banana Pro"
+   ],
+   [
+    "seedream",
+    "Seedream 4"
+   ]
+  ]
+ },
+ {
+  "id": "creas-site-04-12",
+  "e": "🧭",
+  "court": "Créas au style du site",
+  "date": "04/12/2026",
+  "titre": "Huit pubs pour les pros de santé, à l'habillage du site, chacune construite autrement",
+  "demande": "non mais falalit prendre le rbadnign du site poru les créas · et faire des pubs ien différnetes mais toujours assez clair poru la persone qui la lit · on vise des pros de santé · c'est meiux retravaille les stp pour pas d'images coupés stp · puis après animes les quand tu auras fini · et décline les formats",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Habillage du site : fond sable, carte nuit, mot en dégradé turquoise, pastille blanche, Albert Sans et IBM Plex Mono",
+   "Huit compositions : bandeau partenaire, formulaire « Vous êtes… », tuile produit, aujourd'hui / Business Partner, trois étapes, photo plein cadre, titre seul, tuile du test",
+   "Chaque pub nomme les pros de santé et dit Business Partner + complément de revenu",
+   "Aucune nouvelle génération d'image : scènes de la veille et vraies photos du site",
+   "Photos cadrées sur le produit, contrôle automatique : aucun produit coupé",
+   "Déclinées en 4:5 (fil d'actu) et 9:16 (stories, reels), textes dans les zones sûres de Meta",
+   "Versions animées de 7 s : entrées décalées, zoom lent, choix dans le formulaire, bouton qui appelle"
+  ],
+  "statut": "choisir",
+  "commit": "3c4385d",
+  "commits": [
+   "eac2c99",
+   "3c4385d"
+  ],
+  "liens": [],
+  "choix": "Lesquelles lance-t-on en premier ?",
+  "options": [
+   [
+    "1-2-7",
+    "1, 2 et 7"
+   ],
+   [
+    "3-4-6",
+    "3, 4 et 6"
+   ],
+   [
+    "autre",
+    "Autre choix"
+   ]
+  ]
+ },
+ {
+  "id": "cockpit-meta-eqology-04-12",
+  "e": "📊",
+  "court": "Cockpit Meta Eqology",
+  "date": "04/12/2026",
+  "titre": "Le cockpit Meta d'Yves ouvert (demandes de rappel), accès Meta à créer dans son portefeuille",
+  "demande": "j'aimerai lancer la camapgne avec 20€ par jour · comment faire pour que tu puisses le faire depuis ici via un cockpit meta ads uniquement pour Eqology · déjà construit le cockpit juste avec meta ads l'objectif est d'avoir des prospects qui remplissent le formulaire · il faut tout bien configurer",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Cockpit ouvert dans le produit Heyfuture : Meta seul, jugé au coût par demande de rappel (événement Lead du site)",
+   "Marque du site d'Yves, vocabulaire des demandes de rappel, cap proposé à 20 € par jour",
+   "Portefeuille Meta YAC relu : compte publicitaire et pixel présents, aucune application ni utilisateur système",
+   "Reste : créer l'application et l'utilisateur système réservés à Eqology, puis brancher le jeton"
+  ],
+  "statut": "valider",
+  "commit": "43c9b14",
+  "commits": [
+   "43c9b14"
+  ],
+  "liens": []
+ },
+ {
+  "id": "linkedin-strategie-04-12",
+  "e": "💼",
+  "court": "LinkedIn : son réseau",
+  "date": "04/12/2026",
+  "titre": "La campagne LinkedIn part du réseau actuel d'Yves, avec une accroche « déjà en relation »",
+  "demande": "pour les messages s'il va contacter des gens qu'il a déjà ajoutés faut le mettre en accroche · là c'est une campagne LinkedIn pour son réseau actuel de naturopathes",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [
+   "Document LinkedIn"
+  ],
+  "change": [
+   "Quatre approches : A la conversation d'abord (sa méthode), B le livre en cadeau (conseillée), C publier puis écrire, D la publicité LinkedIn sur le livre",
+   "Chaque approche : pour qui, pourquoi, la séquence jour par jour, les messages prêts à copier (bouton Copier), le suivi du vendredi",
+   "Les règles LinkedIn 2026 relevées et marquées vérifié / à vérifier (5 mots d'invitation par mois en gratuit, pas d'outil automatique, publicité réseau restreinte)",
+   "Les règles d'Yves appliquées : distributeur indépendant Eqology, mention sur le revenu, kit de 99 € remboursé, rétribution de suivi, aucun portable",
+   "Titre et conseil recentrés sur les naturopathes déjà en relation (recherche « naturopathe », filtre 1er niveau)",
+   "Deux nouveaux messages : A0 (question sur leur pratique) et B0 (les pages du livre), qui partent de la relation existante",
+   "Calendrier : semaines 1 et 2 sur le réseau, sans invitation ; nouveaux contacts seulement si le réseau est épuisé"
+  ],
+  "statut": "valider",
+  "commit": "1cc277e",
+  "commits": [
+   "5dda0a2",
+   "1cc277e"
+  ],
+  "liens": [
+   [
+    "Le document",
+    "https://pages.heyfuture.fr/omega-3/linkedin/"
+   ]
+  ],
+  "choix": "Je l'envoie à Yves tel quel ?",
+  "options": [
+   [
+    "envoyer",
+    "Oui, je l'envoie"
+   ],
+   [
+    "reprendre",
+    "À reprendre"
+   ]
+  ]
+ },
+ {
+  "id": "linkedin-waalaxy-06-12",
+  "e": "📝",
+  "court": "LinkedIn avec Waalaxy",
+  "date": "06/12/2026",
+  "titre": "Waalaxy envoie les messages, Yves répond ; messages repris de sa lettre",
+  "demande": "il m'a envoyé des truc sur linkedin pasr mail yves vas voir ce qu'il m'a envoyé et ajuste la straté linekdin avec comme plan prendre waalaxy",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Nouvel onglet « Le plan Waalaxy » : offre Pro, installation, liste, séquence J, J+4, J+10",
+   "Messages repris de la lettre d'Yves du 04/12 : titre exact du livre, Pur Arctic Oil, échange de 20 minutes",
+   "Règles, calendrier et besoins mis à jour pour Waalaxy"
+  ],
+  "statut": "valider",
+  "commit": "0ef8218",
+  "commits": [
+   "0ef8218"
+  ],
+  "liens": []
+ },
+ {
+  "id": "linkedin-deux-campagnes-06-12",
+  "e": "📝",
+  "court": "Deux campagnes LinkedIn",
+  "date": "06/12/2026",
+  "titre": "Campagne 1 : son réseau, le livre en cadeau · campagne 2 : nouveaux professionnels de santé, sa lettre en 3 messages",
+  "demande": "à mpartid e ces message sfaudrait créer une strat pour fair ed ela prospectioin deux campagne sdifférnetes · une sur son réseau et une pour ajouter des nouevaux profesisonnels de santé",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Onglet « Les deux campagnes » : tableau côte à côte (public, idée, ton, séquence, volume, départ)",
+   "Campagne 2 : naturopathes, diététiciens, kinés, ostéopathes hors réseau ; invitation sans mot puis 3 messages tirés de sa lettre",
+   "Tableaux empilés sur téléphone dans tout le doc"
+  ],
+  "statut": "valider",
+  "commit": "ab448f1",
+  "commits": [
+   "ab448f1"
+  ],
+  "liens": []
+ },
+ {
+  "id": "linkedin-simplifie-06-12",
+  "e": "📝",
+  "court": "Doc LinkedIn simplifié",
+  "date": "06/12/2026",
+  "titre": "5 onglets au lieu de 10, charte Heyfuture aux couleurs d'Eqology",
+  "demande": "simplifie toun doc gard 'lessentiek stp · et brandte le à partir de la charte heyfuture adapté aux couleurs du clients",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Retirés : les approches A à D, la pub LinkedIn, les posts, les règles en détail",
+   "Gardés : vue d'ensemble, une campagne par onglet, quand quelqu'un répond, pour démarrer",
+   "Polices et pièces Heyfuture (Sora, Plus Jakarta Sans), couleurs et logo d'Eqology"
+  ],
+  "statut": "valider",
+  "commit": "a7b8987",
+  "commits": [
+   "a7b8987"
+  ],
+  "liens": []
+ },
+ {
+  "id": "linkedin-profil-800-07-12",
+  "e": "📝",
+  "court": "Profil LinkedIn d'abord",
+  "date": "07/12/2026",
+  "titre": "Un onglet « Votre profil d'abord » : constat, textes prêts à coller, deux bannières ; campagnes recadrées",
+  "demande": "Comme je t'ai dit, il y a une campagne qui doit être destinée aux personnes qu'il a déjà ajoutées récemment sur les derniers mois. Il y a une campagne qui va tourner principalement sur les nouvelles personnes qu'il n'a pas encore ajoutées, d'où l'intérêt de prendre l'abonnement Waalaxy (je pense 90 € par mois) pour permettre de pouvoir ajouter facilement 800 personnes. Il va falloir aussi faire un check sur son profil pour voir s'il est au niveau et ce qu'on va devoir préparer pour qu'il attise vraiment la confiance. Sachant que c'est un mec qui a fait de belles choses dans sa vie, mais qui n'a pas alimenté son projet LinkedIn, il ne faut pas passer pour un scam. Il va falloir être très bon sur la partie présentation.",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Campagne 1 : les relations des six derniers mois, tirées de l'export LinkedIn",
+   "Campagne 2 : Waalaxy Advanced, 20 puis 40 invitations par jour, environ 800 par mois",
+   "Profil : 8 points notés, titre, Infos, expérience, Sélection et deux posts prêts à coller",
+   "Deux bannières aux couleurs du site d'Yves, A nuit ou B sable",
+   "« J'ai participé à » le livre, tant que son rôle n'est pas confirmé"
+  ],
+  "statut": "valider",
+  "commit": "7be86a3",
+  "commits": [
+   "7be86a3"
+  ],
+  "liens": [
+   [
+    "Le profil dans le doc",
+    "https://pages.heyfuture.fr/omega-3/linkedin/#profil"
+   ]
+  ],
+  "choix": "Quelle bannière pour Yves ?",
+  "options": [
+   [
+    "a",
+    "A · nuit"
+   ],
+   [
+    "b",
+    "B · sable"
+   ]
+  ]
+ },
+ {
+  "id": "linkedin-profil-messages-07-12",
+  "e": "📝",
+  "court": "Profil refait, messages de partenaire",
+  "date": "07/12/2026",
+  "titre": "L'aperçu de son profil refait, le pas à pas dans LinkedIn, et des messages qui proposent le partenariat",
+  "demande": "Fais-lui une version de son profil en mieux, s'il te plaît, en lui montrant comment les expériences doivent être et tout. · Parce que là, j'ai l'impression qu'il ne sait pas utiliser LinkedIn pour améliorer son profil. · Positionne-toi sur une stratégie beaucoup plus rationnelle, parce qu'en gros, il a écrit un livre, mais il est aussi business partenaire.",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Aperçu du profil refait, six repères expliqués, dates et chiffres à compléter surlignés",
+   "Sept étapes, où cliquer dans LinkedIn",
+   "Messages : droit au but sur le partenariat (qualité mesurable, sans stock, commission), le livre en preuve au dernier message",
+   "Réponses : intéressé, a déjà une marque, veut se faire un avis"
+  ],
+  "statut": "valider",
+  "commit": "51d5e54",
+  "commits": [
+   "51d5e54"
+  ],
+  "liens": []
+ },
+ {
+  "id": "linkedin-messages-trois-temps-07-12",
+  "e": "📝",
+  "court": "Messages en trois temps",
+  "date": "07/12/2026",
+  "titre": "Une vraie question, puis Yves se présente : ses recherches, le livre, donc Eqology",
+  "demande": "non, mais c'est peut-être une question assez normale. Là, c'est trop nul, les questions que tu fais. Ça ressemble pas à des discussions que je fais à un humain normal. […] le message 2 est trop compact. On mélange trop de trucs. Je parle de Carrefour et tout. […] qui se présente, ce genre, en mode que tu fais des recherches et tout sur les oméga-3, qu'il a publié un livre, et puis, globalement, du coup, t'es aussi distributeur",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Message 1 : une phrase, une question (« savez-vous repérer un oméga-3 déjà oxydé… ? »), une autre accroche à tester",
+   "Message 2 : Yves se présente (Carrefour, le livre), le problème, Eqology, « Seriez-vous prêt à en discuter si je vous présentais l'offre Eqology ? »",
+   "Message 3 : la porte ouverte, rendez-vous et livre",
+   "Quatre réponses types, dont la commission avec « aucun revenu garanti »",
+   "Message 1 : « Vous conseillez des oméga-3 à vos patients ? »",
+   "Message 2 : ses recherches, le livre, distributeur Eqology, « Seriez-vous prêt à en discuter si je vous présentais l'offre ? »",
+   "Carrefour sorti des messages (il reste sur le profil)"
+  ],
+  "statut": "valider",
+  "commit": "433ee49",
+  "commits": [
+   "d3f5f3a",
+   "433ee49"
+  ],
+  "liens": []
+ },
+ {
+  "id": "linkedin-messages-dictes-07-12",
+  "e": "📝",
+  "court": "Messages dictés",
+  "date": "07/12/2026",
+  "titre": "Les trois messages de Damien, pour les deux campagnes",
+  "demande": "Bonjour Nanana, Je me permets de vous contacter, car nous sommes en relation depuis quelque temps. Vous êtes naturopathe, de ce que je lis, et je voulais savoir si vous conseillez déjà une gamme d'oméga-3 à vos patients. […] Et après, un troisième message de relance, si c'est pas bon. J'aimerais que tu l'adaptes pour les relations récentes et aussi pour les nouveaux professionnels.",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Message 1 : « conseillez-vous déjà une gamme d'oméga-3 à vos patients ? », un {métier} par liste",
+   "Message 2 : Yves se présente, livre, business partner Eqology, une cinquantaine de praticiens, revenu complémentaire avec « aucun revenu garanti »",
+   "Message 3 : une dernière relance, 20 minutes"
+  ],
+  "statut": "valider",
+  "commit": "aba3b57",
+  "commits": [
+   "aba3b57"
+  ],
+  "liens": []
+ },
+ {
+  "id": "linkedin-page-yves-07-12",
+  "e": "📝",
+  "court": "Page pour Yves",
+  "date": "07/12/2026",
+  "titre": "Ce que je fais, ce dont j'ai besoin, et ton profil refait",
+  "demande": "tu prépares un doc pour Yves, pour lui expliquer : qu'il doit me passer les accès de son compte et changer son mot de passe provisoirement ; que je vais update tout son profil en lui montrant la page profil ; que je vais également faire les bannières ; que je vais lui prendre directement un compte Waalaxy et faire tourner directement l'acquisition sur mon ordinateur",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Ses accès, le code LinkedIn, son CV, deux liens et un chiffre",
+   "Ce que Damien fait : profil, bannières, Waalaxy depuis son ordinateur",
+   "L'aperçu du profil et les deux bannières, au tutoiement"
+  ],
+  "statut": "valider",
+  "commit": "aba3b57",
+  "commits": [
+   "aba3b57"
+  ],
+  "liens": []
+ }
+]
