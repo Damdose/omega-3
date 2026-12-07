@@ -77,37 +77,45 @@ LOGO = b64(SITE / 'images' / 'eqology-logo.png')
 
 # ═════════════ Damien, 06/12 : « simplifie tout ton doc, garde l'essentiel » → 5 onglets : la vue d'ensemble, une campagne par onglet,
 # quand quelqu'un répond, pour démarrer. Les approches A à D (04/12) sont remplacées par les deux campagnes Waalaxy.
+# Damien, 07/12 : « la stratégie message actuelle, je la trouve pas très bonne […] je sais pas trop si le livre, il faut l'invoquer
+# directement. Positionne-toi sur une stratégie beaucoup plus rationnelle […] il est aussi business partenaire. Il propose à des
+# professionnels de santé de distribuer ces oméga-3 de très bonne qualité via Eqology […] une référence sur les oméga-3 naturels ».
+# → on mène par la proposition (qualité mesurable, sans stock, commission), le livre devient une preuve en fin de séquence.
 W1 = """Bonjour {Prénom},
 
-Nous sommes en relation depuis quelques mois, sans avoir encore échangé. J’en profite pour vous parler de « Oméga-3 Le Verdict de la Science », un guide clinique fondé sur les preuves, écrit pour les professionnels de santé, auquel j’ai participé.
+Nous sommes en relation depuis quelques mois sans avoir encore échangé : je vais droit au but.
 
-Ses dernières pages résument ce qui est établi, ce qui est prometteur et ce qui reste discuté. Voulez-vous que je vous les envoie ? Votre regard de praticien m’intéresse."""
-W2 = """Je me permets de revenir vers vous, {Prénom} : souhaitez-vous recevoir les pages de synthèse du livre ? Un simple « oui » suffit."""
-W3 = """Je ne vous relancerai plus, {Prénom}. Si le sujet vous intéresse un jour, le livre est disponible sur Amazon.fr : {lien Amazon}. Belle journée à vous."""
-N1 = """Bonjour {Prénom},
+Je suis distributeur indépendant Eqology, une marque norvégienne qui fait référence pour les oméga-3 naturels, et je cherche quelques praticiens de santé pour les recommander à leurs patients.
 
-Merci d’avoir accepté. J’ai participé à « Oméga-3 Le Verdict de la Science », un guide clinique fondé sur les preuves, écrit pour les professionnels de santé : EPA et DHA, formes, oxydation, oméga-3 index.
+La raison est simple : une partie des oméga-3 du commerce sont peu dosés ou déjà oxydés. Eqology affiche ses doses d’EPA et de DHA, fait tester chaque lot par un laboratoire indépendant et propose un test sanguin à domicile qui mesure l’équilibre oméga-6 / oméga-3, avant et après.
 
-Vos patients vous interrogent souvent sur les oméga-3 ? Je vous envoie volontiers les pages de synthèse."""
-N2 = """Un mot sur ce que je fais à côté du livre, {Prénom}.
+Est-ce un sujet pour vous ?"""
+W2 = """Je précise comment ça fonctionne, {Prénom}.
 
-Je travaille avec Eqology, une marque norvégienne d’oméga-3 que l’on ne trouve qu’auprès de distributeurs indépendants, parce que les oméga-3 demandent à être expliqués.
+Vos patients commandent en ligne avec votre lien ; Eqology encaisse et livre. Vous n’avez ni stock ni encaissement, et vous touchez une commission sur leurs commandes. Ce que vous gagnez dépend de votre activité ; aucun revenu n’est garanti.
 
-Si la démarche vous intéresse, je vous présente la gamme et la collaboration en 20 minutes, en visio ou par téléphone : {lien de rendez-vous}. Sans aucune obligation."""
+Je vous montre la gamme, le test et le fonctionnement en 20 minutes : {lien de rendez-vous}"""
+W3 = """Dernier message, {Prénom}. Si vous préférez d’abord vous faire votre propre avis sur les oméga-3, j’ai participé à un guide clinique écrit pour les professionnels de santé, « Oméga-3 : Le verdict de la science », qui commente plus de 300 études : {lien Amazon}. Je reste disponible si le sujet revient."""
+N1 = """Bonjour {Prénom}, merci d’avoir accepté.
+
+Je suis distributeur indépendant Eqology, une référence norvégienne des oméga-3 naturels, et je travaille avec des praticiens de santé qui les recommandent à leurs patients.
+
+Une question : que conseillez-vous aujourd’hui quand un patient vous parle d’oméga-3 ?"""
+N2 = """Je vous dis pourquoi je pose la question, {Prénom}.
+
+Une partie des oméga-3 du commerce sont peu dosés ou déjà oxydés. Eqology affiche ses doses d’EPA et de DHA, fait tester chaque lot par un laboratoire indépendant et propose un test sanguin à domicile qui mesure l’équilibre oméga-6 / oméga-3.
+
+Les praticiens partenaires les recommandent à leurs patients : ceux-ci commandent en ligne, Eqology livre, et le praticien touche une commission, sans stock. Ce que vous gagnez dépend de votre activité ; aucun revenu n’est garanti.
+
+Je vous montre tout en 20 minutes : {lien de rendez-vous}"""
 N3 = W3
-R1 = """Les voici, {Prénom} : les pages de synthèse de « Oméga-3 Le Verdict de la Science ».
+R1 = """Avec plaisir, {Prénom}. Le plus simple est d’en parler 20 minutes, en visio ou par téléphone : je vous montre la gamme, le test sanguin et le fonctionnement, chiffres en main. Choisissez le créneau qui vous arrange : {lien de rendez-vous}"""
+R2 = """Merci, {Prénom}, c’est une bonne marque à comparer.
 
-Si quelque chose vous semble à préciser ou à compléter, dites-le-moi : les contributions retenues figureront dans les remerciements de la prochaine édition."""
-R2 = """Merci pour votre retour, {Prénom}, c’est précieux.
+Je vous propose de mettre les deux côte à côte : dose d’EPA et de DHA par gélule, forme (triglycérides ou esters éthyliques) et indice d’oxydation du lot. Vous jugerez sur pièces. Vingt minutes suffisent : {lien de rendez-vous}"""
+R3 = """Je comprends, {Prénom}. Voici les pages de synthèse de « Oméga-3 : Le verdict de la science » : ce qui est établi, ce qui est prometteur, ce qui reste discuté.
 
-Une question pour finir : recommandez-vous des oméga-3 à vos patients, et lesquels ?"""
-WP = """Je vous dis en deux mots ce que je fais à côté du livre, {Prénom}.
-
-Je travaille avec Eqology, une marque norvégienne d’oméga-3. Son produit phare, le Pur Arctic Oil, associe une huile de poisson à une huile d’olive. Eqology ne le distribue que par des distributeurs indépendants, parce que les oméga-3 demandent à être expliqués.
-
-Des praticiens comme vous le recommandent à leurs consultants : ils commandent en ligne avec votre lien, Eqology encaisse et livre, et vous recevez une rétribution de suivi. Ce que vous gagnez dépend de votre activité ; aucun revenu n’est garanti.
-
-Si la démarche vous intéresse, je vous la présente en 20 minutes, en visio ou par téléphone : {lien de rendez-vous}. Sans aucune obligation : le livre suffit pour vous faire votre opinion."""
+Quand vous les aurez parcourues, je vous montre comment Eqology s’y situe."""
 OBJ = [
     ('« Combien ça coûte ? »', 'Pour démarrer : un abonnement et un kit de 99 € remboursé. Je vous explique tout pendant notre échange.'),
     ('« Combien peut-on gagner ? »', 'Ce que vous gagnez dépend de votre activité ; aucun revenu n’est garanti. Le plan officiel d’Eqology vous est présenté, ligne par ligne, avant tout engagement.'),
@@ -119,7 +127,7 @@ verdict = f"""
 <header class="chapeau">
 <img class="logo-print" src="data:image/png;base64,{LOGO}" alt="Eqology" width="140" height="41">
 <span class="oeil">Prospection LinkedIn · Yves Coignard, distributeur indépendant Eqology · décembre 2026</span>
-<h1>Votre profil d’abord, puis deux campagnes : vos relations récentes avec le livre, 800 nouveaux professionnels de santé par mois avec votre lettre.</h1>
+<h1>Votre profil d’abord, puis deux campagnes qui vont droit au but : des oméga-3 de référence que les praticiens de santé recommandent, sans stock.</h1>
 <p class="sous">Chaque personne contactée ira voir votre profil : il doit inspirer confiance avant le premier envoi. Waalaxy envoie ensuite les messages et les relances à votre place. Dès que quelqu’un répond, vous prenez la main. Au bout d’un mois, on garde la campagne qui donne le plus de rendez-vous.</p>
 </header>
 <section>
@@ -133,8 +141,9 @@ verdict = f"""
 """ + sec('01', 'Les deux campagnes, côte à côte', table(
     ['', '<b>1 · Relations récentes</b>', '<b>2 · Nouveaux professionnels de santé</b>'], [
         ['Pour qui', 'Les personnes ajoutées ces six derniers mois, praticiens de santé d’abord', 'Naturopathes, diététiciens, kinésithérapeutes et ostéopathes hors de votre réseau, jusqu’à 800 par mois'],
-        ['L’idée', 'Le livre en cadeau, contre leur avis de praticien', 'Votre lettre en trois messages : le livre, Eqology, le rendez-vous de 20 minutes'],
+        ['L’idée', 'Droit au but : des oméga-3 de référence à recommander, sans stock', 'Une question sur leur pratique, puis la proposition et le rendez-vous de 20 minutes'],
         ['Séquence', 'J · J+4 · J+10', 'Invitation, puis J · J+5 · J+12'],
+        ['Le livre', 'Au dernier message, comme preuve', 'Au dernier message, comme preuve'],
         ['Départ', 'Semaine 1, profil refait', 'Semaine 2, une fois le profil en ligne'],
     ], lire='les deux campagnes s’arrêtent dès que quelqu’un répond. Waalaxy ne contacte jamais deux fois la même personne.'))
 
@@ -142,14 +151,14 @@ verdict = f"""
 # ───────────── Damien, 07/12 : « faire un check sur son profil pour voir s'il est au niveau […] il ne faut pas passer pour un scam ».
 # Profil lu le 07/12 dans le Chrome de Damien (relation de 1er niveau). Aucune photo d'Yves dans le document.
 BAN = Path(__file__).resolve().parent / 'linkedin-banniere'
-TITRE = 'Oméga-3 : ce que dit la science · Livre « Oméga-3 : Le verdict de la science » · Distributeur indépendant Eqology pour les praticiens de santé · Ex Risk Manager Bolloré et Carrefour'
-INFOS = """J’ai passé ma carrière à évaluer des risques, comme Risk Manager chez Bolloré puis chez Carrefour, avant de diriger ZENCO et WAC-Partners en Afrique. J’en ai gardé une habitude : ne croire que ce qui est démontré.
+TITRE = 'Distributeur indépendant Eqology · Des oméga-3 dosés et contrôlés pour les praticiens de santé · Ex Directeur des risques Carrefour, Risk Manager Bolloré · Livre « Oméga-3 : Le verdict de la science »'
+INFOS = """J’ai passé ma carrière à évaluer des risques, comme Risk Manager chez Bolloré puis directeur des risques chez Carrefour, avant de diriger ZENCO et WAC-Partners en Afrique. J’en ai gardé une habitude : ne croire que ce qui est démontré.
 
 C’est avec cette exigence que je me suis intéressé aux oméga-3, et que j’ai participé à « Oméga-3 : Le verdict de la science », un guide clinique qui commente plus de 300 études, écrit pour les professionnels de santé : EPA et DHA, formes, oxydation, oméga-3 index.
 
 Aujourd’hui, je suis distributeur indépendant Eqology, une marque norvégienne d’oméga-3 testés par des laboratoires indépendants. J’accompagne des naturopathes, diététiciens et autres praticiens qui veulent recommander des oméga-3 à leurs patients en sachant ce qu’ils recommandent.
 
-Vous êtes praticien de santé ? Je vous envoie volontiers les pages de synthèse du livre. Écrivez-moi ici ou à coignard.eqology@gmail.com."""
+Vous êtes praticien de santé et cherchez des oméga-3 que vous pouvez recommander les yeux fermés ? Écrivez-moi ici ou à coignard.eqology@gmail.com."""
 EXP = """Distributeur indépendant Eqology · YAC SAS · Paris
 
 J’accompagne des praticiens de santé (naturopathes, diététiciens, kinésithérapeutes, ostéopathes) qui recommandent les oméga-3 Eqology à leurs patients : choix des produits, test sanguin à domicile qui mesure l’équilibre oméga-6 / oméga-3, suivi. Les patients commandent en ligne ; Eqology encaisse et livre."""
@@ -173,7 +182,82 @@ def _ban(v, lib):
     return (f'<figure class="ban"><img src="data:image/jpeg;base64,{d}" alt="Bannière {lib}" width="1584" height="396">'
             f'<figcaption><b>Bannière {lib}</b><a class="bouton" download="banniere-linkedin-{v}.jpg" href="data:image/jpeg;base64,{d}">Télécharger</a></figcaption></figure>')
 
-profil = sec('02', 'Votre profil d’abord', '<p class="chapo">Chaque personne contactée ouvre votre profil avant de répondre. Aujourd’hui, il raconte mal un beau parcours : on le refait avant le premier envoi.</p>'
+
+# ───────────── Damien, 07/12 : « fais-lui une version de son profil en mieux, en lui montrant comment les expériences doivent être »,
+# « j'ai l'impression qu'il ne sait pas utiliser LinkedIn pour améliorer son profil » → l'aperçu du profil refait (repères 1 à 6),
+# puis le pas à pas dans LinkedIn. Initiales à la place de la photo (aucune photo d'Yves dans le document). Les [crochets] = à compléter.
+def _mk(t):
+    return re.sub(r'\[([^\]]+)\]', r'<mark>\1</mark>', esc(t)).replace('\n', '<br>')
+
+
+EXPS = [
+    ('Eq', '#0B1D2E', 'Distributeur indépendant Eqology', 'YAC · Indépendant', '[depuis 20..] – aujourd’hui · Paris',
+     'J’accompagne des praticiens de santé qui recommandent les oméga-3 Eqology à leurs patients : choix des produits, test sanguin à domicile, suivi.\n• [Un chiffre : praticiens accompagnés, années]', 'Oméga-3 · Accompagnement des praticiens de santé'),
+    ('Z', '#2F8C99', 'Directeur général', 'ZENCO', '[20..] – [20..] · Paris',
+     'Direction générale de ZENCO : [son activité en une phrase].\n• [Une réussite chiffrée : clients, chiffre d’affaires, équipe]', 'Direction générale'),
+    ('W', '#5BBFCB', 'Directeur général', 'WAC-Partners · Afrique', '[20..] – [20..] · [pays]',
+     'Direction de WAC-Partners : [activité et pays].\n• [Une réussite chiffrée]', 'Direction générale · Afrique'),
+    ('C', '#1d4f8f', 'Directeur des risques', 'Carrefour', '[20..] – [20..] · [ville]',
+     'Responsable de la maîtrise des risques [périmètre : France, international, nombre de magasins].\n• Cartographie des risques et plans de prévention avec les directions opérationnelles\n• [Un résultat chiffré : sinistres, primes d’assurance, audits]', 'Gestion des risques · Assurances'),
+    ('B', '#6b7a8a', 'Risk Manager', 'Groupe Bolloré', '[20..] – [20..] · [ville]',
+     'Prévention et assurance des risques [activités concernées : logistique, transport…].\n• [Un résultat chiffré]', 'Gestion des risques'),
+]
+COUV = b64(BAN / 'couverture-petite.jpg')
+BAN_A = b64(BAN / 'banniere-b.jpg')
+
+
+def _pin(n):
+    return f'<span class="pin">{n}</span>'
+
+
+def _exp(e):
+    ini, coul, poste, soc, dates, desc, comp = e
+    return (f'<div class="li__exp"><span class="li__logo" style="background:{coul}">{ini}</span><div><b>{esc(poste)}</b>'
+            f'<span>{esc(soc)}</span><span class="li__gris">{_mk(dates)}</span><p>{_mk(desc)}</p>'
+            f'<span class="li__comp">Compétences : {esc(comp)}</span></div></div>')
+
+
+maquette = (
+    '<div class="maq"><div class="li">'
+    f'<div class="li__ban">{_pin(1)}<img src="data:image/jpeg;base64,{BAN_A}" alt="Bannière" width="1584" height="396"></div>'
+    '<div class="li__tete"><span class="li__photo">YC</span>'
+    f'<h3>Yves Coignard</h3><p class="li__titre">{_pin(2)}{esc(TITRE)}</p>'
+    '<p class="li__gris">Paris et périphérie · <span class="li__lien">Coordonnées</span></p><p class="li__lien">821 abonnés · plus de 500 relations</p>'
+    '<div class="li__btns"><span class="li__b1">Message</span><span class="li__b2">Plus</span></div></div>'
+    f'<div class="li__sec"><h4>{_pin(3)}Infos</h4><p class="li__coupe">{esc(INFOS.split(chr(10))[0])}</p><span class="li__gris">… voir plus</span></div>'
+    f'<div class="li__sec"><h4>{_pin(4)}Sélection</h4><div class="li__sel">'
+    f'<div class="li__carte"><img src="data:image/jpeg;base64,{COUV}" alt="Couverture du livre" width="60" height="85"><div><b>Oméga-3 : Le verdict de la science</b><span class="li__gris">Amazon.fr · le livre</span></div></div>'
+    '<div class="li__carte"><span class="li__logo" style="background:#2F8C99">ω</span><div><b>Devenir partenaire Eqology</b><span class="li__gris">eqology-france.vercel.app</span></div></div></div></div>'
+    f'<div class="li__sec"><h4>{_pin(5)}Expérience</h4>' + ''.join(_exp(e) for e in EXPS) + '</div>'
+    f'<div class="li__sec"><h4>{_pin(6)}Publications</h4><div class="li__exp"><img class="li__couv" src="data:image/jpeg;base64,{COUV}" alt="" width="40" height="57"><div><b>Oméga-3 : Le verdict de la science</b>'
+    + f'<span class="li__gris">{_mk("[Éditeur] · [année]")}</span><p>{_mk("Guide clinique pour les professionnels de santé : plus de 300 études commentées sur les oméga-3. Auteurs : Dr Élisabeth Coignard, Siegfried Coignard[, votre rôle].")}</p></div></div></div>'
+    + f'<div class="li__sec"><h4>Recommandations</h4><p class="li__gris">{_mk("« [Deux ou trois mots d’anciens collègues de Bolloré ou de Carrefour] »")}</p></div>'
+    '</div><ol class="legende">'
+    '<li><b>La bannière</b> montre le sujet et le livre, à droite de votre photo.</li>'
+    '<li><b>Le titre</b> dit ce que vous proposez, à qui, et pourquoi vous croire : Carrefour, Bolloré, le livre.</li>'
+    '<li><b>Infos</b> : votre parcours explique votre exigence ; la fin dit quoi faire.</li>'
+    '<li><b>Sélection</b> : le livre et le site, la première preuve qu’on voit.</li>'
+    '<li><b>Expérience</b> : un poste = le titre, l’entreprise, les dates, une phrase sur votre rôle, un ou deux résultats chiffrés. Du plus récent au plus ancien, Carrefour et Bolloré compris.</li>'
+    '<li><b>Publications et recommandations</b> : le livre, puis deux ou trois anciens collègues qui parlent de vous.</li>'
+    '<li class="legende__note">Surligné en jaune : ce que vous seul pouvez compléter (dates, chiffres). Votre CV suffit.</li>'
+    '</ol></div>')
+
+PAS = [
+    ['1 · Bannière', 'Sur votre profil, l’icône appareil photo en haut à droite de la bannière › importer la bannière A ou B (en bas de cet onglet)'],
+    ['2 · Titre', 'Le crayon à droite, sous la bannière (« Modifier l’intro ») › champ « Titre » › coller le titre › Enregistrer'],
+    ['3 · Infos', 'Descendre à « Infos » › crayon › tout effacer › coller le texte › Enregistrer'],
+    ['4 · Sélection', '« Ajouter une section » sous votre nom › Recommandé › « Ajouter du contenu sélectionné » › Lien › coller le lien Amazon, puis celui du site'],
+    ['5 · Expérience', 'Rubrique « Expérience » › « + » › Ajouter un poste. Un poste à la fois : intitulé, entreprise, dates, description, compétences. « Notifier le réseau » sur Non, pour ne pas envoyer cinq annonces'],
+    ['6 · Publications', '« Ajouter une section » › Autres › Publications › titre, éditeur, date, lien Amazon, auteurs'],
+    ['7 · Recommandations', '« Ajouter une section » › Recommandé › « Demander une recommandation » › choisir un ancien collègue › un mot personnel'],
+]
+comment = table(['Étape', 'Où cliquer dans LinkedIn, sur ordinateur'], PAS,
+                lire='comptez une heure en tout. Si vous préférez, on le fait pour vous avec vos accès, pendant la configuration de Waalaxy.')
+
+profil = sec('02', 'Votre profil d’abord', '<p class="chapo">Chaque personne contactée ouvre votre profil avant de répondre. Aujourd’hui, il raconte mal un beau parcours : voici le même profil, refait, puis où cliquer pour y arriver.</p>'
+    + maquette
+    + '<div class="titre-section" style="margin-top:28px"><h2>Comment le refaire, pas à pas</h2></div>' + comment
+    + '<div class="titre-section" style="margin-top:28px"><h2>Ce qui ne va pas aujourd’hui</h2></div>'
     + table(['', 'Aujourd’hui', 'Ce qu’un praticien en pense'], [
         ['Photo', etq('à garder', 'v') + ' Nette et souriante', 'Rassurant : on voit à qui on parle'],
         ['Bannière', etq('à refaire', 'r') + ' Le fond gris par défaut', 'Un profil laissé de côté'],
@@ -202,14 +286,14 @@ profil = sec('02', 'Votre profil d’abord', '<p class="chapo">Chaque personne c
     ]))
 
 c1 = sec('03', 'Campagne 1 · Vos relations récentes', '<p class="chapo">Liste : vos relations des six derniers mois. LinkedIn les donne avec leur date dans l’export de vos données (Préférences › Confidentialité des données › Obtenir une copie de vos données › Relations). On garde les six derniers mois et les métiers de santé, puis on importe le fichier dans Waalaxy. Campagne « messages seuls » : pas d’invitation.</p><div class="grille g2">'
-    + msg('Message 1 · jour J', W1, NOTE_P) + msg('Message 2 · J+4 sans réponse', W2) + msg('Message 3 · J+10, le dernier', W3, 'Ajoutez le lien Amazon du livre.') + '</div>')
+    + msg('Message 1 · jour J', W1, NOTE_P) + msg('Message 2 · J+4 sans réponse', W2, 'Ajoutez votre lien de rendez-vous.') + msg('Message 3 · J+10, le dernier', W3, 'Ajoutez le lien Amazon du livre.') + '</div>')
 
 c2 = sec('04', 'Campagne 2 · Nouveaux professionnels de santé', '<p class="chapo">Liste : une recherche par métier (naturopathe, diététicien, kinésithérapeute, ostéopathe), filtres « 2e niveau » et France. Campagne « invitation puis messages », invitation sans mot. Waalaxy Advanced : 20 invitations par jour ouvré la première semaine, puis 40, soit environ 800 par mois.</p><div class="grille g2">'
     + msg('Message 1 · à l’acceptation', N1, NOTE_P) + msg('Message 2 · J+5 sans réponse', N2, 'Ajoutez votre lien de rendez-vous.') + msg('Message 3 · J+12, le dernier', N3, 'Ajoutez le lien Amazon du livre.') + '</div>')
 
-reponse = sec('05', 'Quand quelqu’un répond', '<p class="chapo">Waalaxy s’arrête : la suite s’écrit à la main, dans cet ordre.</p><div class="grille g2">'
-    + msg('1 · Il veut les pages', R1, 'Joignez les pages de synthèse du livre.') + msg('2 · Il donne son avis', R2)
-    + msg('3 · La présentation, après deux ou trois échanges', WP, 'Ajoutez votre lien de rendez-vous.') + '</div>'
+reponse = sec('05', 'Quand quelqu’un répond', '<p class="chapo">Waalaxy s’arrête : la suite s’écrit à la main. Trois cas reviennent presque toujours.</p><div class="grille g2">'
+    + msg('1 · Il est intéressé', R1, 'Ajoutez votre lien de rendez-vous.') + msg('2 · Il recommande déjà une marque', R2, 'Ajoutez votre lien de rendez-vous.')
+    + msg('3 · Il veut d’abord se faire un avis', R3, 'Joignez les pages de synthèse du livre.') + '</div>'
     + '<div class="grille g2" style="margin-top:14px">' + ''.join(msg(f'S’il demande · {q}', r) for q, r in OBJ) + '</div>')
 
 demarrer = sec('06', 'Pour démarrer', table(['Quand', 'Quoi'], [
@@ -266,13 +350,34 @@ table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;v
 .ban{margin:14px 0 0}.ban img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--ombre)}.ban figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;font-size:14px}.ban .bouton{min-height:44px;display:inline-flex;align-items:center}
 .ban+.carte.defile{margin-top:22px}
 .msg__corps p{white-space:pre-line}
+.maq{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;align-items:start;margin-top:8px}
+.li{background:#fff;border:1px solid #dcdcdc;border-radius:12px;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#191919;box-shadow:var(--ombre)}
+.li__ban{position:relative}.li__ban img{display:block;width:100%;height:auto}
+.li__tete{position:relative;padding:0 20px 18px}.li__photo{display:flex;align-items:center;justify-content:center;width:108px;height:108px;margin-top:-56px;position:relative;border-radius:50%;border:4px solid #fff;background:#cfd8dc;color:#0B1D2E;font:600 32px Sora,system-ui,sans-serif}
+.li h3{font:600 22px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:10px 0 2px;letter-spacing:0}.li__titre{margin:0;font-size:14.5px;line-height:1.4}
+.li__gris{display:block;color:#666;font-size:13px;margin-top:4px}p.li__gris{margin:6px 0 0}.li__lien{color:#0a66c2;font-weight:600;font-size:13px;margin:4px 0 0}
+.li__btns{display:flex;gap:8px;margin-top:12px}.li__btns span{padding:6px 16px;border-radius:999px;font-weight:600;font-size:14px}.li__b1{background:#0a66c2;color:#fff}.li__b2{border:1px solid #666;color:#666}
+.li__sec{border-top:8px solid #f4f2ee;padding:16px 20px}.li h4{display:flex;align-items:center;gap:8px;margin:0 0 10px;font:600 18px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.li__coupe{margin:0;font-size:14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.li__sel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:10px}.li__carte{display:flex;gap:10px;align-items:center;border:1px solid #e0e0e0;border-radius:8px;padding:10px}.li__carte b{display:block;font-size:13.5px}
+.li__exp{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #eee}.li__exp:last-child{border-bottom:0}.li__exp b{display:block;font-size:14.5px}.li__exp>div>span{display:block;font-size:13.5px}.li__exp p{margin:8px 0 0;font-size:13.5px;line-height:1.5}
+.li__logo{flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:6px;color:#fff;font:700 15px Sora,system-ui,sans-serif}.li__couv{flex:none;border-radius:3px}
+.li__comp{display:block;margin-top:6px;font-size:12.5px;color:#666}.li mark{background:#fff3b0;color:inherit;padding:0 3px;border-radius:3px}
+.pin{display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:#2F8C99;color:#fff;font:700 12px Sora,system-ui,sans-serif}
+.li__ban .pin{position:absolute;left:10px;top:10px}.li__titre .pin{margin-right:6px;vertical-align:1px}
+.legende{margin:0;padding:0;list-style:none;counter-reset:l;position:sticky;top:20px}.legende li{counter-increment:l;position:relative;padding:12px 14px 12px 48px;margin-bottom:10px;background:#fff;border:1px solid var(--trait);border-radius:14px;font-size:14px;line-height:1.5}
+.legende li::before{content:counter(l);position:absolute;left:14px;top:12px;width:24px;height:24px;border-radius:50%;background:#2F8C99;color:#fff;font:700 12px/24px Sora,system-ui,sans-serif;text-align:center}
+.legende li.legende__note{padding-left:14px;background:#fff8d6;border-color:transparent}.legende li.legende__note::before{display:none}
+@media(max-width:900px){.maq{grid-template-columns:1fr}.legende{position:static}}
+@media(max-width:640px){.li__photo{width:80px;height:80px;margin-top:-40px;font-size:24px}.li__tete,.li__sec{padding-left:14px;padding-right:14px}}
+
 @media(max-width:900px){.lat__logo img{max-width:110px}.conseil{display:none}}
 @media(max-width:640px){.carte.defile table,.carte.defile tbody,.carte.defile tr,.carte.defile td{display:block;width:auto}.carte.defile tr:first-child{display:none}.carte.defile tr{padding:10px 0;border-bottom:1px solid var(--trait)}.carte.defile td{border:0;padding:3px 4px}.carte.defile td:first-child{font-weight:600}.carte.defile td:not(:first-child)[data-l]:not([data-l=""])::before{content:attr(data-l);display:block;font:11px/1.4 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--encre-3);margin-top:4px}}
 .logo-print{display:none}@media print{.logo-print{display:block;margin:0 0 18px}aside.lat,.suivant,.msg__copier{display:none!important}.coq{display:block}[role=tabpanel]{display:block!important;break-before:page}[role=tabpanel]:first-of-type{break-before:auto}main.contenu .enveloppe{max-width:none;padding:0 28px}}'''
 
 nav = ''.join(f'<button class="onglet" role="tab" aria-selected="{"true" if i == 0 else "false"}" data-o="{o}"><span class="k">{i + 1:02d}</span><span>{esc(LIB[o])}</span><span class="vu" data-vu="{o}"></span></button>' for i, o in enumerate(ORDRE))
 aside = f'''<div class="coq"><aside class="lat"><div class="lat__tete"><span class="lat__logo"><img src="data:image/png;base64,{LOGO}" alt="Eqology" width="140" height="41"></span><div class="lat__client" style="margin-top:14px">Yves Coignard</div><div class="lat__sous">Prospection LinkedIn · décembre 2026</div></div>
-<div class="conseil"><span class="oeil">Notre conseil</span><b>Un profil qui inspire confiance, puis deux campagnes Waalaxy : vos relations récentes et 800 nouveaux professionnels par mois</b></div>
+<div class="conseil"><span class="oeil">Notre conseil</span><b>Un profil qui inspire confiance, puis une proposition claire : vos relations récentes et 800 nouveaux professionnels par mois</b></div>
 <nav class="nav" role="tablist" aria-label="Sections du document">{nav}</nav>
 <div class="lat__pied">Deux campagnes Waalaxy · décembre 2026<br>YAC · distributeur indépendant Eqology</div></aside>
 <main class="contenu"><div class="enveloppe">
