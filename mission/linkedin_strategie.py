@@ -81,39 +81,33 @@ LOGO = b64(SITE / 'images' / 'eqology-logo.png')
 # directement. Positionne-toi sur une stratégie beaucoup plus rationnelle […] il est aussi business partenaire. Il propose à des
 # professionnels de santé de distribuer ces oméga-3 de très bonne qualité via Eqology […] une référence sur les oméga-3 naturels ».
 # → on mène par la proposition (qualité mesurable, sans stock, commission), le livre devient une preuve en fin de séquence.
-W1 = """Bonjour {Prénom},
+# Damien, 07/12 (2) : « faut vraiment beaucoup plus intriguer avec un message court et une question, puis après interpeller, où on
+# explique le truc et où on ajoute aussi le fait qu'il a écrit un livre […] qui serait prêt, du coup, à discuter si je vous présentais
+# l'offre Eqology », « sachant que c'est des gens qui ne le connaissent pas vraiment, dans les deux campagnes ».
+# → 1 : une question courte qui intrigue. 2 : qui il est, le livre, le problème, Eqology, et la question de l'offre. 3 : la porte ouverte.
+Q = "savez-vous repérer un oméga-3 déjà oxydé avant de le conseiller à un patient ?"
+W1 = "Bonjour {Prénom}, nous sommes en relation sans vraiment nous connaître, alors une question rapide : " + Q
+N1 = "Merci d’avoir accepté, {Prénom}. Une question rapide : " + Q
+Q_AUTRE = "Autre accroche à tester : « Quand un patient vous demande quels oméga-3 prendre, comment choisissez-vous ? »"
+CORPS = """Ancien directeur des risques chez Carrefour, j’ai participé à un guide clinique écrit pour les professionnels de santé, « Oméga-3 : Le verdict de la science », qui commente plus de 300 études.
 
-Nous sommes en relation depuis quelques mois sans avoir encore échangé : je vais droit au but.
+Ce travail m’a appris qu’une partie des oméga-3 du commerce sont peu dosés en EPA et DHA, ou déjà oxydés, sans que rien sur la boîte ne le montre.
 
-Je suis distributeur indépendant Eqology, une marque norvégienne qui fait référence pour les oméga-3 naturels, et je cherche quelques praticiens de santé pour les recommander à leurs patients.
+C’est pour ça que je suis devenu distributeur indépendant Eqology, une marque norvégienne qui fait référence pour les oméga-3 naturels : doses affichées, chaque lot testé par un laboratoire indépendant, et un test sanguin à domicile qui mesure l’équilibre oméga-6 / oméga-3.
 
-La raison est simple : une partie des oméga-3 du commerce sont peu dosés ou déjà oxydés. Eqology affiche ses doses d’EPA et de DHA, fait tester chaque lot par un laboratoire indépendant et propose un test sanguin à domicile qui mesure l’équilibre oméga-6 / oméga-3, avant et après.
-
-Est-ce un sujet pour vous ?"""
-W2 = """Je précise comment ça fonctionne, {Prénom}.
-
-Vos patients commandent en ligne avec votre lien ; Eqology encaisse et livre. Vous n’avez ni stock ni encaissement, et vous touchez une commission sur leurs commandes. Ce que vous gagnez dépend de votre activité ; aucun revenu n’est garanti.
-
-Je vous montre la gamme, le test et le fonctionnement en 20 minutes : {lien de rendez-vous}"""
-W3 = """Dernier message, {Prénom}. Si vous préférez d’abord vous faire votre propre avis sur les oméga-3, j’ai participé à un guide clinique écrit pour les professionnels de santé, « Oméga-3 : Le verdict de la science », qui commente plus de 300 études : {lien Amazon}. Je reste disponible si le sujet revient."""
-N1 = """Bonjour {Prénom}, merci d’avoir accepté.
-
-Je suis distributeur indépendant Eqology, une référence norvégienne des oméga-3 naturels, et je travaille avec des praticiens de santé qui les recommandent à leurs patients.
-
-Une question : que conseillez-vous aujourd’hui quand un patient vous parle d’oméga-3 ?"""
-N2 = """Je vous dis pourquoi je pose la question, {Prénom}.
-
-Une partie des oméga-3 du commerce sont peu dosés ou déjà oxydés. Eqology affiche ses doses d’EPA et de DHA, fait tester chaque lot par un laboratoire indépendant et propose un test sanguin à domicile qui mesure l’équilibre oméga-6 / oméga-3.
-
-Les praticiens partenaires les recommandent à leurs patients : ceux-ci commandent en ligne, Eqology livre, et le praticien touche une commission, sans stock. Ce que vous gagnez dépend de votre activité ; aucun revenu n’est garanti.
-
-Je vous montre tout en 20 minutes : {lien de rendez-vous}"""
+Seriez-vous prêt à en discuter si je vous présentais l’offre Eqology ?"""
+W2 = "Je me présente en deux mots, {Prénom} : Yves Coignard.\n\n" + CORPS
+N2 = W2
+W3 = """Dernier message, {Prénom}, je ne veux pas vous encombrer. Si le sujet revient un jour, je vous présente l’offre en 20 minutes : {lien de rendez-vous}. Et le livre se trouve ici : {lien Amazon}"""
 N3 = W3
-R1 = """Avec plaisir, {Prénom}. Le plus simple est d’en parler 20 minutes, en visio ou par téléphone : je vous montre la gamme, le test sanguin et le fonctionnement, chiffres en main. Choisissez le créneau qui vous arrange : {lien de rendez-vous}"""
-R2 = """Merci, {Prénom}, c’est une bonne marque à comparer.
+R1 = "Merci pour votre réponse, {Prénom}. Je vous dis pourquoi je pose la question, et qui je suis : Yves Coignard.\n\n" + CORPS
+R2 = """Avec plaisir, {Prénom}. En deux mots : vos patients commandent en ligne avec votre lien, Eqology encaisse et livre, et vous touchez une commission sur leurs commandes, sans stock. Ce que vous gagnez dépend de votre activité ; aucun revenu n’est garanti.
+
+Je vous montre la gamme, le test et les chiffres en 20 minutes, en visio ou par téléphone : {lien de rendez-vous}"""
+R3 = """Merci, {Prénom}, c’est une bonne marque à comparer.
 
 Je vous propose de mettre les deux côte à côte : dose d’EPA et de DHA par gélule, forme (triglycérides ou esters éthyliques) et indice d’oxydation du lot. Vous jugerez sur pièces. Vingt minutes suffisent : {lien de rendez-vous}"""
-R3 = """Je comprends, {Prénom}. Voici les pages de synthèse de « Oméga-3 : Le verdict de la science » : ce qui est établi, ce qui est prometteur, ce qui reste discuté.
+R4 = """Je comprends, {Prénom}. Voici les pages de synthèse de « Oméga-3 : Le verdict de la science » : ce qui est établi, ce qui est prometteur, ce qui reste discuté.
 
 Quand vous les aurez parcourues, je vous montre comment Eqology s’y situe."""
 OBJ = [
@@ -127,7 +121,7 @@ verdict = f"""
 <header class="chapeau">
 <img class="logo-print" src="data:image/png;base64,{LOGO}" alt="Eqology" width="140" height="41">
 <span class="oeil">Prospection LinkedIn · Yves Coignard, distributeur indépendant Eqology · décembre 2026</span>
-<h1>Votre profil d’abord, puis deux campagnes qui vont droit au but : des oméga-3 de référence que les praticiens de santé recommandent, sans stock.</h1>
+<h1>Votre profil d’abord, puis deux campagnes en trois temps : une question courte qui intrigue, qui vous êtes et le livre, puis l’offre Eqology.</h1>
 <p class="sous">Chaque personne contactée ira voir votre profil : il doit inspirer confiance avant le premier envoi. Waalaxy envoie ensuite les messages et les relances à votre place. Dès que quelqu’un répond, vous prenez la main. Au bout d’un mois, on garde la campagne qui donne le plus de rendez-vous.</p>
 </header>
 <section>
@@ -141,9 +135,9 @@ verdict = f"""
 """ + sec('01', 'Les deux campagnes, côte à côte', table(
     ['', '<b>1 · Relations récentes</b>', '<b>2 · Nouveaux professionnels de santé</b>'], [
         ['Pour qui', 'Les personnes ajoutées ces six derniers mois, praticiens de santé d’abord', 'Naturopathes, diététiciens, kinésithérapeutes et ostéopathes hors de votre réseau, jusqu’à 800 par mois'],
-        ['L’idée', 'Droit au but : des oméga-3 de référence à recommander, sans stock', 'Une question sur leur pratique, puis la proposition et le rendez-vous de 20 minutes'],
-        ['Séquence', 'J · J+4 · J+10', 'Invitation, puis J · J+5 · J+12'],
-        ['Le livre', 'Au dernier message, comme preuve', 'Au dernier message, comme preuve'],
+        ['L’idée', 'Une question courte qui intrigue, puis qui vous êtes, le livre et l’offre Eqology', 'La même logique, une fois l’invitation acceptée'],
+        ['Séquence', 'J · J+3 · J+10', 'Invitation, puis J · J+3 · J+10'],
+        ['Le livre', 'Au deuxième message, comme preuve', 'Au deuxième message, comme preuve'],
         ['Départ', 'Semaine 1, profil refait', 'Semaine 2, une fois le profil en ligne'],
     ], lire='les deux campagnes s’arrêtent dès que quelqu’un répond. Waalaxy ne contacte jamais deux fois la même personne.'))
 
@@ -286,14 +280,14 @@ profil = sec('02', 'Votre profil d’abord', '<p class="chapo">Chaque personne c
     ]))
 
 c1 = sec('03', 'Campagne 1 · Vos relations récentes', '<p class="chapo">Liste : vos relations des six derniers mois. LinkedIn les donne avec leur date dans l’export de vos données (Préférences › Confidentialité des données › Obtenir une copie de vos données › Relations). On garde les six derniers mois et les métiers de santé, puis on importe le fichier dans Waalaxy. Campagne « messages seuls » : pas d’invitation.</p><div class="grille g2">'
-    + msg('Message 1 · jour J', W1, NOTE_P) + msg('Message 2 · J+4 sans réponse', W2, 'Ajoutez votre lien de rendez-vous.') + msg('Message 3 · J+10, le dernier', W3, 'Ajoutez le lien Amazon du livre.') + '</div>')
+    + msg('Message 1 · jour J, court', W1, NOTE_P + ' ' + Q_AUTRE) + msg('Message 2 · J+3 sans réponse', W2) + msg('Message 3 · J+10, le dernier', W3, 'Ajoutez votre lien de rendez-vous et le lien Amazon du livre.') + '</div>')
 
 c2 = sec('04', 'Campagne 2 · Nouveaux professionnels de santé', '<p class="chapo">Liste : une recherche par métier (naturopathe, diététicien, kinésithérapeute, ostéopathe), filtres « 2e niveau » et France. Campagne « invitation puis messages », invitation sans mot. Waalaxy Advanced : 20 invitations par jour ouvré la première semaine, puis 40, soit environ 800 par mois.</p><div class="grille g2">'
-    + msg('Message 1 · à l’acceptation', N1, NOTE_P) + msg('Message 2 · J+5 sans réponse', N2, 'Ajoutez votre lien de rendez-vous.') + msg('Message 3 · J+12, le dernier', N3, 'Ajoutez le lien Amazon du livre.') + '</div>')
+    + msg('Message 1 · à l’acceptation, court', N1, NOTE_P + ' ' + Q_AUTRE) + msg('Message 2 · J+3 sans réponse', N2) + msg('Message 3 · J+10, le dernier', N3, 'Ajoutez votre lien de rendez-vous et le lien Amazon du livre.') + '</div>')
 
-reponse = sec('05', 'Quand quelqu’un répond', '<p class="chapo">Waalaxy s’arrête : la suite s’écrit à la main. Trois cas reviennent presque toujours.</p><div class="grille g2">'
-    + msg('1 · Il est intéressé', R1, 'Ajoutez votre lien de rendez-vous.') + msg('2 · Il recommande déjà une marque', R2, 'Ajoutez votre lien de rendez-vous.')
-    + msg('3 · Il veut d’abord se faire un avis', R3, 'Joignez les pages de synthèse du livre.') + '</div>'
+reponse = sec('05', 'Quand quelqu’un répond', '<p class="chapo">Waalaxy s’arrête : la suite s’écrit à la main. Quatre cas reviennent presque toujours.</p><div class="grille g2">'
+    + msg('1 · Il répond à la première question', R1) + msg('2 · Il est prêt à en discuter', R2, 'Ajoutez votre lien de rendez-vous.')
+    + msg('3 · Il conseille déjà une marque', R3, 'Ajoutez votre lien de rendez-vous.') + msg('4 · Il veut d’abord se faire un avis', R4, 'Joignez les pages de synthèse du livre.') + '</div>'
     + '<div class="grille g2" style="margin-top:14px">' + ''.join(msg(f'S’il demande · {q}', r) for q, r in OBJ) + '</div>')
 
 demarrer = sec('06', 'Pour démarrer', table(['Quand', 'Quoi'], [
