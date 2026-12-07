@@ -85,25 +85,27 @@ LOGO = b64(SITE / 'images' / 'eqology-logo.png')
 # explique le truc et où on ajoute aussi le fait qu'il a écrit un livre […] qui serait prêt, du coup, à discuter si je vous présentais
 # l'offre Eqology », « sachant que c'est des gens qui ne le connaissent pas vraiment, dans les deux campagnes ».
 # → 1 : une question courte qui intrigue. 2 : qui il est, le livre, le problème, Eqology, et la question de l'offre. 3 : la porte ouverte.
-Q = "savez-vous repérer un oméga-3 déjà oxydé avant de le conseiller à un patient ?"
-W1 = "Bonjour {Prénom}, nous sommes en relation sans vraiment nous connaître, alors une question rapide : " + Q
-N1 = "Merci d’avoir accepté, {Prénom}. Une question rapide : " + Q
-Q_AUTRE = "Autre accroche à tester : « Quand un patient vous demande quels oméga-3 prendre, comment choisissez-vous ? »"
-CORPS = """Ancien directeur des risques chez Carrefour, j’ai participé à un guide clinique écrit pour les professionnels de santé, « Oméga-3 : Le verdict de la science », qui commente plus de 300 études.
+# Damien, 07/12 (3) : « c'est peut-être une question assez normale […] ça ressemble pas à des discussions que je fais à un humain
+# normal », « le message 2 est trop compact, on mélange trop de trucs, je parle de Carrefour […] on s'en bat » → une vraie question
+# de conversation ; message 2 : il se présente (ses recherches, le livre), donc distributeur Eqology, puis la question de l'offre (« qui se présente […] qu'il a publié un livre, et puis du coup t'es aussi distributeur »).
+W1 = "Bonjour {Prénom}, on est en relation depuis quelque temps sans s’être jamais parlé. Vous conseillez des oméga-3 à vos patients ?"
+N1 = "Bonjour {Prénom}, merci d’avoir accepté. Vous conseillez des oméga-3 à vos patients ?"
+Q_AUTRE = "Autre accroche à tester : « Vos patients vous posent souvent des questions sur les oméga-3 ? »"
+SUITE = """je fais des recherches sur les oméga-3 depuis plusieurs années, et j’ai participé à un livre écrit pour les professionnels de santé, « Oméga-3 : Le verdict de la science ».
 
-Ce travail m’a appris qu’une partie des oméga-3 du commerce sont peu dosés en EPA et DHA, ou déjà oxydés, sans que rien sur la boîte ne le montre.
+C’est ce qui m’a amené à devenir distributeur indépendant Eqology, une marque norvégienne qui fait référence pour les oméga-3 naturels. Je propose à quelques praticiens de la conseiller à leurs patients.
 
-C’est pour ça que je suis devenu distributeur indépendant Eqology, une marque norvégienne qui fait référence pour les oméga-3 naturels : doses affichées, chaque lot testé par un laboratoire indépendant, et un test sanguin à domicile qui mesure l’équilibre oméga-6 / oméga-3.
-
-Seriez-vous prêt à en discuter si je vous présentais l’offre Eqology ?"""
-W2 = "Je me présente en deux mots, {Prénom} : Yves Coignard.\n\n" + CORPS
+Seriez-vous prêt à en discuter si je vous présentais l’offre ?"""
+W2 = "Je me présente, {Prénom} : " + SUITE
 N2 = W2
 W3 = """Dernier message, {Prénom}, je ne veux pas vous encombrer. Si le sujet revient un jour, je vous présente l’offre en 20 minutes : {lien de rendez-vous}. Et le livre se trouve ici : {lien Amazon}"""
 N3 = W3
-R1 = "Merci pour votre réponse, {Prénom}. Je vous dis pourquoi je pose la question, et qui je suis : Yves Coignard.\n\n" + CORPS
-R2 = """Avec plaisir, {Prénom}. En deux mots : vos patients commandent en ligne avec votre lien, Eqology encaisse et livre, et vous touchez une commission sur leurs commandes, sans stock. Ce que vous gagnez dépend de votre activité ; aucun revenu n’est garanti.
+R1 = "Merci pour votre réponse, {Prénom}. Je me présente : " + SUITE
+R2 = """Avec plaisir, {Prénom}. Le plus simple, c’est 20 minutes en visio ou par téléphone : je vous montre la gamme, le test sanguin à domicile et le fonctionnement.
 
-Je vous montre la gamme, le test et les chiffres en 20 minutes, en visio ou par téléphone : {lien de rendez-vous}"""
+En deux mots : vos patients commandent en ligne avec votre lien, Eqology livre, et vous touchez une commission, sans stock. Ce que vous gagnez dépend de votre activité ; aucun revenu n’est garanti.
+
+Choisissez le créneau qui vous arrange : {lien de rendez-vous}"""
 R3 = """Merci, {Prénom}, c’est une bonne marque à comparer.
 
 Je vous propose de mettre les deux côte à côte : dose d’EPA et de DHA par gélule, forme (triglycérides ou esters éthyliques) et indice d’oxydation du lot. Vous jugerez sur pièces. Vingt minutes suffisent : {lien de rendez-vous}"""
@@ -121,7 +123,7 @@ verdict = f"""
 <header class="chapeau">
 <img class="logo-print" src="data:image/png;base64,{LOGO}" alt="Eqology" width="140" height="41">
 <span class="oeil">Prospection LinkedIn · Yves Coignard, distributeur indépendant Eqology · décembre 2026</span>
-<h1>Votre profil d’abord, puis deux campagnes en trois temps : une question courte qui intrigue, qui vous êtes et le livre, puis l’offre Eqology.</h1>
+<h1>Votre profil d’abord, puis deux campagnes en trois temps : une question simple, le livre et l’offre Eqology, puis la porte ouverte.</h1>
 <p class="sous">Chaque personne contactée ira voir votre profil : il doit inspirer confiance avant le premier envoi. Waalaxy envoie ensuite les messages et les relances à votre place. Dès que quelqu’un répond, vous prenez la main. Au bout d’un mois, on garde la campagne qui donne le plus de rendez-vous.</p>
 </header>
 <section>
@@ -135,7 +137,7 @@ verdict = f"""
 """ + sec('01', 'Les deux campagnes, côte à côte', table(
     ['', '<b>1 · Relations récentes</b>', '<b>2 · Nouveaux professionnels de santé</b>'], [
         ['Pour qui', 'Les personnes ajoutées ces six derniers mois, praticiens de santé d’abord', 'Naturopathes, diététiciens, kinésithérapeutes et ostéopathes hors de votre réseau, jusqu’à 800 par mois'],
-        ['L’idée', 'Une question courte qui intrigue, puis qui vous êtes, le livre et l’offre Eqology', 'La même logique, une fois l’invitation acceptée'],
+        ['L’idée', 'Une question simple, puis le livre et l’offre Eqology en trois phrases', 'La même logique, une fois l’invitation acceptée'],
         ['Séquence', 'J · J+3 · J+10', 'Invitation, puis J · J+3 · J+10'],
         ['Le livre', 'Au deuxième message, comme preuve', 'Au deuxième message, comme preuve'],
         ['Départ', 'Semaine 1, profil refait', 'Semaine 2, une fois le profil en ligne'],
