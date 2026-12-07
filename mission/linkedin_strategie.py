@@ -88,19 +88,29 @@ LOGO = b64(SITE / 'images' / 'eqology-logo.png')
 # Damien, 07/12 (3) : « c'est peut-être une question assez normale […] ça ressemble pas à des discussions que je fais à un humain
 # normal », « le message 2 est trop compact, on mélange trop de trucs, je parle de Carrefour […] on s'en bat » → une vraie question
 # de conversation ; message 2 : il se présente (ses recherches, le livre), donc distributeur Eqology, puis la question de l'offre (« qui se présente […] qu'il a publié un livre, et puis du coup t'es aussi distributeur »).
-W1 = "Bonjour {Prénom}, on est en relation depuis quelque temps sans s’être jamais parlé. Vous conseillez des oméga-3 à vos patients ?"
-N1 = "Bonjour {Prénom}, merci d’avoir accepté. Vous conseillez des oméga-3 à vos patients ?"
-Q_AUTRE = "Autre accroche à tester : « Vos patients vous posent souvent des questions sur les oméga-3 ? »"
-SUITE = """je fais des recherches sur les oméga-3 depuis plusieurs années, et j’ai participé à un livre écrit pour les professionnels de santé, « Oméga-3 : Le verdict de la science ».
+# Damien, 07/12 (4), les deux messages dictés : « Bonjour Nanana, je me permets de vous contacter, car nous sommes en relation depuis
+# quelque temps. Vous êtes naturopathe, de ce que je lis, et je voulais savoir si vous conseillez déjà une gamme d'oméga-3 à vos
+# patients » ; puis « j'ai pas pris le temps de me présenter […] j'ai écrit un livre sur les oméga-3. Je suis aussi business partner
+# pour Eqology […] je travaille déjà avec une cinquantaine de praticiens […] proposer des produits de qualité et apporter un revenu
+# supplémentaire […] est-ce que ça pourrait vous intéresser que je vous présente l'offre ? ». Règles d'Yves ajoutées : « distributeur
+# indépendant Eqology » et, dès qu'on parle de revenu, « Ce que vous gagnez dépend de votre activité ; aucun revenu n'est garanti ».
+QUESTION = "Vous êtes {métier}, si je lis bien, et je voulais savoir si vous conseillez déjà une gamme d’oméga-3 à vos patients."
+W1 = "Bonjour {Prénom},\n\nJe me permets de vous écrire, car nous sommes en relation depuis quelque temps. " + QUESTION
+N1 = "Bonjour {Prénom},\n\nMerci d’avoir accepté mon invitation. " + QUESTION
+Q_AUTRE = "Une liste par métier : remplacez {métier} par « naturopathe », « diététicienne », « ostéopathe »…"
+SUITE = """J’ai coécrit un livre sur les oméga-3, « Oméga-3 : Le verdict de la science ». Je suis aussi business partner Eqology, c’est-à-dire distributeur indépendant de cette marque de référence pour les oméga-3 naturels, et je travaille déjà avec une cinquantaine de praticiens qui recommandent ses produits.
 
-C’est ce qui m’a amené à devenir distributeur indépendant Eqology, une marque norvégienne qui fait référence pour les oméga-3 naturels. Je propose à quelques praticiens de la conseiller à leurs patients.
+Le but : proposer des produits de qualité à leurs patients et leur apporter un revenu complémentaire. Ce que vous gagnez dépend de votre activité ; aucun revenu n’est garanti.
 
-Seriez-vous prêt à en discuter si je vous présentais l’offre ?"""
-W2 = "Je me présente, {Prénom} : " + SUITE
+Est-ce que ça vous intéresserait que je vous présente l’offre ?"""
+W2 = "Je vois que vous n’avez pas eu le temps de me répondre, {Prénom}, et je ne me suis même pas présenté : je m’appelle Yves Coignard.\n\n" + SUITE
 N2 = W2
-W3 = """Dernier message, {Prénom}, je ne veux pas vous encombrer. Si le sujet revient un jour, je vous présente l’offre en 20 minutes : {lien de rendez-vous}. Et le livre se trouve ici : {lien Amazon}"""
+# « et après, un troisième message de relance, si c'est pas bon » (Damien, 07/12)
+W3 = """Je me permets une dernière relance, {Prénom}. Si le sujet vous parle, je vous présente l’offre en 20 minutes, en visio ou par téléphone, au moment qui vous arrange : {lien de rendez-vous}
+
+Sinon, aucun souci, et belle continuation."""
 N3 = W3
-R1 = "Merci pour votre réponse, {Prénom}. Je me présente : " + SUITE
+R1 = "Merci pour votre réponse, {Prénom}. Je ne me suis pas présenté : je m’appelle Yves Coignard.\n\n" + SUITE
 R2 = """Avec plaisir, {Prénom}. Le plus simple, c’est 20 minutes en visio ou par téléphone : je vous montre la gamme, le test sanguin à domicile et le fonctionnement.
 
 En deux mots : vos patients commandent en ligne avec votre lien, Eqology livre, et vous touchez une commission, sans stock. Ce que vous gagnez dépend de votre activité ; aucun revenu n’est garanti.
@@ -137,7 +147,7 @@ verdict = f"""
 """ + sec('01', 'Les deux campagnes, côte à côte', table(
     ['', '<b>1 · Relations récentes</b>', '<b>2 · Nouveaux professionnels de santé</b>'], [
         ['Pour qui', 'Les personnes ajoutées ces six derniers mois, praticiens de santé d’abord', 'Naturopathes, diététiciens, kinésithérapeutes et ostéopathes hors de votre réseau, jusqu’à 800 par mois'],
-        ['L’idée', 'Une question simple, puis le livre et l’offre Eqology en trois phrases', 'La même logique, une fois l’invitation acceptée'],
+        ['L’idée', 'Une question simple sur leur pratique, puis Yves se présente : le livre, Eqology, l’offre', 'La même logique, une fois l’invitation acceptée'],
         ['Séquence', 'J · J+3 · J+10', 'Invitation, puis J · J+3 · J+10'],
         ['Le livre', 'Au deuxième message, comme preuve', 'Au deuxième message, comme preuve'],
         ['Départ', 'Semaine 1, profil refait', 'Semaine 2, une fois le profil en ligne'],
@@ -282,10 +292,10 @@ profil = sec('02', 'Votre profil d’abord', '<p class="chapo">Chaque personne c
     ]))
 
 c1 = sec('03', 'Campagne 1 · Vos relations récentes', '<p class="chapo">Liste : vos relations des six derniers mois. LinkedIn les donne avec leur date dans l’export de vos données (Préférences › Confidentialité des données › Obtenir une copie de vos données › Relations). On garde les six derniers mois et les métiers de santé, puis on importe le fichier dans Waalaxy. Campagne « messages seuls » : pas d’invitation.</p><div class="grille g2">'
-    + msg('Message 1 · jour J, court', W1, NOTE_P + ' ' + Q_AUTRE) + msg('Message 2 · J+3 sans réponse', W2) + msg('Message 3 · J+10, le dernier', W3, 'Ajoutez votre lien de rendez-vous et le lien Amazon du livre.') + '</div>')
+    + msg('Message 1 · jour J, court', W1, NOTE_P + ' ' + Q_AUTRE) + msg('Message 2 · J+3 sans réponse', W2) + msg('Message 3 · J+10, le dernier', W3, 'Ajoutez votre lien de rendez-vous.') + '</div>')
 
 c2 = sec('04', 'Campagne 2 · Nouveaux professionnels de santé', '<p class="chapo">Liste : une recherche par métier (naturopathe, diététicien, kinésithérapeute, ostéopathe), filtres « 2e niveau » et France. Campagne « invitation puis messages », invitation sans mot. Waalaxy Advanced : 20 invitations par jour ouvré la première semaine, puis 40, soit environ 800 par mois.</p><div class="grille g2">'
-    + msg('Message 1 · à l’acceptation, court', N1, NOTE_P + ' ' + Q_AUTRE) + msg('Message 2 · J+3 sans réponse', N2) + msg('Message 3 · J+10, le dernier', N3, 'Ajoutez votre lien de rendez-vous et le lien Amazon du livre.') + '</div>')
+    + msg('Message 1 · à l’acceptation, court', N1, NOTE_P + ' ' + Q_AUTRE) + msg('Message 2 · J+3 sans réponse', N2) + msg('Message 3 · J+10, le dernier', N3, 'Ajoutez votre lien de rendez-vous.') + '</div>')
 
 reponse = sec('05', 'Quand quelqu’un répond', '<p class="chapo">Waalaxy s’arrête : la suite s’écrit à la main. Quatre cas reviennent presque toujours.</p><div class="grille g2">'
     + msg('1 · Il répond à la première question', R1) + msg('2 · Il est prêt à en discuter', R2, 'Ajoutez votre lien de rendez-vous.')
@@ -306,6 +316,7 @@ demarrer = sec('06', 'Pour démarrer', table(['Quand', 'Quoi'], [
     + table(['Ce qu’il nous faut', 'Pourquoi'], [
         ['Votre accès LinkedIn, avec un mot de passe provisoire', 'Refaire le profil et configurer Waalaxy ; vous remettez votre mot de passe ensuite'],
         ['Votre parcours : postes et dates (un CV suffit)', 'L’expérience du profil : Bolloré, Carrefour, ZENCO, WAC-Partners'],
+        ['Le nombre de praticiens avec qui vous travaillez', 'Le message 2 dit « une cinquantaine » : à confirmer avant le lancement'],
         ['Votre rôle exact dans le livre', 'La couverture cite le Dr Élisabeth Coignard et Siegfried Coignard : vos messages et votre profil doivent dire la même chose'],
         ['Le lien Amazon du livre', 'Le dernier message des deux campagnes et la rubrique Sélection du profil'],
         ['Votre lien de prise de rendez-vous', 'Le message Eqology de la campagne 2 et la présentation'],
