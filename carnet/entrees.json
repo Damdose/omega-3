@@ -964,5 +964,29 @@
     "B · sable"
    ]
   ]
+ },
+ {
+  "id": "linkedin-profil-messages-07-12",
+  "e": "📝",
+  "court": "Profil refait, messages de partenaire",
+  "date": "07/12/2026",
+  "titre": "L'aperçu de son profil refait, le pas à pas dans LinkedIn, et des messages qui proposent le partenariat",
+  "demande": "Fais-lui une version de son profil en mieux, s'il te plaît, en lui montrant comment les expériences doivent être et tout. · Parce que là, j'ai l'impression qu'il ne sait pas utiliser LinkedIn pour améliorer son profil. · Positionne-toi sur une stratégie beaucoup plus rationnelle, parce qu'en gros, il a écrit un livre, mais il est aussi business partenaire.",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Aperçu du profil refait, six repères expliqués, dates et chiffres à compléter surlignés",
+   "Sept étapes, où cliquer dans LinkedIn",
+   "Messages : droit au but sur le partenariat (qualité mesurable, sans stock, commission), le livre en preuve au dernier message",
+   "Réponses : intéressé, a déjà une marque, veut se faire un avis"
+  ],
+  "statut": "valider",
+  "commit": "51d5e54",
+  "commits": [
+   "51d5e54"
+  ],
+  "liens": []
  }
 ]
