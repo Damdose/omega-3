@@ -988,5 +988,29 @@
    "51d5e54"
   ],
   "liens": []
+ },
+ {
+  "id": "linkedin-messages-trois-temps-07-12",
+  "e": "📝",
+  "court": "Messages en trois temps",
+  "date": "07/12/2026",
+  "titre": "Une question courte qui intrigue, puis qui est Yves, le livre et l'offre Eqology",
+  "demande": "stratégie de message au début : faut vraiment beaucoup plus intriguer avec un message court et une question, puis après interpeller, où on explique le truc et où on ajoute aussi le fait qu'il a écrit un livre et tout ça. Qui serait prêt, du coup, à discuter si je me présentais l'offre Ecologic et tout ça, là ? · Sachant que c'est des gens qui ne connaissent pas vraiment · dans les deux campagnes",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Message 1 : une phrase, une question (« savez-vous repérer un oméga-3 déjà oxydé… ? »), une autre accroche à tester",
+   "Message 2 : Yves se présente (Carrefour, le livre), le problème, Eqology, « Seriez-vous prêt à en discuter si je vous présentais l'offre Eqology ? »",
+   "Message 3 : la porte ouverte, rendez-vous et livre",
+   "Quatre réponses types, dont la commission avec « aucun revenu garanti »"
+  ],
+  "statut": "valider",
+  "commit": "d3f5f3a",
+  "commits": [
+   "d3f5f3a"
+  ],
+  "liens": []
  }
 ]
