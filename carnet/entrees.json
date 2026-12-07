@@ -994,8 +994,8 @@
   "e": "📝",
   "court": "Messages en trois temps",
   "date": "07/12/2026",
-  "titre": "Une question courte qui intrigue, puis qui est Yves, le livre et l'offre Eqology",
-  "demande": "stratégie de message au début : faut vraiment beaucoup plus intriguer avec un message court et une question, puis après interpeller, où on explique le truc et où on ajoute aussi le fait qu'il a écrit un livre et tout ça. Qui serait prêt, du coup, à discuter si je me présentais l'offre Ecologic et tout ça, là ? · Sachant que c'est des gens qui ne connaissent pas vraiment · dans les deux campagnes",
+  "titre": "Une vraie question, puis Yves se présente : ses recherches, le livre, donc Eqology",
+  "demande": "non, mais c'est peut-être une question assez normale. Là, c'est trop nul, les questions que tu fais. Ça ressemble pas à des discussions que je fais à un humain normal. […] le message 2 est trop compact. On mélange trop de trucs. Je parle de Carrefour et tout. […] qui se présente, ce genre, en mode que tu fais des recherches et tout sur les oméga-3, qu'il a publié un livre, et puis, globalement, du coup, t'es aussi distributeur",
   "clients": [
    "Eqology"
   ],
@@ -1004,12 +1004,16 @@
    "Message 1 : une phrase, une question (« savez-vous repérer un oméga-3 déjà oxydé… ? »), une autre accroche à tester",
    "Message 2 : Yves se présente (Carrefour, le livre), le problème, Eqology, « Seriez-vous prêt à en discuter si je vous présentais l'offre Eqology ? »",
    "Message 3 : la porte ouverte, rendez-vous et livre",
-   "Quatre réponses types, dont la commission avec « aucun revenu garanti »"
+   "Quatre réponses types, dont la commission avec « aucun revenu garanti »",
+   "Message 1 : « Vous conseillez des oméga-3 à vos patients ? »",
+   "Message 2 : ses recherches, le livre, distributeur Eqology, « Seriez-vous prêt à en discuter si je vous présentais l'offre ? »",
+   "Carrefour sorti des messages (il reste sur le profil)"
   ],
   "statut": "valider",
-  "commit": "d3f5f3a",
+  "commit": "433ee49",
   "commits": [
-   "d3f5f3a"
+   "d3f5f3a",
+   "433ee49"
   ],
   "liens": []
  }
