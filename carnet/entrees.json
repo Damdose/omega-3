@@ -1016,5 +1016,51 @@
    "433ee49"
   ],
   "liens": []
+ },
+ {
+  "id": "linkedin-messages-dictes-07-12",
+  "e": "📝",
+  "court": "Messages dictés",
+  "date": "07/12/2026",
+  "titre": "Les trois messages de Damien, pour les deux campagnes",
+  "demande": "Bonjour Nanana, Je me permets de vous contacter, car nous sommes en relation depuis quelque temps. Vous êtes naturopathe, de ce que je lis, et je voulais savoir si vous conseillez déjà une gamme d'oméga-3 à vos patients. […] Et après, un troisième message de relance, si c'est pas bon. J'aimerais que tu l'adaptes pour les relations récentes et aussi pour les nouveaux professionnels.",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Message 1 : « conseillez-vous déjà une gamme d'oméga-3 à vos patients ? », un {métier} par liste",
+   "Message 2 : Yves se présente, livre, business partner Eqology, une cinquantaine de praticiens, revenu complémentaire avec « aucun revenu garanti »",
+   "Message 3 : une dernière relance, 20 minutes"
+  ],
+  "statut": "valider",
+  "commit": "aba3b57",
+  "commits": [
+   "aba3b57"
+  ],
+  "liens": []
+ },
+ {
+  "id": "linkedin-page-yves-07-12",
+  "e": "📝",
+  "court": "Page pour Yves",
+  "date": "07/12/2026",
+  "titre": "Ce que je fais, ce dont j'ai besoin, et ton profil refait",
+  "demande": "tu prépares un doc pour Yves, pour lui expliquer : qu'il doit me passer les accès de son compte et changer son mot de passe provisoirement ; que je vais update tout son profil en lui montrant la page profil ; que je vais également faire les bannières ; que je vais lui prendre directement un compte Waalaxy et faire tourner directement l'acquisition sur mon ordinateur",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Ses accès, le code LinkedIn, son CV, deux liens et un chiffre",
+   "Ce que Damien fait : profil, bannières, Waalaxy depuis son ordinateur",
+   "L'aperçu du profil et les deux bannières, au tutoiement"
+  ],
+  "statut": "valider",
+  "commit": "aba3b57",
+  "commits": [
+   "aba3b57"
+  ],
+  "liens": []
  }
 ]
