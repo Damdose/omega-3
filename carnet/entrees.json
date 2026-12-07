@@ -923,5 +923,46 @@
    "a7b8987"
   ],
   "liens": []
+ },
+ {
+  "id": "linkedin-profil-800-07-12",
+  "e": "📝",
+  "court": "Profil LinkedIn d'abord",
+  "date": "07/12/2026",
+  "titre": "Un onglet « Votre profil d'abord » : constat, textes prêts à coller, deux bannières ; campagnes recadrées",
+  "demande": "Comme je t'ai dit, il y a une campagne qui doit être destinée aux personnes qu'il a déjà ajoutées récemment sur les derniers mois. Il y a une campagne qui va tourner principalement sur les nouvelles personnes qu'il n'a pas encore ajoutées, d'où l'intérêt de prendre l'abonnement Waalaxy (je pense 90 € par mois) pour permettre de pouvoir ajouter facilement 800 personnes. Il va falloir aussi faire un check sur son profil pour voir s'il est au niveau et ce qu'on va devoir préparer pour qu'il attise vraiment la confiance. Sachant que c'est un mec qui a fait de belles choses dans sa vie, mais qui n'a pas alimenté son projet LinkedIn, il ne faut pas passer pour un scam. Il va falloir être très bon sur la partie présentation.",
+  "clients": [
+   "Eqology"
+  ],
+  "onglets": [],
+  "change": [
+   "Campagne 1 : les relations des six derniers mois, tirées de l'export LinkedIn",
+   "Campagne 2 : Waalaxy Advanced, 20 puis 40 invitations par jour, environ 800 par mois",
+   "Profil : 8 points notés, titre, Infos, expérience, Sélection et deux posts prêts à coller",
+   "Deux bannières aux couleurs du site d'Yves, A nuit ou B sable",
+   "« J'ai participé à » le livre, tant que son rôle n'est pas confirmé"
+  ],
+  "statut": "valider",
+  "commit": "7be86a3",
+  "commits": [
+   "7be86a3"
+  ],
+  "liens": [
+   [
+    "Le profil dans le doc",
+    "https://pages.heyfuture.fr/omega-3/linkedin/#profil"
+   ]
+  ],
+  "choix": "Quelle bannière pour Yves ?",
+  "options": [
+   [
+    "a",
+    "A · nuit"
+   ],
+   [
+    "b",
+    "B · sable"
+   ]
+  ]
  }
 ]
